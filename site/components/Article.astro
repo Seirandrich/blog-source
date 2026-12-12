@@ -1,0 +1,24 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+import { displayDate } from '../lib/posts';
+
+interface Props {
+  entry: CollectionEntry<'posts'>;
+  permalink?: boolean;
+}
+const { entry, permalink = false } = Astro.props;
+const { Content, headings } = await render(entry);
+const heading = headings.find((item) => item.depth === 1);
+const title = entry.data.title ?? heading?.text;
+if (!title) throw new Error(`${entry.id}: 请填写 title 或正文一级标题。`);
+---
+<article class="article">
+  <div class="meta">
+    <time datetime={entry.data.date.toISOString()}>{displayDate(entry.data.date)}</time>
+    {entry.data.draft && <span class="draft-label">草稿预览</span>}
+    {permalink && <a href={`/post/${entry.data.slug}/`}>文章链接</a>}
+  </div>
+  {!heading && <h1>{title}</h1>}
+  <div class="prose"><Content /></div>
+  {entry.data.tags.length > 0 && <p class="tags">{entry.data.tags.join(' · ')}</p>}
+</article>

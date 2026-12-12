@@ -1,0 +1,21 @@
+---
+import { render } from 'astro:content';
+import type { GetStaticPaths, InferGetStaticPropsType } from 'astro';
+import Base from '../../layouts/Base.astro';
+import Article from '../../components/Article.astro';
+import { visiblePosts } from '../../lib/posts';
+
+export const getStaticPaths = (async () => {
+  return (await visiblePosts()).map((entry) => ({
+    params: { slug: entry.data.slug }, props: { entry },
+  }));
+}) satisfies GetStaticPaths;
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { entry } = Astro.props;
+const { headings } = await render(entry);
+const title = entry.data.title ?? headings.find((item) => item.depth === 1)?.text;
+---
+<Base title={title}>
+  <Article entry={entry} />
+</Base>

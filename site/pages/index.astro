@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import Article from '../components/Article.astro';
+import { visiblePosts } from '../lib/posts';
+
+const posts = await visiblePosts();
+---
+<Base>
+  {posts.length === 0 && <p class="empty">文章整理中。</p>}
+  {posts.map((entry) => <Article entry={entry} permalink />)}
+</Base>

@@ -1,0 +1,19 @@
+# Downloaded runtimes, environments, dependencies and caches
+.tools/
+.venv/
+.cache/
+node_modules/
+.astro/
+__pycache__/
+*.py[cod]
+
+# Rebuildable site and database output
+dist/
+.work/
+
+# Local credentials and OS metadata
+.env
+.env.*
+!.env.example
+.DS_Store
+
