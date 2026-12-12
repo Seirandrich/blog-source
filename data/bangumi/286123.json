@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "subject_id": 286123,
+  "subject": {
+    "name": "ガンダムビルドダイバーズRe:RISE",
+    "name_cn": "高达创形者 再起",
+    "type": "anime",
+    "info": "13话 /  2019年10月10日 / 綿田慎也 / 矢立肇 / 富野由悠季 / 戸井田珠里",
+    "url": "https://bangumi.tv/subject/286123",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/22/8c/286123_tUpT7.jpg",
+      "local_path": "thumbnails/286123.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "SUNRISE",
+      "高达",
+      "Web",
+      "原创",
+      "萝卜",
+      "2019",
+      "小林千晃",
+      "绵田慎也"
+    ],
+    "comment": "很适合贴水贴的时候看, 因为你并不需要真的关心荧幕上发生了什么.//  ep12超展开加分, 但是这种电子游戏伦理式的主题我觉得不大好, 有些无谓, 有些用力过猛. 或者换言之虽然可以让小孩挥舞银叉子, 但是“我想这么残暴的动画果然还是要不得”.// 青梅很可爱, 未来可期, 毕竟ep8出现了花园丽, 自带青梅场地buff.",
+    "date": "2023-02-03",
+    "date_raw": "2023-2-3",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=5#item_286123"
+  }
+}

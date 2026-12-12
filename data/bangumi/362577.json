@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 362577,
+  "subject": {
+    "name": "すずめの戸締まり",
+    "name_cn": "铃芽之旅",
+    "type": "anime",
+    "info": "1话 /  2022年11月11日 / 新海誠 / 新海誠 / 田中将賀",
+    "url": "https://bangumi.tv/subject/362577",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/d9/03/362577_DZxBM.jpg",
+      "local_path": "thumbnails/362577.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 5,
+    "tags": [
+      "新海诚",
+      "2022",
+      "剧场版",
+      "CoMixWave",
+      "原创"
+    ],
+    "comment": "与大量蝈蝻一起观看//citation:新海诚对世界系的最大贡献, 还是从现代霓虹大踏步地向后倒退, 以民俗替代SF, 以和风事物替代未来科技//而一个付丧神式的故事无法期待人物行动有什么内在逻辑. //杜比真吵, 每次关门都要捂耳朵.//最佳台词: 新干线, 好快//这椅子是塔奇克玛还是ro635啊//成熟的纯商业快餐片, 不值得锐评. 观感是很泽野弘之, 艺术家理解自己擅长什么并找准目标受众",
+    "date": "2023-03-25",
+    "date_raw": "2023-3-25",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=4#item_362577"
+  }
+}

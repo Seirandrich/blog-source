@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 384720,
+  "subject": {
+    "name": "保健室のオトナな先輩、俺の前ではすぐデレる",
+    "name_cn": "保健室的成熟前辈，在我面前却会很快娇羞起来",
+    "type": "book",
+    "info": "2022-03-19 / 滝沢慧 / KADOKAWA",
+    "url": "https://bangumi.tv/subject/384720",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/97/d6/384720_0076D.jpg",
+      "local_path": "thumbnails/384720.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 4,
+    "tags": [
+      "轻小说",
+      "2022",
+      "ファンタジー文庫"
+    ],
+    "comment": "牛魔我看评论区有人暗示女主像雪之下羊奶才点进去看，非要说像羊奶的得是女主姐姐吧。看完一卷退出来一看富士见fantasia文库，和解了。这b文库这几年有出版过能看的东西吗？",
+    "date": "2024-11-06",
+    "date_raw": "2024-11-6",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=2#item_384720"
+  }
+}

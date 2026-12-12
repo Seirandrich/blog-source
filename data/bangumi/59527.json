@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 59527,
+  "subject": {
+    "name": "志乃ちゃんは自分の名前が言えない",
+    "name_cn": "志乃同学说不出自己的名字",
+    "type": "book",
+    "info": "11话 /  2012-12-07 / 押見修造 / 太田出版、東立出版社 / 216",
+    "url": "https://bangumi.tv/subject/59527",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/ce/26/59527_jp.jpg",
+      "local_path": "thumbnails/59527.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "押見修造",
+      "2012",
+      "漫画",
+      "raw"
+    ],
+    "comment": "选曲《あの素晴しい愛をもう一度》不错, 玉置浩二好文明. 和现在这些拿社恐做噱头的きらら系比确实更有趣, 但也有趣不到哪里去... 只能说所谓青春就是日本人的elixir, 可以用来救赎任何一个对象. 与其说本篇好玩不如说作者写的两面后记比较好玩一点...",
+    "date": "2024-04-29",
+    "date_raw": "2024-4-29",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=5#item_59527"
+  }
+}

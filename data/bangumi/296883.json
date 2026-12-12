@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 296883,
+  "subject": {
+    "name": "機動戦士クロスボーン・ガンダム DUST",
+    "name_cn": "机动战士海盗高达 DUST",
+    "type": "book",
+    "info": "52话 /  2016-12-26 / 長谷川裕一 / KADOKAWA",
+    "url": "https://bangumi.tv/subject/296883",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/33/07/296883_HqLjb.jpg",
+      "local_path": "thumbnails/296883.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2017",
+      "萝卜",
+      "长谷川裕一",
+      "高达",
+      "漫画"
+    ],
+    "comment": "这后UC的魔怔程度不亚于hoi4某知名mod了属于是.//长谷川你就说你看没看过基地系列吧, 这死宅闭眼看到的东西就是元光体啊b38. 死宅在这一作的设定也很像第二基地.←结局也很像//强主线群像剧在人物刻画上终究是脸谱了一些.//情怀已经在ghost里玩透了, dust里的富野UC梗倒更像是废物利用.//有点太友情努力胜利了点, 还是前几作对我胃口. 这一作的青春的光芒闪的我脑袋发晕.",
+    "date": "2022-11-26",
+    "date_raw": "2022-11-26",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=16#item_296883"
+  }
+}

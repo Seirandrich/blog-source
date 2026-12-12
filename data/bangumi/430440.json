@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 430440,
+  "subject": {
+    "name": "公認不倫",
+    "name_cn": "",
+    "type": "book",
+    "info": "2023-03-16 / こうきくう / エンジェル出版",
+    "url": "https://bangumi.tv/subject/430440",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/d5/fb/430440_29JLy.jpg",
+      "local_path": "thumbnails/430440.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 5,
+    "tags": [
+      "NSFW",
+      "漫画",
+      "2023"
+    ],
+    "comment": "纯爱=纯粹做爱系作品, 画的很畸形, 只有中间一篇親子丼有看头.",
+    "date": "2023-04-18",
+    "date_raw": "2023-4-18",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=14#item_430440"
+  }
+}

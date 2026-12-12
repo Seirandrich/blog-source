@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 308845,
+  "subject": {
+    "name": "誰も語らなかったジブリを語ろう",
+    "name_cn": "并不想说坏话！无人敢评的吉卜力功过",
+    "type": "book",
+    "info": "2017-10-20 / 押井守 / 徳間書店、台灣東販、四川文艺出版社 / 256",
+    "url": "https://bangumi.tv/subject/308845",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/a1/f2/308845_Hh7lP.jpg",
+      "local_path": "thumbnails/308845.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "押井守",
+      "2017",
+      "非虚构作品"
+    ],
+    "comment": "好臭的嘴, 看人嘴臭和大放厥词总能让人感到心情愉悦. 该去温习只有童年模糊印象的吉卜力了, 就从《风之谷》开始罢.",
+    "date": "2023-04-30",
+    "date_raw": "2023-4-30",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=13#item_308845"
+  }
+}

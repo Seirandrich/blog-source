@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 362575,
+  "subject": {
+    "name": "夏へのトンネル、さよならの出口",
+    "name_cn": "通往夏天的隧道，再见的出口",
+    "type": "anime",
+    "info": "1话 /  2022年9月9日 / 田口智久 / 八目迷（小学館「ガガガ文庫」刊） / 矢吹智美",
+    "url": "https://bangumi.tv/subject/362575",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/80/d9/362575_v9kT3.jpg",
+      "local_path": "thumbnails/362575.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 5,
+    "tags": [
+      "剧场版",
+      "轻小说改",
+      "2022",
+      "CLAP"
+    ],
+    "comment": "原来是kaori啊, 我还以为是shinji-kun呢.//音监你在发什么癫, 开幕那个听歌转场出片头曲就够刻意了, 中间的vocal加的也是莫名其妙, “高潮”的选曲更是一言难尽. 便宜配乐便宜效果音便宜3d便宜兼用卡便宜回忆杀, 就差免费素材了. 虽然那个hanabi和免费素材也差不了多少. 还有熟悉的商业动画电影请演员不请声优配音的棒读感, 一起去的amiga笑道这就是我们吉卜力味.//电影看到最后20分钟突然想起来四年前看的漫画的结局了, 哑然失笑. 也只能说出来就有大车开给整挺好啊. 不提千疮百孔的情感流, 我倒是想起来了四年前看漫画的时候的槽点, 你怎敢假定时间流速差异是线性的. 轻SF真是……//我怀疑国内宣发思路错了, 就该跟Hello World一样弄切片丢短视频平台上做现充宣发, 宅宅真的吃这一套吗?",
+    "date": "2024-08-31",
+    "date_raw": "2024-8-31",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=2#item_362575"
+  }
+}

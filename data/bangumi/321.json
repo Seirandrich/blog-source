@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "subject_id": 321,
+  "subject": {
+    "name": "機動警察パトレイバー 2 the Movie",
+    "name_cn": "机动警察剧场版2 和平保卫战",
+    "type": "anime",
+    "info": "1话 /  1993年8月7日 / 押井守 / ヘッドギア / 高田明美、ゆうきまさみ",
+    "url": "https://bangumi.tv/subject/321",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/ca/f1/321_j3YWy.jpg",
+      "local_path": "thumbnails/321.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 10,
+    "tags": [
+      "押井守",
+      "剧场版",
+      "Production.I.G",
+      "川井宪次",
+      "萝卜",
+      "原创",
+      "1993",
+      "河森正治"
+    ],
+    "comment": "从场景到机械设计到hud到C4ISR的GUI都给人以极强的写实之感, 还有极富押井守个人特色的镜头语言. 苦跌打现场的真实感让我恍惚之间以为自己打开了MBC拍摄的某41集连续剧, 对于日本政治生态的把握是战后一代特有的精准老辣. btw不管是人设还是最后几个镜头都给我GitS(尤其S2)的即视感. 作为没接触过系列任何一作的新观众而言, 在补了反派的设定后整个剧情也可以完整看懂. 这是值得称道的.",
+    "date": "2022-10-25",
+    "date_raw": "2022-10-25",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=8#item_321"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 300487,
+  "subject": {
+    "name": "機動戦士ムーンガンダム",
+    "name_cn": "机动战士MOON高达",
+    "type": "book",
+    "info": "2018-09-26 / 虎哉孝征 / KADOKAWA",
+    "url": "https://bangumi.tv/subject/300487",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/fa/9e/300487_K448Q.jpg",
+      "local_path": "thumbnails/300487.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "福井晴敏",
+      "虎哉孝征",
+      "2017",
+      "高达",
+      "萝卜",
+      "漫画"
+    ],
+    "comment": "福井一天天的闲着没事干意淫扎比家公主是吧(笑), 这mineva画的根本不像12岁啊, 没有对比就没有伤害, 独角兽里的mineva是真低能.//月高很帅, 人物形象也基本上没怎么ooc, 目前为止福井没怎么发病, 当UC同人看得还是很开心的. 没什么好黑的.",
+    "date": "2023-03-08",
+    "date_raw": "2023-3-8",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=15#item_300487"
+  }
+}

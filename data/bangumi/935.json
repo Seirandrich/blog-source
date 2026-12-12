@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 935,
+  "subject": {
+    "name": "Fate/stay night",
+    "name_cn": "",
+    "type": "game",
+    "info": "2004-01-30 / PC、PS2、PSV等 / Visual Novel (伝奇活劇ビジュアルノベル) / TYPE-MOON",
+    "url": "https://bangumi.tv/subject/935",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/e8/20/935_dOCPc.jpg",
+      "local_path": "thumbnails/935.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 5,
+    "tags": [
+      "PC",
+      "ADV",
+      "2004",
+      "NSFW"
+    ],
+    "comment": "",
+    "date": "2024-01-02",
+    "date_raw": "2024-1-2",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=2#item_935"
+  }
+}

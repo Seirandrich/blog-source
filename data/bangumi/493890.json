@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 493890,
+  "subject": {
+    "name": "千年戦争後の魔族たち～エンドロールジャーニー～",
+    "name_cn": "",
+    "type": "book",
+    "info": "48话 /  2022-12-26 / 群青ピズ / マンガボックス",
+    "url": "https://bangumi.tv/subject/493890",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/52/56/493890_iZ849.jpg",
+      "local_path": "thumbnails/493890.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 5,
+    "tags": [
+      "2022",
+      "漫画",
+      "raw"
+    ],
+    "comment": "第一卷amazon上免费就下下来看了下, 相当乏味的温柔的世界和有武力的鸽派和没那么有武力的鹰派的不杀生的邪不压正的RPG刻板印象的后日谈式故事, 没有新花样啊……",
+    "date": "2024-05-11",
+    "date_raw": "2024-5-11",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=5#item_493890"
+  }
+}

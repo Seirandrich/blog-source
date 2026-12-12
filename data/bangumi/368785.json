@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 368785,
+  "subject": {
+    "name": "ゼノブレイド3",
+    "name_cn": "异度神剑3",
+    "type": "game",
+    "info": "2022年7月29日 / Nintendo Switch 2、Nintendo Switch / RPG",
+    "url": "https://bangumi.tv/subject/368785",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/ac/2f/368785_ukWkl.jpg",
+      "local_path": "thumbnails/368785.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 4,
+    "tags": [
+      "JRPG",
+      "NS",
+      "Monolith",
+      "2022"
+    ],
+    "comment": "Pros: 更统一的saitom与非saitom人设风格/导虫级导航/更高的自由度/自动拾取场景道具//Cons: 通马桶模拟器/意味不明的海量播片/二刺螈特有不知所谓辩经, 立意写不高可以不写/世界观一坨, 看起来像是同人文会有的东西, 疑似试图榨干前作败犬最后的价值. 问题可能←必然在于围绕拉郎构筑世界观/主角团jrpg样板戏/演出真的土, 特摄味太冲/极度不知所谓的结局, 属实是彻底背叛期待",
+    "date": "2022-12-03",
+    "date_raw": "2022-12-3",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=3#item_368785"
+  }
+}

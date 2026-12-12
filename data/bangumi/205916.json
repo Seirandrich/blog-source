@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 205916,
+  "subject": {
+    "name": "ゼノブレイド2",
+    "name_cn": "异度神剑2",
+    "type": "game",
+    "info": "2017年12月1日 / Nintendo Switch 2、Nintendo Switch / RPG",
+    "url": "https://bangumi.tv/subject/205916",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c5/01/205916_Uwk5y.jpg",
+      "local_path": "thumbnails/205916.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "JRPG",
+      "2017",
+      "Monolith",
+      "NS"
+    ],
+    "comment": "这游戏唯一的问题就是男主是丁真, 推动剧情全靠纯真和大能的机械降神, 导致主线根本没法跟初代比肩. 怎么会有人喜欢看这么逆天的世界系啊, 遍地是强行改变走向的金手指. 主要优点就在saitom了吧. 初代是jrpg奥德赛, 这一代确实也greekmyth, 几个奥林匹斯诸神的恩怨情仇支配整个世界. 但毕竟jrpg是个比烂的市场, 干过同行就算胜利.\r\n\r\n喜欢尼娅和本作的开放世界, 没有大家.",
+    "date": "2022-07-06",
+    "date_raw": "2022-7-6",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=3#item_205916"
+  }
+}

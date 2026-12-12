@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 4865,
+  "subject": {
+    "name": "僕は友達が少ない",
+    "name_cn": "我的朋友很少",
+    "type": "book",
+    "info": "2009-08-25 / 平坂読 / メディアファクトリー→KADOKAWA",
+    "url": "https://bangumi.tv/subject/4865",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/d9/1c/4865_GFRrI.jpg",
+      "local_path": "thumbnails/4865.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2009",
+      "轻小说",
+      "MF文庫J"
+    ],
+    "comment": "",
+    "date": "2024-06-01",
+    "date_raw": "2024-6-1",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=4#item_4865"
+  }
+}

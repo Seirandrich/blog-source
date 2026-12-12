@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 325732,
+  "subject": {
+    "name": "アンドロイドのわたしに燃料補給してくださいっ",
+    "name_cn": "",
+    "type": "book",
+    "info": "2021-03-31 / vanilla / ジーオーティー",
+    "url": "https://bangumi.tv/subject/325732",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/9c/72/325732_Yze99.jpg",
+      "local_path": "thumbnails/325732.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "NSFW",
+      "2021",
+      "漫画"
+    ],
+    "comment": "老早看过单话, 跟作者的名字一样的vanilla eromanga. lactation性癖大满足系作品. 你班tag里打个物化女性给我整笑了, sex doll可是蝈蝻之梦啊.",
+    "date": "2023-06-24",
+    "date_raw": "2023-6-24",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=13#item_325732"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 503757,
+  "subject": {
+    "name": "全滅エンドを死に物狂いで回避した。パーティが病んだ。",
+    "name_cn": "",
+    "type": "book",
+    "info": "2024-08-30 / 雨糸雀 / KADOKAWA",
+    "url": "https://bangumi.tv/subject/503757",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/50/2d/503757_Vlp74.jpg",
+      "local_path": "thumbnails/503757.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "KADOKAWA",
+      "2024",
+      "轻小说",
+      "WEB"
+    ],
+    "comment": "插画不错",
+    "date": "2024-09-14",
+    "date_raw": "2024-9-14",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=2#item_503757"
+  }
+}

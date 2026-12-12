@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 352905,
+  "subject": {
+    "name": "宇宙戦艦ヤマト2205 新たなる旅立ち 後章 -STASHA-",
+    "name_cn": "宇宙战舰大和号2205 新的旅程 后篇 -STASHA-",
+    "type": "anime",
+    "info": "4话 /  2022年2月4日 / 安田賢司 / 西崎義展 / 結城信輝",
+    "url": "https://bangumi.tv/subject/352905",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c9/a5/352905_fEo54.jpg",
+      "local_path": "thumbnails/352905.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2022",
+      "福井晴敏",
+      "西崎义展",
+      "Satelight",
+      "SUNRISE"
+    ],
+    "comment": "剧情确实很有初代的精神. 虽然也有2202的精神(指两代大和号船员的价值观冲突以及经典小情侣公用频道打情骂俏环节). 立于神秘观测者之肩的奴隶种族也算是经典设定了. 以及德斯拉总统实惨b38",
+    "date": "2022-11-26",
+    "date_raw": "2022-11-26",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=7#item_352905"
+  }
+}

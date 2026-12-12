@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 382301,
+  "subject": {
+    "name": "悪役令嬢の兄に転生しました",
+    "name_cn": "转生成反派千金的哥哥",
+    "type": "book",
+    "info": "2021-07-10 / 内河弘児 / TOブックス",
+    "url": "https://bangumi.tv/subject/382301",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/e5/3a/382301_AK5E5.jpg",
+      "local_path": "thumbnails/382301.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "轻小说",
+      "2020",
+      "WEB"
+    ],
+    "comment": "宠小孩模拟器",
+    "date": "2024-06-17",
+    "date_raw": "2024-6-17",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=4#item_382301"
+  }
+}

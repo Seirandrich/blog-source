@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 442636,
+  "subject": {
+    "name": "チュートリアルが始まる前に  ボスキャラ達を破滅させない為に俺ができる幾つかの事",
+    "name_cn": "",
+    "type": "book",
+    "info": "2022-12-16 / 高橋炬燵 / KADOKAWA",
+    "url": "https://bangumi.tv/subject/442636",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/1a/35/442636_64kkj.jpg",
+      "local_path": "thumbnails/442636.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2022",
+      "轻小说",
+      "Web",
+      "角川"
+    ],
+    "comment": "有一种第三个boss猎龙铠甲的美, 插画好看.//半夜睡不着翻Web读了raw的女主角告白场景又睡得着了，虽然你故事是真无聊战斗我都想全跳掉的程度，但美少女这块确实到位了",
+    "date": "2024-11-05",
+    "date_raw": "2024-11-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=2#item_442636"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 298,
+  "subject": {
+    "name": "天空の城ラピュタ",
+    "name_cn": "天空之城",
+    "type": "anime",
+    "info": "1话 /  1986年8月2日 / 宮崎駿 / 宮崎駿（徳間書店月刊「アニメージュ」連載）",
+    "url": "https://bangumi.tv/subject/298",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/26/e3/298_WFVhX.jpg",
+      "local_path": "thumbnails/298.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "久石让",
+      "宮崎駿",
+      "吉卜力",
+      "剧场版",
+      "1986",
+      "原创"
+    ],
+    "comment": "画面和配乐就不必多提了, 不如说8分就是打给这两点的. 主旨又回到环境保护和田园牧歌和重土情结, 只能说让人怀疑是不是没活儿了. 我虚空居者有话要说了就. 以及感觉确实影响了后世的诸多作品, 比如主角的衣服真的很兰顿萨斯顿(笑. 以及我看的电影院声学设计很垃圾, 混响能把耳朵震聋, 最后片尾没放完就开灯了, 让人败兴.",
+    "date": "2023-06-05",
+    "date_raw": "2023-6-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=3#item_298"
+  }
+}

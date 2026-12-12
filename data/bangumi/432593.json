@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 432593,
+  "subject": {
+    "name": "石神戦記",
+    "name_cn": "石神战记",
+    "type": "book",
+    "info": "2023-06-15 / 古日向いろは / 双葉社",
+    "url": "https://bangumi.tv/subject/432593",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/df/8d/432593_fBPs5.jpg",
+      "local_path": "thumbnails/432593.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "漫画",
+      "2023",
+      "raw"
+    ],
+    "comment": "家族の絆就絆吧, 2023年还有人画原创(倭风)战记漫画实在是让人感动. 只要不出岔子我就一直交钱到完结. 谁不喜欢打架很厉害很肉食系的大姐姐呢?//这么喜欢墨俣一夜城的neta吗日本人",
+    "date": "2025-05-01",
+    "date_raw": "2025-5-1",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=3#item_432593"
+  }
+}

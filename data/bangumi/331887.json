@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 331887,
+  "subject": {
+    "name": "86―エイティシックス― 第2クール",
+    "name_cn": "86 -不存在的战区- 第2部分",
+    "type": "anime",
+    "info": "12话 /  2021年10月2日 / 石井俊匡 / 安里アサト（「電撃文庫」刊） / 川上哲也",
+    "url": "https://bangumi.tv/subject/331887",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/85/0e/331887_rZdb9.jpg",
+      "local_path": "thumbnails/331887.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "A-1Pictures",
+      "石井俊匡",
+      "2021",
+      "轻小说改",
+      "TV",
+      "萝卜"
+    ],
+    "comment": "“所谓轻小说就是能让人以轻松的心态观看的小说.”→ 抱着轻松的心态看确实观感不错, 虽然剧情核心还是与第一季同样地单一. //不觉得这很酷吗? 我觉得太酷了, 很符合我对タチコマ的想象, 重火力并带着湿件. 可惜胶卖太差绝版了, 现在真是死贵.// 比同时代竞品好太多了, 这么一看确实拍的不错. 二期里魔怔设定的影响小了挺多, 观感也好了不少. //作者也太精德了点b38",
+    "date": "2022-11-22",
+    "date_raw": "2022-11-22",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=7#item_331887"
+  }
+}

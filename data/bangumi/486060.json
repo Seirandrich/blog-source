@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 486060,
+  "subject": {
+    "name": "IX",
+    "name_cn": "",
+    "type": "book",
+    "info": "2003-02-10 / 古橋秀之 / メディアワークス(発行)／角川書店(発売) / 217",
+    "url": "https://bangumi.tv/subject/486060",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/f8/c9/486060_ZgLG1.jpg",
+      "local_path": "thumbnails/486060.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "電撃文庫",
+      "古橋秀之",
+      "轻小说",
+      "2003",
+      "raw"
+    ],
+    "comment": "起名品味就日本人而言还算是勉强有的. 不过为了华风尽挑生僻词, 真中国人读起来很困难啊(笑, 除了拟声词完全没有片假名倒是很不错很中华fantasy…//感觉一开始古桥就想写一个郭靖, 但是郭靖的戆直却被写成了丁真的野性……毕竟连故事过半才发现对方是女儿身的黄蓉桥段都来了, 考虑到女主的懐っこさ大概也确实对标. 但鬼子大抵还是不懂何为侠之大者的.//草这武林Magus写的也太草莓麻婆豆腐了, 像是个抄了一堆divination卷轴的bladesinging用五行词条包装了一下//最后黑幕还来个练葵花宝典的, 绷//虽然味道真的怪而且像是长篇只写了个开头但确实有趣, 而且不得不说古桥文笔是真的好. 后记里说自己想写偏动作的文章打戏也确实好看. 就是感觉你那么多金庸算是白看了, 类形不类神但也没到画虎不成反类犬的地步, 起码画出来的还算是个猫科动物吧……",
+    "date": "2024-03-25",
+    "date_raw": "2024-3-25",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=6#item_486060"
+  }
+}

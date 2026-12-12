@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "subject_id": 446721,
+  "subject": {
+    "name": "いいけど、ナイショね。",
+    "name_cn": "想做也行、得要保密唷。",
+    "type": "book",
+    "info": "15话 /  2023-07-28 / 宮元一佐 / 茜新社 / 288",
+    "url": "https://bangumi.tv/subject/446721",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/52/41/446721_rdp0d.jpg",
+      "local_path": "thumbnails/446721.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "NSFW",
+      "2023"
+    ],
+    "comment": "收录了宮元一佐老师早期在girls for M上的短篇, 黑山羊那篇这才是恶魔姐姐系列一般来说该有的结局嘛(草",
+    "date": "2023-10-28",
+    "date_raw": "2023-10-28",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=11#item_446721"
+  }
+}

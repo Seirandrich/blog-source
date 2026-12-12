@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 308085,
+  "subject": {
+    "name": "翼の帰る処 5 ―蒼穹の果てへ― 下",
+    "name_cn": "",
+    "type": "book",
+    "info": "2016-09-26 / 妹尾 ゆふ子 / 幻冬舎コミックス / 373",
+    "url": "https://bangumi.tv/subject/308085",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/81/fa/308085_c1N7m.jpg",
+      "local_path": "thumbnails/308085.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2016",
+      "轻小说",
+      "分卷",
+      "幻冬舎"
+    ],
+    "comment": "看完结卷的时候满脑子都在响『宇宙を駆ける』, 充分地怀疑妹尾ゆふ子老头二三十岁的时候看过Z. 「俺の身体、みんなに貸すぞ！」.jpg 看了10卷后只能感叹这种平淡的行文是作者特色了——也的确很贴合主角的性格, 哪怕真正收尾只用了1/6卷不到的篇幅也并未让人感到仓促, 反倒是给人以“确实会如此啊”之感. 就是最后两卷翻译水平感觉下降了不少, 也有可能是作者词穷. 过几天抽空去看看剧场版Z吧还是.",
+    "date": "2023-04-02",
+    "date_raw": "2023-4-2",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=14#item_308085"
+  }
+}

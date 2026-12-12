@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 22267,
+  "subject": {
+    "name": "星界の戦旗",
+    "name_cn": "星界的战旗",
+    "type": "book",
+    "info": "1996-12-11 / 早川書房",
+    "url": "https://bangumi.tv/subject/22267",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/79/00/22267_eC8ve.jpg",
+      "local_path": "thumbnails/22267.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "轻小说",
+      "1996",
+      "森冈浩之",
+      "ハヤカワ文庫"
+    ],
+    "comment": "虽然不忍看完但还是看完了熟肉，生肉全集不是白买了吗？不过凡是涉及到男女主角互动的段落我都去翻了生肉比照阅读，也算是一种精读了。//军事贵族的太空军国首都失陷确实有点476年的味道，但是太空靖国神社都出来了还是有点...//再写一卷吧老登，我什么都会做的，买三本也行。//其实星界系列做的很有意思的一点是不少笔墨放在了基因飞升的星际国家的政体稳定性和独特价值观上，所以应该也不用担心东西大分裂这种事情吧。另一个非常有趣的地方是很多照搬自电气时代之前的航海或海战的设定。也许去掉拉菲尔和津特的互动，最有趣的就是这两点了。",
+    "date": "2024-12-02",
+    "date_raw": "2024-12-2",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect#item_22267"
+  }
+}

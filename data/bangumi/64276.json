@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 64276,
+  "subject": {
+    "name": "BLACK LAGOON オマケ漫画",
+    "name_cn": "黑礁 特典小剧场",
+    "type": "anime",
+    "info": "7话 /  2009年12月23日",
+    "url": "https://bangumi.tv/subject/64276",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/d7/82/64276_1M8WL.jpg",
+      "local_path": "thumbnails/64276.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "OVA",
+      "MADHouse",
+      "2009",
+      "漫画改"
+    ],
+    "comment": "有一种超现实的美, 正好缓解一下被本篇压抑无处排泄的情绪……",
+    "date": "2023-03-06",
+    "date_raw": "2023-3-6",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=4#item_64276"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 45164,
+  "subject": {
+    "name": "機動戦士Vガンダム SCORE II",
+    "name_cn": "",
+    "type": "music",
+    "info": "1993-11-17 / karak、小峰公子、黒田由美(市原由美)",
+    "url": "https://bangumi.tv/subject/45164",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/49/34/45164_H8taH.jpg",
+      "local_path": "thumbnails/45164.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "千住明",
+      "OST",
+      "1993"
+    ],
+    "comment": "",
+    "date": "2023-01-27",
+    "date_raw": "2023-1-27",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/music/list/seiran/collect#item_45164"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 290114,
+  "subject": {
+    "name": "ゼノブレイド ディフィニティブ エディション",
+    "name_cn": "异度神剑 终极版",
+    "type": "game",
+    "info": "2020年5月29日 / Nintendo Switch 2、Nintendo Switch / RPG",
+    "url": "https://bangumi.tv/subject/290114",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/86/04/290114_aPUqP.jpg",
+      "local_path": "thumbnails/290114.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "JRPG",
+      "高橋哲哉",
+      "2020",
+      "NS",
+      "Monolith",
+      "emulator"
+    ],
+    "comment": "Odysseia//时隔4年整的ryujinx二周目//进度刚见到梅莉亚. 还是别二周目了, 本想每天推一点当放松顺带“追忆青春”, 但现在天天累的不行自顾不暇更没心思通马桶了——虽然キズナダイアグラム这东西也让手上的马桶搋子上的矢臭轻减了几分, 也是一种subquest的设计艺术. 平心而论10年时能以WiiU的机能做出准无缝的大地图是相当震撼的, 但本系列不管是脚本水平还是地图设计都没有任何见长的倾向. 除了人设一代比一代色之外很难说续作有什么进步可言(3代真的更色了吗, 我姑且蒙古), 致敬传奇色情漫画家saitom. (不要提音乐, 一代曲是我心中的SOTA, 二代尼娅处刑曲外根本没有印象深刻的曲子, 三代怕是跟法老控流水线相差无几.) TBH如果哪天我真会再次尝试重新打这游戏, 可能就是monolith发癫+产能爆发做了梅梅的后宫结局吧(笑",
+    "date": "2024-11-24",
+    "date_raw": "2024-11-24",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect#item_290114"
+  }
+}

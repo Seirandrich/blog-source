@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 309091,
+  "subject": {
+    "name": "さよなら異世界、またきて明日",
+    "name_cn": "同异界道别，与明日相约",
+    "type": "book",
+    "info": "2020-02-20 / 風見鶏 / KADOKAWA",
+    "url": "https://bangumi.tv/subject/309091",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/10/5a/309091_nNnJ1.jpg",
+      "local_path": "thumbnails/309091.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "轻小说",
+      "2020",
+      "ファンタジア文庫"
+    ],
+    "comment": "二人の旅のラノベ、その三。暖かくて瑞々しい異世界物語。料理上手な異世界からの少年と絵という半分の人生の意味を持つのハーフエルフの少女は大切なものを探すために、半壊の世界で旅行する。ヒロインは小さい鳥のようなかわいい人。見ず知らずから顔馴染みへの二人の日々は心を捉えた。旅で人々は出会った、旅で人々は離れた。様々な人は様々な人生を持って、様々な経験を届く。「他者」によって自身のエゴを豊かにすることはが旅の醍醐味だ。//第2巻はtransgender-friendlyすぎ。もしこのテーマは「多様性」として有名なCRPGのサイドクエストにいったら当然に問題ない。しかも古臭すぎな良い終幕を果たす。//「二人の旅」ラノベの作家は現実生活を一人ぼっち旅する、ちょっと安心した。自身最奥な欲望を外部化され、小説に変えた。これがいわゆる作家性というfetishの泉だ。",
+    "date": "2023-11-25",
+    "date_raw": "2023-11-25",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=11#item_309091"
+  }
+}

@@ -1,0 +1,36 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { Image } from 'astro:assets';
+import { displayDate } from '../lib/posts';
+import { postTitle, postExcerpt } from '../lib/summaries';
+import { tagArchiveUrl } from '../lib/tags';
+
+interface Props {
+  entry: CollectionEntry<'posts'>;
+  featured?: boolean;
+}
+const { entry, featured = false } = Astro.props;
+const title = postTitle(entry);
+const url = `/post/${entry.data.slug}/`;
+const excerpt = featured ? postExcerpt(entry.body ?? '', title) : '';
+---
+<article class:list={['post-summary', { 'post-featured': featured, 'post-with-cover': Boolean(entry.data.cover) }]} data-slug={entry.data.slug}>
+  <div class="post-copy">
+  <div class="meta">
+    <time datetime={entry.data.date.toISOString()}>{displayDate(entry.data.date)}</time>
+    {entry.data.draft && <span class="draft-label">草稿预览</span>}
+    {entry.data.pinned && <span>置顶</span>}
+  </div>
+  {featured ? <h1><a href={url}>{title}</a></h1> : <h2><a href={url}>{title}</a></h2>}
+  {entry.data.tags.length > 0 && <ul class="summary-tags" aria-label="文章标签">
+    {entry.data.tags.map(tag => <li><a href={tagArchiveUrl(tag)}>{tag}</a></li>)}
+  </ul>}
+  {featured && <>
+    <p class="post-excerpt">{excerpt}</p>
+    <a class="read-more" href={url} aria-label={`阅读全文：${title}`}>阅读全文 <span aria-hidden="true">→</span></a>
+  </>}
+  </div>
+  {entry.data.cover && <a class="summary-cover" href={url} aria-label={`阅读全文：${title}`} tabindex="-1">
+    <Image src={entry.data.cover} alt="" width={Math.min(featured ? 960 : 640, entry.data.cover.width)} format="webp" quality={85} loading={featured ? 'eager' : 'lazy'} />
+  </a>}
+</article>

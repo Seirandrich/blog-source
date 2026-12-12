@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "entity_type": "character",
+  "entity_id": 100656,
+  "name": "Arueshalae",
+  "name_cn": "爱露纱蕾",
+  "info": "变节的女恶魔实乃族群中的罕见个体。一个魅魔背叛了邪恶势力，希望能够改变自己的恶毒本性。\r\n圣教军并不信任她，他们有充分的理由，毕竟连这个魅魔自己都不能完全信任自己。\r\n怪物踏上了救赎的荆棘之路，但能否把它走到尽头呢？\r\n\r\n喜欢的食物：\r\n颅骨莓馅饼：获得持续一天的1点快速回复",
+  "infobox": [
+    {
+      "key": "简体中文名",
+      "value": "爱露纱蕾"
+    },
+    {
+      "key": "别名",
+      "value": []
+    },
+    {
+      "key": "性别",
+      "value": "女"
+    },
+    {
+      "key": "阵营",
+      "value": "混乱中立"
+    },
+    {
+      "key": "种族",
+      "value": "恶魔（晋升魅魔）"
+    },
+    {
+      "key": "职业",
+      "value": "游侠（谍报专家）"
+    },
+    {
+      "key": "信仰",
+      "value": "德丝娜"
+    },
+    {
+      "key": "性取向",
+      "value": "不限"
+    },
+    {
+      "key": "CV",
+      "value": "Nikki Thomas"
+    }
+  ],
+  "cover": {
+    "source_url": "https://lain.bgm.tv/r/400/pic/crt/l/f5/15/100656_crt_DTPl7.jpg?r=1635557919",
+    "local_path": "../thumbnails/character-100656.jpg"
+  },
+  "source": {
+    "method": "bangumi_api_v0",
+    "url": "https://api.bgm.tv/v0/characters/100656",
+    "catalog_ids": [
+      51838
+    ]
+  }
+}

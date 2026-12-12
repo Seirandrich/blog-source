@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 34270,
+  "subject": {
+    "name": "烙印の紋章 01 たそがれの星に竜は吠える",
+    "name_cn": "",
+    "type": "book",
+    "info": "2008-05-10 / 杉原 智則 / アスキーメディアワークス / 332",
+    "url": "https://bangumi.tv/subject/34270",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/1e/29/34270_jp.jpg",
+      "local_path": "thumbnails/34270.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "轻小说",
+      "杉原智則",
+      "2008",
+      "分卷",
+      "電撃文庫"
+    ],
+    "comment": "复国孑遗+低魔世界观, 展开还算有趣, 希望后面能把握住. 角色年龄偏低是10年代的时代潮流吗?",
+    "date": "2023-03-25",
+    "date_raw": "2023-3-25",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=15#item_34270"
+  }
+}

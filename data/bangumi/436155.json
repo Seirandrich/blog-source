@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 436155,
+  "subject": {
+    "name": "蒼き鋼のアルペジオ (25)",
+    "name_cn": "",
+    "type": "book",
+    "info": "2023-06-29 / ArkPerformance / 少年画報社 / 180",
+    "url": "https://bangumi.tv/subject/436155",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/f6/4d/436155_Z6x99.jpg",
+      "local_path": "thumbnails/436155.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "漫画",
+      "分卷",
+      "2023",
+      "raw"
+    ],
+    "comment": "「牢伊, 想你了」与「孩子(单数), 我回来了」. 越来越戏谑化的表达让一口气追完连载的人有些难以适应, 但如果单是每个月看月刊大概是没啥感觉的吧. 回头把26卷也买了, 祝他长寿.",
+    "date": "2024-02-05",
+    "date_raw": "2024-2-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=7#item_436155"
+  }
+}

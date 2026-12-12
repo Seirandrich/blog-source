@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 980,
+  "subject": {
+    "name": "BLACK LAGOON The Second Barrage",
+    "name_cn": "黑礁 The Second Barrage",
+    "type": "anime",
+    "info": "12话 /  2006年10月2日 / 片渕須直 / 広江礼威（小学館「月刊サンデーGX」連載中） / 筱雅律",
+    "url": "https://bangumi.tv/subject/980",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/d7/9a/980_b715Q.jpg",
+      "local_path": "thumbnails/980.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 10,
+    "tags": [
+      "MADHouse",
+      "TV",
+      "2006",
+      "广江礼威",
+      "片渕須直",
+      "漫画改"
+    ],
+    "comment": "沉重的叫人缓不过气来, 虽然人物塑造上有用力过猛之嫌. 我对cult镜头一向是没好感的, 我相信这种猎奇刻画必然存在更好的替代品. 配角十分立体, 毕竟要么是贯穿全片的重要配角要么是单元剧的antagonist, 人物设置值得称道. 三个故事的节奏和情感基调都搭配的很合适, 观影体验很舒适(虽然的确很沉重). 另外桑岛法子我喜欢你啊! 考虑到给我带来了半个月的低潮期余震, 出于戏外因素把分打满.",
+    "date": "2023-03-06",
+    "date_raw": "2023-3-6",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=4#item_980"
+  }
+}

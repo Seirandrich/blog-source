@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 175457,
+  "subject": {
+    "name": "一人之下 the outcast",
+    "name_cn": "一人之下",
+    "type": "anime",
+    "info": "12话 /  2016年7月8日 / 王昕 / 米二(动漫堂) / kiribon",
+    "url": "https://bangumi.tv/subject/175457",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/e4/6d/175457_rNBX8.jpg",
+      "local_path": "thumbnails/175457.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "中国",
+      "2016",
+      "TV",
+      "漫画改",
+      "腾讯"
+    ],
+    "comment": "片头曲挺好，风格也挺好，中文CV也不棒读能看下去。女主角的四川话也还行，作为西南官话区土著我是没什么意见。可惜啊没法让日配版的早见沙织说四川话。有机会也该去看一遍日配版了，毕竟有砂纸。讲点儿中国特色奇幻故事也挺好，我没意见。就是查了一下发现这也有悼明之作，难绷。第一季算是交代世界观吧，也没有说观感有很差的地方。",
+    "date": "2026-01-13",
+    "date_raw": "2026-1-13",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect#item_175457"
+  }
+}

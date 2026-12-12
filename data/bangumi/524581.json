@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 524581,
+  "subject": {
+    "name": "羅刹鬼 美女と野獣のプリズンブレイク",
+    "name_cn": "",
+    "type": "book",
+    "info": "2024-11-08 / 赤だし滑子 / フランス書院",
+    "url": "https://bangumi.tv/subject/524581",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/97/fd/524581_2TqwS.jpg",
+      "local_path": "thumbnails/524581.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "轻小说",
+      "NSFW",
+      "2024",
+      "WEB"
+    ],
+    "comment": "恭喜书籍化! 神人R18文, 也是一种美女与野兽. 开始以为是一种斯德哥尔摩构文, 但玩笑一样的世界观铺陈的其实相当厉害. 某种意义上跟86有点像——虽然86又远不如带上她的眼睛. 当然这一本也不如. 膣内モールスコード的梗在もず老师的黄本里看过了所以其实并不新鲜(笑",
+    "date": "2024-11-18",
+    "date_raw": "2024-11-18",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=2#item_524581"
+  }
+}

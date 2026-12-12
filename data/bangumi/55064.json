@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 55064,
+  "subject": {
+    "name": "マグダラで眠れ",
+    "name_cn": "梦沉抹大拉",
+    "type": "book",
+    "info": "2012-07-10 / アスキー・メディアワークス",
+    "url": "https://bangumi.tv/subject/55064",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/f5/6e/55064_b9kmb.jpg",
+      "local_path": "thumbnails/55064.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "2012",
+      "轻小说",
+      "支倉凍砂",
+      "電撃文庫"
+    ],
+    "comment": "每一本的结构也太相似——危机，妥协，绝处逢生，再就是关系的进步。相当的八股啊。//好想要爱照顾人的白毛兽耳娘小女友，好想要。//我还以为初中化学科普最多到黑火药为止，黄火药也太未来科技了吧。这研发惩罚得多高啊。//这类有着架空历史背景的小说最后一卷金手指等级开的特别高是不是什么惯例？我觉得best支仓还是wee。",
+    "date": "2025-01-22",
+    "date_raw": "2025-1-22",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect#item_55064"
+  }
+}

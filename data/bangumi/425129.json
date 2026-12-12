@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 425129,
+  "subject": {
+    "name": "火狩りの王 第2シーズン",
+    "name_cn": "狩火之王 第二季",
+    "type": "anime",
+    "info": "10话 /  2024年1月14日 / 西村純二 / 日向理恵子（「火狩りの王」ほるぷ出版 刊） / 齋藤卓也",
+    "url": "https://bangumi.tv/subject/425129",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/86/35/425129_VlMa1.jpg",
+      "local_path": "thumbnails/425129.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "押井守",
+      "西村纯二",
+      "川井宪次",
+      "轻小说改",
+      "SIGNAL.MD"
+    ],
+    "comment": "例のメシア御伽話//“重建共同体”——某人的精神状态疑似已经从永远等不到的弥赛亚演变成了期待一个空对空的弥赛亚的降临. 罢了, 我是真的非常喜欢川井宪次的配乐.",
+    "date": "2024-03-24",
+    "date_raw": "2024-3-24",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=3#item_425129"
+  }
+}

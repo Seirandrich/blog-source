@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "entity_type": "subject",
+  "entity_id": 14271,
+  "name": "イリヤの空、UFOの夏 コミック",
+  "name_cn": "伊里野的天空、UFO的夏天 Comic",
+  "info": "淺羽直之是園原中學校的二年級學生。隸屬於非公認的游擊新聞部的他，和部長水前寺邦博在暑假期間過者到後山尋找UFO的日子。在園原有個UFO傳聞不斷的著名空軍基地，水前寺在探索它的秘密。不過花了整個暑假，仍然沒有得到任何關於UFO的成果。\r\n\r\n暑假的最後一晚，想留下一些回憶的淺羽潛入了學校的游泳池，在那裡遇見了名為伊里野加奈的神秘少女。還不能了解狀況的淺羽，才剛接觸了伊里野，馬上就出現了自稱伊里野哥哥的謎之男子，將伊里野帶走了。\r\n\r\n翌日的開學日，伊里野轉進了淺羽所就讀的班級。因為事件被班上同學孤立的伊里野，與十分在意伊里野的淺羽，還有圍繞在少女周圍的各式各樣奇妙謎團。淺羽直之的UFO之夏，就在夏天的微風當中悄悄地開始了。\r\n\r\n這是個少年和少女交織而成，淡淡而悲傷的科幻青春故事。",
+  "infobox": [
+    {
+      "key": "中文名",
+      "value": "伊里野的天空、UFO的夏天 Comic"
+    },
+    {
+      "key": "出版社",
+      "value": "アスキー・メディアワークス"
+    },
+    {
+      "key": "连载杂志",
+      "value": "電撃「マ)王"
+    },
+    {
+      "key": "发售日",
+      "value": "2008-06-27"
+    },
+    {
+      "key": "开始",
+      "value": "2007-10"
+    },
+    {
+      "key": "结束",
+      "value": "2009-03"
+    },
+    {
+      "key": "册数",
+      "value": "2"
+    },
+    {
+      "key": "Credit",
+      "value": "wiki"
+    }
+  ],
+  "cover": {
+    "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c0/cc/14271_9Ye1b.jpg",
+    "local_path": "../thumbnails/subject-14271.jpg"
+  },
+  "source": {
+    "method": "bangumi_api_v0",
+    "url": "https://api.bgm.tv/v0/subjects/14271",
+    "catalog_ids": []
+  },
+  "subject_type": "book"
+}

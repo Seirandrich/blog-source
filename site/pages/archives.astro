@@ -1,0 +1,84 @@
+---
+import Base from '../layouts/Base.astro';
+import { visiblePosts, displayDate } from '../lib/posts';
+import { postTitle } from '../lib/summaries';
+import { tagArchiveId, tagArchiveUrl } from '../lib/tags';
+
+const entries = (await visiblePosts()).filter(entry => !entry.data.unlisted);
+const rows = entries.map(entry => ({ entry, title: postTitle(entry) }));
+const years = [...new Set(rows.map(({ entry }) => displayDate(entry.data.date).slice(0, 4)))];
+const tags = [...new Set(rows.flatMap(({ entry }) => entry.data.tags))];
+const tagGroups = tags.map(tag => ({ tag, rows: rows.filter(({ entry }) => entry.data.tags.includes(tag)) }));
+---
+<Base title="归档">
+  <h1>归档</h1>
+  <nav class="archive-index" aria-label="归档方式">
+    <a href="#archive-by-date" data-archive-view="date" aria-current="true">按时间</a>
+    <a href="#archive-by-tag" data-archive-view="tag">按标签</a>
+  </nav>
+  <section id="archive-by-date" class="archive-section" aria-labelledby="date-archive-heading">
+    <h2 id="date-archive-heading">按时间</h2>
+    {years.map(year => <section>
+      <h3>{year}</h3>
+      <ul class="archive-list">{rows.filter(({ entry }) => displayDate(entry.data.date).startsWith(year)).map(({ entry, title }) => <li>
+        <time datetime={entry.data.date.toISOString()}>{displayDate(entry.data.date)}</time>
+        <a href={`/post/${entry.data.slug}/`}>{title}</a>
+      </li>)}</ul>
+    </section>)}
+  </section>
+  <section id="archive-by-tag" class="archive-section" aria-labelledby="tag-archive-heading" hidden>
+    <h2 id="tag-archive-heading">按标签</h2>
+    {tagGroups.length === 0 ? <p class="empty">暂无带标签的文章。</p> : <>
+      <nav class="archive-tag-index" aria-label="标签目录">
+        {tagGroups.map(({ tag, rows }) => <a href={tagArchiveUrl(tag)} data-archive-tag={tagArchiveId(tag)}>{tag}<span>{rows.length}</span></a>)}
+      </nav>
+      {tagGroups.map(({ tag, rows }) => <section id={tagArchiveId(tag)} class="archive-tag-group" aria-labelledby={`${tagArchiveId(tag)}-heading`} hidden>
+        <h3 id={`${tagArchiveId(tag)}-heading`}>{tag}<span>{rows.length} 篇</span></h3>
+        <ul class="archive-list">{rows.map(({ entry, title }) => <li>
+          <time datetime={entry.data.date.toISOString()}>{displayDate(entry.data.date)}</time>
+          <a href={`/post/${entry.data.slug}/`}>{title}</a>
+        </li>)}</ul>
+      </section>)}
+    </>}
+  </section>
+</Base>
+
+<script>
+  const dateView = document.querySelector<HTMLElement>('#archive-by-date');
+  const tagView = document.querySelector<HTMLElement>('#archive-by-tag');
+  const controls = document.querySelector<HTMLElement>('.archive-index');
+  const groups = Array.from(document.querySelectorAll<HTMLElement>('.archive-tag-group'));
+  const viewLinks = document.querySelectorAll<HTMLAnchorElement>('[data-archive-view]');
+  const tagLinks = document.querySelectorAll<HTMLAnchorElement>('[data-archive-tag]');
+
+  function setCurrent(link: HTMLAnchorElement, current: boolean) {
+    if (current) link.setAttribute('aria-current', 'true');
+    else link.removeAttribute('aria-current');
+  }
+
+  function updateArchiveView() {
+    if (!dateView || !tagView) return;
+    let fragment = '';
+    try { fragment = decodeURIComponent(window.location.hash.slice(1)); }
+    catch { /* An invalid fragment falls back to the default date view. */ }
+    // Returning to the top should preserve the currently selected archive view.
+    if (fragment === 'top') return;
+
+    const requestedGroup = groups.find(group => group.id === fragment);
+    const showTags = fragment === 'archive-by-tag' || Boolean(requestedGroup);
+    const selectedGroup = showTags ? requestedGroup ?? groups[0] : undefined;
+
+    dateView.hidden = showTags;
+    tagView.hidden = !showTags;
+    groups.forEach(group => { group.hidden = group !== selectedGroup; });
+    viewLinks.forEach(link => setCurrent(link, link.dataset.archiveView === (showTags ? 'tag' : 'date')));
+    tagLinks.forEach(link => setCurrent(link, link.dataset.archiveTag === selectedGroup?.id));
+
+    if (fragment === 'archive-by-date' || showTags) {
+      controls?.scrollIntoView({ block: 'start' });
+    }
+  }
+
+  updateArchiveView();
+  window.addEventListener('hashchange', updateArchiveView);
+</script>

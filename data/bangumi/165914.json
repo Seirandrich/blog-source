@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 165914,
+  "subject": {
+    "name": "The Halfling's Gem",
+    "name_cn": "半身人的宝石",
+    "type": "book",
+    "info": "25话 /  1990 / R. A. Salvatore / Wizards of the Coast / 384",
+    "url": "https://bangumi.tv/subject/165914",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/f7/e9/165914_us.jpg",
+      "local_path": "thumbnails/165914.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "1990",
+      "轻小说",
+      "分卷"
+    ],
+    "comment": "谔谔看到后面Salvatore直接明示小崔错过了catti-brie在他还是流浪者时期不懂得爱为何物时对他投射的爱, 我以为要金庸范式了, 凡武功高强者必爱而不得, 而且catti总有种下一辈人的养女儿/忘年交之感. 但查了下forgotten realm wiki 看到小崔在08年的小说里和寿限将至的catti结婚完人死了之后冥土追魂给她拉回来, 20年的小说里生了个女儿; 原配Wulfgar死于小崔亲姐的焦油怪后来又被拉出来复活失忆整这么一大通……我就觉得还是让连载小说里的英雄们好好休息一下吧, 真烂俗肥皂剧啊.",
+    "date": "2023-09-09",
+    "date_raw": "2023-9-9",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=12#item_165914"
+  }
+}

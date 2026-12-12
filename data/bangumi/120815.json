@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 120815,
+  "subject": {
+    "name": "僕らはみんな河合荘 (6)",
+    "name_cn": "",
+    "type": "book",
+    "info": "8话 /  2014-11-29 / 宮原るり / 少年画報社 / 180",
+    "url": "https://bangumi.tv/subject/120815",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/8c/49/120815_mAltb.jpg",
+      "local_path": "thumbnails/120815.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2014",
+      "分卷",
+      "漫画",
+      "raw"
+    ],
+    "comment": "愤怒地在单行本条目骂人, 甚至还非常想打破分卷不打分的惯例给个超低分. 女作者画东西是不是不加试情牡马就不会玩? 还男女主各塞一个, 牝马也来试情是吧. 太低能了10年前这套日常-误解-解除误解感情加深回到日常的王道循环, 没活真的大可以不整不用整烂的, 构图上极度刻意的误解视觉效果(指这本最后一话)看的我都想笑. 是单纯没有安定地加深感情的手段——加深感情有很多契机, 但因为危机意识是最蠢的几种之一——还是连载销量不好要来点爆的啊? 还是根据设定集里作者说的很喜欢这个试情牝马要给他强行加戏? 看了下时间线这几篇逆天的大概在动画播完之后连载, 是不是急着造话题啊? 唉商业漫画, 唉女作者, 真得猛猛捏鼻臭不可闻. 去比对动画内容的时候还看到单集评论下满满的“比起贵乱还是喜欢这种”, 对比之下只能说亦是一种幽默了.",
+    "date": "2024-02-22",
+    "date_raw": "2024-2-22",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=6#item_120815"
+  }
+}

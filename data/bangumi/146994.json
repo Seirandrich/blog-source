@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 146994,
+  "subject": {
+    "name": "だがしかし",
+    "name_cn": "粗点心战争",
+    "type": "anime",
+    "info": "12话 /  2016年1月7日 / 高柳滋仁 / コトヤマ（小学館「週刊少年サンデー」連載） / 神本兼利",
+    "url": "https://bangumi.tv/subject/146994",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/a9/23/146994_7SYIy.jpg",
+      "local_path": "thumbnails/146994.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2016",
+      "TV",
+      "Feel.",
+      "漫画改"
+    ],
+    "comment": "",
+    "date": "2025-03-16",
+    "date_raw": "2025-3-16",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=2#item_146994"
+  }
+}

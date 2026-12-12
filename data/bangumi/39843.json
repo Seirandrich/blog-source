@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 39843,
+  "subject": {
+    "name": "乙女ゲーの攻略対象になりました…。",
+    "name_cn": "女性向游戏攻略对象竟是我...！？",
+    "type": "book",
+    "info": "2012-01-07 / 秋目人 / アスキー・メディアワークス",
+    "url": "https://bangumi.tv/subject/39843",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/24/22/39843_s3T2t.jpg",
+      "local_path": "thumbnails/39843.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 5,
+    "tags": [
+      "秋目人",
+      "轻小说",
+      "2012",
+      "電撃文庫"
+    ],
+    "comment": "《骗王》同作者作品, 看起来标题比较「轻」一点就蹲坑的时候顺便翻了下. 流水剧情混着无趣的哏, 只能说毫无特色可言, 被腰斩也只能说死得其所了. 不过感觉看了看出版时间, 算是最早对乙ゲー下手的男性向厕纸之一了?",
+    "date": "2023-05-05",
+    "date_raw": "2023-5-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=13#item_39843"
+  }
+}

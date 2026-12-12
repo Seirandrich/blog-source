@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 44596,
+  "subject": {
+    "name": "機動戦士クロスボーン・ガンダム",
+    "name_cn": "机动战士海盗高达",
+    "type": "book",
+    "info": "27话 /  1995-03-10 / 長谷川裕一 / 角川書店",
+    "url": "https://bangumi.tv/subject/44596",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/9d/73/44596_c97w6.jpg",
+      "local_path": "thumbnails/44596.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "长谷川裕一",
+      "1994",
+      "萝卜",
+      "高达",
+      "漫画"
+    ],
+    "comment": "海盗的机设太帅了! 既不是真正的大人物, 也不是连历史的注脚都算不上的小人物的游侠风味冒险故事实在是够味, 完全具有与UC续作相配的高水准. 托比亚那段锐评NT配着火箭发射的场景颇有人放弃Ubermensch而选择成为人的人类赞歌的意味; 两对小情侣看着都很让人舒心. 长谷川的画风最开始看起来觉得镜头很乱, 看多了就习惯不少. 话说连マクロス的版权都能和解, 还是希望有生之年能看到动起来的F97.",
+    "date": "2022-11-07",
+    "date_raw": "2022-11-7",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=16#item_44596"
+  }
+}

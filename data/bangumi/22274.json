@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 22274,
+  "subject": {
+    "name": "星界の紋章〈1〉帝国の王女",
+    "name_cn": "",
+    "type": "book",
+    "info": "1996-04 / 森岡 浩之 / 早川書房 / 269",
+    "url": "https://bangumi.tv/subject/22274",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/9f/12/22274_jp.jpg",
+      "local_path": "thumbnails/22274.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "森冈浩之",
+      "轻小说",
+      "1996",
+      "分卷",
+      "ハヤカワ文庫"
+    ],
+    "comment": "要完整展现拉斐尔的魅力, 文字和川澄绫子二者缺一不可. 小说的世界观比tva完善不少.//重读日文版, 有被黑船情结戳到笑点. 尤其是考虑两边的起源——这下不忘国耻了. 这本完全就是设定书嘛. 文字和语法分外简单, 我这种初心者都能啃动.",
+    "date": "2022-10-16",
+    "date_raw": "2022-10-16",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=16#item_22274"
+  }
+}

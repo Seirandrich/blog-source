@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "subject_id": 8484,
+  "subject": {
+    "name": "機動警察パトレイバー",
+    "name_cn": "机动警察",
+    "type": "anime",
+    "info": "47话 /  1989年10月11日 / 吉永尚之 / ヘッドギア（「週刊少年サンデー」連載中） / 高田明美",
+    "url": "https://bangumi.tv/subject/8484",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/d7/c1/8484_K4VAE.jpg",
+      "local_path": "thumbnails/8484.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "押井守",
+      "SUNRISE",
+      "1989",
+      "吉永尚之",
+      "漫画改",
+      "川井宪次",
+      "萝卜",
+      "TV",
+      "伊藤和典"
+    ],
+    "comment": "换皮警署单元剧, 主线做的并不算出彩, 但出彩的日常部分感觉看多了就腻了, 先前甚至严格控制在一天一集都有点懒得看了.//这种“I want to have a pure time, everyone\\'s a noble mind”的上世纪公务员肥皂剧特有的纯良让人想escape from reality.",
+    "date": "2022-11-27",
+    "date_raw": "2022-11-27",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=7#item_8484"
+  }
+}

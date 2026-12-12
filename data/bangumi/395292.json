@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 395292,
+  "subject": {
+    "name": "サキュバス喚んだら義母が来た！？",
+    "name_cn": "召唤魅魔结果义母来了！？",
+    "type": "anime",
+    "info": "2话 /  2022年11月4日 / 『サキュバス喚んだら母が来た！？』(チンジャオ娘。)",
+    "url": "https://bangumi.tv/subject/395292",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/cf/c5/395292_aZ8nu.jpg",
+      "local_path": "thumbnails/395292.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "雷火剣",
+      "OVA",
+      "2022",
+      "漫画改",
+      "NSFW"
+    ],
+    "comment": "记得原作是亲妈(草), 男主还叫孝(takashi). 这下真贻孝大方了.",
+    "date": "2023-02-11",
+    "date_raw": "2023-2-11",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=5#item_395292"
+  }
+}

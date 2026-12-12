@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 320841,
+  "subject": {
+    "name": "犬釘を撃て!",
+    "name_cn": "",
+    "type": "book",
+    "info": "2020-11-26 / 伊図透 / 双葉社 / 240",
+    "url": "https://bangumi.tv/subject/320841",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/10/7d/320841_i06B9.jpg",
+      "local_path": "thumbnails/320841.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2020",
+      "漫画",
+      "raw"
+    ],
+    "comment": "难得一见的严肃主题涵盖了从恪守传统与道德甚于法律的一方律贼式的人物到manifested destiny下的原住民. 但不得不说一堆片假名人名和差别不那么大的脸真是看不明白, 最后几章对着第一部分结束给的那个人物关系表翻了好几遍才知道谁是谁. 铳座上的乌图娜大概值得一看?",
+    "date": "2024-06-26",
+    "date_raw": "2024-6-26",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=4#item_320841"
+  }
+}

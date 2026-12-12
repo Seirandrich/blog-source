@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 207203,
+  "subject": {
+    "name": "ACE COMBAT 7 SKIES UNKNOWN",
+    "name_cn": "皇牌空战7：未知天空",
+    "type": "game",
+    "info": "2019年1月17日 / Nintendo Switch、PS4、Xbox One等 / STG",
+    "url": "https://bangumi.tv/subject/207203",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/4c/54/207203_EZja2.jpg",
+      "local_path": "thumbnails/207203.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "2019",
+      "Xbox",
+      "NBGI",
+      "STG"
+    ],
+    "comment": "2022疫情被迫宿舍禁足期间在对门宿舍好兄弟xsx上打通的一作. 好兄弟old ass全程手把手带飞, 总时长在20小时左右.\r\n\r\n4k+天气系统让我大为震撼, 小林启树的ost也挑不出什么问题. 战斗系统更是满足了一个从小就在谷歌地球上模拟飞行的人的幻想. 剧情内核还是纯纯的jrpg(笑). 成功被系列圈粉, 出新作我大概会买. 以及不是花瓶角的公主好顶赞.",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=4#item_207203"
+  }
+}

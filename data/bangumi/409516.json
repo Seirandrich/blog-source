@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 409516,
+  "subject": {
+    "name": "高嶺の花と放課後",
+    "name_cn": "高岭之花与放学后",
+    "type": "book",
+    "info": "罰印ペケ",
+    "url": "https://bangumi.tv/subject/409516",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/bf/c5/409516_dpiyD.jpg",
+      "local_path": "thumbnails/409516.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2020",
+      "Web",
+      "轻小说"
+    ],
+    "comment": "算是这个年代难能可贵的不是打着病娇噱头的正统系病娇作品了. 对于同样写过病娇系同人文的我而言算是很宝贵的阅读经验——在这个遍地重女但没人真的敢把病気写出来的版本敢于大胆地不计销量地给出这种描写和剧情发展是罕有的, 大概这就是Web的自由吧. 作者对于病娇的理解在后记里(在发病和发疯之间清醒地取得微妙的平衡),   我觉得还是比较言之有理的.",
+    "date": "2023-05-06",
+    "date_raw": "2023-5-6",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=13#item_409516"
+  }
+}

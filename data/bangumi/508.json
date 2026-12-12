@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 508,
+  "subject": {
+    "name": "茄子 アンダルシアの夏",
+    "name_cn": "茄子：安达卢西亚之夏",
+    "type": "anime",
+    "info": "1话 /  2003年7月26日 / 高坂希太郎 / 黒田硫黄「茄子」より（アフタヌーンKC所載） / 高坂希太郎",
+    "url": "https://bangumi.tv/subject/508",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/38/9b/508_E4776.jpg",
+      "local_path": "thumbnails/508.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "2003",
+      "MADHouse",
+      "OVA"
+    ],
+    "comment": "看到开头第一段他在平路准备和主将一起冲出peloton的时候按下机械campy特有的快速释放的时候我也完全に興奮した,  过来点个格子先. 该说不说你们cp就是比屎玛诺和屎拉姆有素质啊, 红蓝两个大厂能有这么燃的表现吗?//环西, 兔子, 如果再来个敢斗奖, 脑海里的人名就只剩下一个了.//配乐有点大制作, Gypsy guitar和flamenco都非常有味道, 还有嫂子Carmen真是人如其名……//Pepe对故乡的感情的别扭的难以言说的醍醐味也许就跟Andalucia的腌茄子味道一样吧, 我不知道, 我也没吃过, 我猜的. 也许这种味道就跟r1编出来的María Esther Vázquez的语录La patria no es la tierra, son los caminos que llevamos en el alma一样吧.",
+    "date": "2025-03-09",
+    "date_raw": "2025-3-9",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=2#item_508"
+  }
+}

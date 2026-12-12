@@ -1,0 +1,25 @@
+{
+  "name": "Eastern Reach decorative contours",
+  "selection": "first generated version, selected by the user",
+  "referenceSource": "https://d1lss44hh2trtw.cloudfront.net/assets/editorial/2018/10/poe1-worldmap2.jpg",
+  "region": "Eastern Reach, Eora",
+  "elevationData": false,
+  "generationPrompt": "media/backgrounds/generation-prompt.md",
+  "assets": {
+    "reference": {
+      "file": "media/backgrounds/references/eastern-reach.jpg",
+      "sha256": "cfef1dd8e53035a130b2900906156a5dd7e4474691e3bdf397b9bf2328d55457",
+      "bytes": 748727
+    },
+    "source": {
+      "file": "media/backgrounds/eastern-reach-contours-source.png",
+      "sha256": "49746085b206ba30b01b44f3f2acf36b44d2adc6859a3fd83f970cfab4e56541",
+      "bytes": 2904898
+    },
+    "published": {
+      "file": "media/backgrounds/eastern-reach-contours.webp",
+      "sha256": "c21d56b6e74e8fc022261f1c1645012912ede2099857970b84964adec08a80bb",
+      "bytes": 1031458
+    }
+  }
+}

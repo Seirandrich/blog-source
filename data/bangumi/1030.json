@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "subject_id": 1030,
+  "subject": {
+    "name": "ラーゼフォン",
+    "name_cn": "翼神传说",
+    "type": "anime",
+    "info": "26话 /  2002年1月21日 / 出渕裕 / BONES、出渕裕 / アニメーションキャラクター：菅野宏紀",
+    "url": "https://bangumi.tv/subject/1030",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/e5/15/1030_J9799.jpg",
+      "local_path": "thumbnails/1030.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "BONES",
+      "菅野洋子",
+      "坂本真绫",
+      "TV",
+      "2002",
+      "萝卜",
+      "出渊裕",
+      "原创"
+    ],
+    "comment": "“超喜欢男主的葛城美里”的同人. 川澄绫子的不常见声线加分, 感觉接近混沌武士女主. 整体风格很温润, 虽然神棍但并不让人不适, 配乐大概立大功. 最后两话太草率了点, 最后竖排字幕打出来时异度2的即视感就有了. 然后再一想异度2最后不也是这么处理的么? 人型cosmo reverse system解决所有问题(笑), 果然还是看不太来世界系作品.",
+    "date": "2023-02-21",
+    "date_raw": "2023-2-21",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=4#item_1030"
+  }
+}

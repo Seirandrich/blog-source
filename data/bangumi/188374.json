@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 188374,
+  "subject": {
+    "name": "やがて恋するヴィヴィ・レイン",
+    "name_cn": "终将坠入爱河的薇薇·莲",
+    "type": "book",
+    "info": "2016-09-16 / 犬村小六 / 小学館",
+    "url": "https://bangumi.tv/subject/188374",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/69/86/188374_o9xwx.jpg",
+      "local_path": "thumbnails/188374.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "轻小说",
+      "2016",
+      "犬村小六",
+      "ガガガ文庫"
+    ],
+    "comment": "如果这条评论有幸被其他人看到笔者诚挚地建议只看前四卷, 并且在心中给主角一个好结局——未经安保斗争者不足以语人生!//一切历史都是当代史, 一切战记无非是被浪漫化的中世纪始的人类历史的再演——虽然我很想这么抱怨, 但毕竟点进来看的人是我自己. 看到犬村小六长长一列reference就让人生发出某种现代骑士小说还是有人在认真写的感叹.//想必犬村老师脑子里全是混成一团浆糊的地摊历史读物吧, 笑. 拿破仑, 加利波第和蒙蒂维孤儿在这团浆糊中凝成了一个名为主人公的硬结.//男子气概式的男同性恋倾向的演绎是“性关系就是权力结构”最好的注脚.//战争描写部分反而是最难下咽的部分, 不熟悉历史的人读起来大概没什么障碍或者不适, 但是作为目标战记厨里真的有这种人吗?//前四卷我愿给8甚至9, 后面的还是算了...",
+    "date": "2024-01-12",
+    "date_raw": "2024-1-12",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=8#item_188374"
+  }
+}

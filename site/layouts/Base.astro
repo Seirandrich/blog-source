@@ -1,24 +1,66 @@
 ---
 import '../styles/global.css';
+import 'katex/dist/katex.min.css';
+import SiteLogo from '../components/SiteLogo.astro';
+import TodayDate from '../components/TodayDate.astro';
+import LatestReview from '../components/LatestReview.astro';
+import SiteSearch from '../components/SiteSearch.astro';
+import calendarFont from '../../media/fonts/eb-garamond.ttf?url';
+import wordmarkFont from '../../media/fonts/TrajanPro-Regular.ttf?url';
 
-interface Props { title?: string }
-const { title } = Astro.props;
+interface Props { title?: string; noindex?: boolean; wide?: boolean }
+const { title, noindex = false, wide = false } = Astro.props;
+const navigation = [
+  { href: '/', label: '文章', caption: 'JOURNAL' },
+  { href: '/reviews/', label: '短评', caption: 'REVIEWS' },
+  { href: '/archives/', label: '归档', caption: 'ARCHIVE' },
+  { href: '/about/', label: '关于我', caption: 'ABOUT' },
+  { href: '/links/', label: '友链', caption: 'AIMICOS' },
+];
 ---
 <!doctype html>
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Seiran 的文章与随记。" />
-    <title>{title ? `${title} · Seiran` : 'Seiran'}</title>
+    <meta name="description" content="DuckNest · 文章与随记。" />
+    <meta name="theme-color" content="#344f5c" />
+    <link rel="preload" href={calendarFont} as="font" type="font/ttf" crossorigin />
+    <link rel="preload" href={wordmarkFont} as="font" type="font/ttf" crossorigin />
+    <link rel="icon" href="/favicon.ico?v=ishida-mitsunari" type="image/x-icon" sizes="16x16 32x32 48x48 64x64 128x128 256x256" />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />}
+    <title>{title ? `${title} · DuckNest` : 'DuckNest'}</title>
   </head>
-  <body>
+  <body id="top">
+    <div class="site-atmosphere" aria-hidden="true">
+      <div class="site-terrain"></div>
+      <div class="site-haze"></div>
+    </div>
     <a class="skip-link" href="#main">跳到正文</a>
     <header class="site-header">
-      <a class="site-name" href="/">Seiran</a>
-      <p>文章与随记</p>
+      <a class="site-identity" href="/" aria-label="DuckNest 首页">
+        <SiteLogo />
+        <span class="site-name" aria-hidden="true">DuckNest</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        {navigation.map(item => <a href={item.href} aria-current={Astro.url.pathname === item.href ? 'page' : undefined}>
+          <span>{item.label}</span><span class:list={['nav-caption', { 'nav-caption-calendar': item.href === '/links/' }]} aria-hidden="true">{item.caption}</span>
+        </a>)}
+      </nav>
+      <div class="header-aside">
+        <TodayDate />
+        <LatestReview />
+      </div>
     </header>
-    <main id="main"><slot /></main>
-    <footer class="site-footer">Seiran</footer>
+    <SiteSearch />
+    <main id="main" class:list={['site-main', { 'site-main-wide': wide }]}><slot /></main>
+    <footer class="site-footer" lang="en">
+      <div class="footer-credit"><span>DuckNest</span><span>Built with Astro</span></div>
+      <p class="footer-motto">THAT AGONY IS YOUR TRIUMPH</p>
+      <div class="footer-links">
+        <a href="mailto:geodesicseiran@gmail.com">Contact me</a>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
   </body>
 </html>

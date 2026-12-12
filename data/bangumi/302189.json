@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 302189,
+  "subject": {
+    "name": "86―エイティシックス―",
+    "name_cn": "86 -不存在的战区-",
+    "type": "anime",
+    "info": "11话 /  2021年4月10日 / 石井俊匡 / 安里アサト（「電撃文庫」刊） / 川上哲也",
+    "url": "https://bangumi.tv/subject/302189",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/a4/b3/302189_1034v.jpg",
+      "local_path": "thumbnails/302189.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "A-1Pictures",
+      "轻小说改",
+      "2021",
+      "萝卜",
+      "TV",
+      "石井俊匡"
+    ],
+    "comment": "“所谓轻小说就是能让人以轻松的心态观看的小说.”→换言之认真你就输了.//《带上她的眼睛》→用一季来写傻白甜见世面是吧.//经不起半点推敲的种族洁癖和岁月史书. 确实是女作者能写出的东西, 网恋系boy meets girl.//女主挺色. 胶无罪, 可能买来做一下.//最后两集的氛围感烘托的很好, 可惜设定所以白瞎.//《亡国的阿基德》?",
+    "date": "2022-11-20",
+    "date_raw": "2022-11-20",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=7#item_302189"
+  }
+}

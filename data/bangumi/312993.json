@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 312993,
+  "subject": {
+    "name": "夏海紗音と不思議な世界",
+    "name_cn": "夏海纱音与不可思议的世界",
+    "type": "book",
+    "info": "2010-01-20 / 直江ヒロト / 富士見書房",
+    "url": "https://bangumi.tv/subject/312993",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/3d/2b/312993_wc4xn.jpg",
+      "local_path": "thumbnails/312993.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2010",
+      "轻小说",
+      "ファンタジア文庫"
+    ],
+    "comment": "suzumiya dans la mer//有一种老学校的美，但是我现在真的很讨厌堆*轻*小说的设定。bro以为自己坐在黄金马桶上。//唉唉，10年的fantasia文库。还能有这么多描写性文字和作者的奇妙感性。怎么还被腰斩了。唉唉，一蟹不如一蟹。",
+    "date": "2024-09-02",
+    "date_raw": "2024-9-2",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=2#item_312993"
+  }
+}

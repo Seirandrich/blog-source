@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 144574,
+  "subject": {
+    "name": "長身で無口の彼女が発情してきたらエロいよね？",
+    "name_cn": "",
+    "type": "book",
+    "info": "2015-08-29 / MARUTA / 富士美出版",
+    "url": "https://bangumi.tv/subject/144574",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c5/0d/144574_jp.jpg",
+      "local_path": "thumbnails/144574.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "漫画",
+      "NSFW",
+      "2015"
+    ],
+    "comment": "倒错的性欲与彼此互相接触的身躯，优秀的台词设计，当然还有作者精湛的人体画工，都构成了优秀色情漫画的要素。就是可惜第二篇青梅竹马单方面变了败犬感情上有点难过。",
+    "date": "2024-10-28",
+    "date_raw": "2024-10-28",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=2#item_144574"
+  }
+}

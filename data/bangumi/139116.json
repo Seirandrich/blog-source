@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 139116,
+  "subject": {
+    "name": "Dragons of Spring Dawning",
+    "name_cn": "春晓之巨龙",
+    "type": "book",
+    "info": "1985-11 / Tracy Hickman、Margaret Weis / Random House / 384",
+    "url": "https://bangumi.tv/subject/139116",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/9e/d0/139116_aq3m0.jpg",
+      "local_path": "thumbnails/139116.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "1985",
+      "轻小说",
+      "分卷"
+    ],
+    "comment": "居然是人柱活祭的关门情节, 可以看出其后世影响之深远//作为主题的“对某种平衡的恢复”与其带来的价值观/阵营的冲突是贯穿全书的; 对预言与宿命的转捩, 幻象与真实的时空交错; 当然, 还有爱, 不论其形式的.//quote:\"坦尼斯突然间明白了他们之间的差距. 她是优越的, 人类中的人类. 因为只有人类对于权力的渴望会让他们的爱情腐化变质. 人类的生命有如昙花一现, 他们必须要全心全意地去过活, 才能够像是金月手中的蜡烛烧出灿烂, 才能够像是史东眼中破碎的太阳留下痕迹. 相对的, 这生命之火也可以毁灭一切, 将路经的一切夷为平地. 他用这样的火焰温暖他体内冰冷的精灵血统, 在心中小心地守护这火焰.\"",
+    "date": "2023-08-29",
+    "date_raw": "2023-8-29",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=12#item_139116"
+  }
+}

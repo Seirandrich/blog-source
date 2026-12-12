@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 390839,
+  "subject": {
+    "name": "僕は七度目の人生で、怪物姫を手に入れた",
+    "name_cn": "",
+    "type": "book",
+    "info": "2022-07-20 / サンボン / KADOKAWA / 342",
+    "url": "https://bangumi.tv/subject/390839",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/b0/5e/390839_ffZO8.jpg",
+      "local_path": "thumbnails/390839.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 3,
+    "tags": [
+      "ファンタジア文庫",
+      "2022",
+      "轻小说"
+    ],
+    "comment": "首先吸血鬼女主角画的很好看. 再其次比起某本女主角是银发女骑士但是被评价为paper sex的书而言女主角也太毫无主观能动性, 再其次女性“得到爱情”supseteq“得到幸福”的价值观看的我都想打拳, 再其次转进学院篇只能显现出作者的依托构史, 再其次整篇文章可能有1/2强都是在写护夫护妻, 大脑皮层有多光滑才能写出这样的毫无内容的文字. 如果下一卷把抱憾终生小妹抖写写那还可以多加一分, 不能再多了. 你们fantasia文库是这样的.",
+    "date": "2024-03-28",
+    "date_raw": "2024-3-28",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=5#item_390839"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "kind": "bangumi_index_markdown",
+  "index_id": 66789,
+  "source_url": "https://bangumi.tv/index/66789",
+  "imported_at": "2026-12-13T00:23:41+08:00",
+  "status": "created",
+  "source_total": 7,
+  "record_count": 6,
+  "content_complete": false,
+  "unreturned_item_count": 1,
+  "ordered_subject_ids": [
+    70853,
+    101437,
+    133807,
+    409702,
+    454685,
+    503675
+  ],
+  "ordered_items": [
+    {
+      "kind": "subject",
+      "id": 70853
+    },
+    {
+      "kind": "subject",
+      "id": 101437
+    },
+    {
+      "kind": "subject",
+      "id": 133807
+    },
+    {
+      "kind": "subject",
+      "id": 409702
+    },
+    {
+      "kind": "subject",
+      "id": 454685
+    },
+    {
+      "kind": "subject",
+      "id": 503675
+    }
+  ],
+  "extra_entries_source": null,
+  "pending_entities": [],
+  "pending_entity_thumbnails": [],
+  "uncollected_subject_ids": [
+    409702,
+    503675
+  ],
+  "source_updated_at": "2025-01-06T19:24:32+08:00",
+  "candidate_sha256": "85bc82566c32e5599581b683f870cdcb81636d6d8327a46aaae45eb0111abb63",
+  "destination": "content/posts/bangumi-index-66789/index.md"
+}

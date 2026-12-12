@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 249351,
+  "subject": {
+    "name": "児玉まりあ文学集成",
+    "name_cn": "儿玉玛利亚文学汇编",
+    "type": "book",
+    "info": "2019-04-19 / 三島芳治 / リイド社",
+    "url": "https://bangumi.tv/subject/249351",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/e8/3e/249351_0T8Ah.jpg",
+      "local_path": "thumbnails/249351.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "2018",
+      "漫画",
+      "raw"
+    ],
+    "comment": "我最喜欢的文学少女系电波恋爱酸臭小故事, 文字很有味道. 第一卷存在一些戏谑的严肃主题, 能指所指的鸡生蛋游戏与“声音的印象”, 可惜不懂语言学说不出所以然. 第二卷“笛田君の妄想が私を守ってるの”和紧接着的盗摄, 太罗曼了. クラスログレコード以想象力为日复一日的平凡赋予意义. マリアストラクチャー微言大义. 第三卷的酸臭侧重程度把本书的水准拉到了新高山登レ1208的高度, 果然从一开始就是直球克文少. p105呼应前文的整页格子冲击力太强.//2122两话没生肉被迫啃了汉化, 白话翻出来味道少一半——求你把剩下几话再出一本, 两本也行我会掏钱的//体量巨大的加笔酸掉牙了! 朦胧中强烈的命定感扑面而来//让我想起了加藤拓弐, 虽然可以说是在完全相反的意义上——坑王在想象的世界中拼命抓住了生活气息与日常, 而三島芳治在日常中攫取了些许栖居的诗意.",
+    "date": "2024-03-20",
+    "date_raw": "2024-3-20",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=6#item_249351"
+  }
+}

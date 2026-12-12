@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 430606,
+  "subject": {
+    "name": "TRPGプレイヤーが異世界で最強ビルドを目指す ～ヘンダーソン氏の福音を～",
+    "name_cn": "",
+    "type": "book",
+    "info": "16话 /  2023-04-27 / 内田テモ / KADOKAWA",
+    "url": "https://bangumi.tv/subject/430606",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/81/c0/430606_QIUT2.jpg",
+      "local_path": "thumbnails/430606.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "raw",
+      "轻小说改",
+      "漫画",
+      "2023"
+    ],
+    "comment": "就算从我マルギット厨的角度来说这漫画改编除了展现出了她的可爱与魔性之外也很难依怙贔屓多少...虽然以原作那个大量独白的内容改编也确实不好改. 嘛, 几顿饭钱就可以看到会动(分镜意义)的玛露姬特也肯定不亏就是了. 还有这漫画作者最后一章标题起个1or100, 翻到最后一看果然是coc厨啊. 看书封本来还说从原作到人设到漫画都是愛を込める, 这下不好说了.",
+    "date": "2024-07-07",
+    "date_raw": "2024-7-7",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=3#item_430606"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 65209,
+  "subject": {
+    "name": "Metro: Last Light",
+    "name_cn": "地铁：最后的曙光",
+    "type": "game",
+    "info": "2013年5月14日 / Mac OS、Linux、PS3等 / FPS / 4A Games",
+    "url": "https://bangumi.tv/subject/65209",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/41/25/65209_472j6.jpg",
+      "local_path": "thumbnails/65209.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "FPS",
+      "PC",
+      "4Agames",
+      "2013"
+    ],
+    "comment": "我真的很受不了这种典型的后苏联时代东欧知识分子说教和东正教叙事，我受够了。artyom=先知，黑怪=被误杀的神子，小黑怪=复活/再临的神子，这种同构甚至在25章左右的artyom日记被几乎直接的写了出来。不杀人与宽恕能够获得道德点想必也是因为审判是神的分野而非人的分野吧。什么是东欧知识分子臭呢？当然是拒绝左，拒绝右，最后只相信小共同体、军事修会的纯洁性与一个（赎清原罪后）注定到来的弥赛亚。我们都知道原作者反斯大林主义，但是军事修会与先锋队党好像也没什么本质区别（哈哈，这也许是2039里Sparta变成反派的原因）。与其说地铁是个政治寓言，不如说是个彻头彻尾的基督徒寓言。我们把目光转到续作exodus，artyom要带领信众aurora号去寻求应许之地…味大，无需多言。想必个人的良心确实没法改变社会，所以只能等待神启了。",
+    "date": "2026-10-04",
+    "date_raw": "2026-10-4",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect#item_65209"
+  }
+}

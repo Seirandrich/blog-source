@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 388981,
+  "subject": {
+    "name": "ベルセルク 黄金時代篇 MEMORIAL EDITION",
+    "name_cn": "剑风传奇 黄金时代篇 MEMORIAL EDITION",
+    "type": "anime",
+    "info": "13话 /  2022年10月1日 / 佐野雄太 / 三浦建太郎 / 恩田尚之",
+    "url": "https://bangumi.tv/subject/388981",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/2a/1e/388981_bT8FT.jpg",
+      "local_path": "thumbnails/388981.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 4,
+    "tags": [
+      "Studio4℃",
+      "2022",
+      "TV",
+      "大河内一楼",
+      "佐野雄太"
+    ],
+    "comment": "难以带来内心期望的与“剑风传奇”相匹配的震撼感, 以及看了解读之后感觉大河内也许在改编的时候损失了不少(譬如宗教指涉相关).",
+    "date": "2022-12-28",
+    "date_raw": "2022-12-28",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=6#item_388981"
+  }
+}

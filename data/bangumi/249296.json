@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 249296,
+  "subject": {
+    "name": "SEKIRO: SHADOWS DIE TWICE",
+    "name_cn": "只狼：影逝二度",
+    "type": "game",
+    "info": "2019年3月22日 / Xbox One、PS4、PC / ACT / フロム・ソフトウェア",
+    "url": "https://bangumi.tv/subject/249296",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c6/18/249296_oLDEG.jpg",
+      "local_path": "thumbnails/249296.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "2019",
+      "FROMSOFTWARE",
+      "PS4",
+      "ARPG"
+    ],
+    "comment": "需要玩家操心的事情足够少的优秀的魂系续作, 以至于我又按捺不住打了个白金. 相对优秀的动作系统和在初期的陡峭后逐渐平缓的学习曲线能够提供良好的游戏体验. 这一作值得称道的一点是在剧情明线的情况下用不多的着墨塑造了NPC「人」的形象而非是跟历代一样的简单符号, GOTY实至名归. BTW还有不管设定还是战斗都很劳伦斯的某圣职员野兽, “有点过去的意思”.",
+    "date": "2022-08-05",
+    "date_raw": "2022-8-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=3#item_249296"
+  }
+}

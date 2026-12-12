@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 210038,
+  "subject": {
+    "name": "デボネア・リアル・エステート",
+    "name_cn": "蒂菠妮雅不动产",
+    "type": "book",
+    "info": "2016-05-13 / 山貝エビス / ソフトバンククリエイティブ",
+    "url": "https://bangumi.tv/subject/210038",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/04/d8/210038_rXAN7.jpg",
+      "local_path": "thumbnails/210038.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2016",
+      "轻小说",
+      "GA文庫"
+    ],
+    "comment": "不行了现在看到这种性格任性自说自话自己发问又完全不听人解释的角色我第一反应只能想到老板了. 如果老板不是个老头是个精灵美少女的话...口区口区想想就恶心, 为什么我会有这种念头救命啊.//出道作还是嫌稚嫩, 看了下后两卷插画感觉没活了. 剩下的有缘再说吧.",
+    "date": "2024-05-10",
+    "date_raw": "2024-5-10",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=5#item_210038"
+  }
+}

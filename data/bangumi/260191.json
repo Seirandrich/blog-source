@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 260191,
+  "subject": {
+    "name": "タイムカプセル浪漫紀行",
+    "name_cn": "",
+    "type": "book",
+    "info": "2016-12-22 / 松山剛 / KADOKAWA / 274",
+    "url": "https://bangumi.tv/subject/260191",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/76/20/260191_3iGXP.jpg",
+      "local_path": "thumbnails/260191.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "メディアワークス文庫",
+      "轻小说",
+      "2016",
+      "raw"
+    ],
+    "comment": "草居然在neta藤村新一, 乐//一个不完全成佛的故事, 脸谱化的旧友与恩师, 弥赛亚式给予救赎的年幼的母性少女, 民俗的一环只能说很有“民族性”. 看在原文文字真的很通顺的份上给个及格分吧...另外作者真的很喜欢用天气的变化来明示感情变化的小学作文技巧, 标题很像《雨夹雪的菈比莉丝》的那几本大概也能知道是啥风格了, 有缘再看吧...",
+    "date": "2024-04-01",
+    "date_raw": "2024-4-1",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=5#item_260191"
+  }
+}

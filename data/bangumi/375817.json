@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 375817,
+  "subject": {
+    "name": "Engage Kiss",
+    "name_cn": "契约之吻",
+    "type": "anime",
+    "info": "13话 /  2022年7月2日 / 田中智也 / Bayron City Express / 滝山真哲",
+    "url": "https://bangumi.tv/subject/375817",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/25/cd/375817_O7LGk.jpg",
+      "local_path": "thumbnails/375817.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "A-1Pictures",
+      "原创",
+      "2022",
+      "丸戸史明",
+      "TV"
+    ],
+    "comment": "奇幻版家有女友属于是, 鉴定为家庭伦理剧. 感觉多少有点高开低走, 最后几集节奏有点仓促, 燃的莫名其妙, 而且居然没有在记忆这么好作文章的地方多少打点感情牌, 比如“虽然她失去了她的全部记忆但她仍然知道她爱你”之类的区分外部记忆和ghost的环节. “恋爱脑”作为本作金手指多少有点狂暴了些, 感觉还是挺失望.",
+    "date": "2022-09-25",
+    "date_raw": "2022-9-25",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=9#item_375817"
+  }
+}

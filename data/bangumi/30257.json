@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 30257,
+  "subject": {
+    "name": "冬の巨人",
+    "name_cn": "冬之巨人",
+    "type": "book",
+    "info": "2007-04-10 / 古橋秀之 / 徳間書店 / 233",
+    "url": "https://bangumi.tv/subject/30257",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/9d/0b/30257_jp.jpg",
+      "local_path": "thumbnails/30257.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2007",
+      "古橋秀之",
+      "轻小说",
+      "raw",
+      "徳間デュアル文庫"
+    ],
+    "comment": "我操, 富士见文库怎么有加笔, 不得不再买一本了.//这女主一眼看过去就有神性, 但是在前面那么蒸汽朋克风格的世界观最后突然来一个弥赛亚——字面义的deus ex machina, 还是让人很想敲问号的. 再说文字题材搞这种东西要么是对现代人的无神论程度没有充分认知要么是对自己的笔力没有充分认知——倘若说伊甸王最后没有配乐衬托我少说得给它扣掉两分, 那么这部就按照伊甸王扣掉两分的分数给吧. 就跟他自己在后记里说的一样, 古桥你这么阴晴不定还是写点短篇吧, 最近看的3本一卷完都有意犹未尽感. 但是《炸弹》还是读起来很舒服的.",
+    "date": "2024-04-21",
+    "date_raw": "2024-4-21",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=5#item_30257"
+  }
+}

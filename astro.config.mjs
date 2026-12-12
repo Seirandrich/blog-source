@@ -1,6 +1,10 @@
 import { defineConfig } from 'astro/config';
+import { satteri } from '@astrojs/markdown-satteri';
+import { mathPlugin } from './site/lib/markdown.mjs';
+import { createBangumiReferencePlugins } from './site/lib/bangumi-references.mjs';
 
 const previewDrafts = process.env.BLOG_PREVIEW_DRAFTS === '1';
+const previewSync = process.env.BLOG_PREVIEW_SYNC === '1';
 
 export default defineConfig({
   site: 'https://seirandrich.github.io',
@@ -8,8 +12,14 @@ export default defineConfig({
   publicDir: './site/public',
   output: 'static',
   outDir: previewDrafts ? './.work/preview-dist' : './dist',
-  cacheDir: previewDrafts ? './.cache/astro-preview' : './.cache/astro',
+  // A reused dev server reads .astro/data-store.json, not the build cache.
+  // Write the forced preview sync there so its watcher can refresh the page.
+  cacheDir: previewSync ? './.astro' : previewDrafts ? './.cache/astro-preview' : './.cache/astro',
   trailingSlash: 'always',
+  redirects: { '/post/about/': '/about/', '/friends/': '/links/' },
+  markdown: {
+    processor: satteri({ features: { math: true, smartPunctuation: false }, mdastPlugins: [mathPlugin, ...createBangumiReferencePlugins()] }),
+  },
   server: { host: '127.0.0.1', port: 4321 },
   vite: {
     server: {

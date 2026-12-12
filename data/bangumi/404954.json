@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 404954,
+  "subject": {
+    "name": "性欲まみれの妻味頃",
+    "name_cn": "",
+    "type": "book",
+    "info": "2020-09-11 / 遠峰犬玉 / ティーアイネット / 206",
+    "url": "https://bangumi.tv/subject/404954",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/68/d3/404954_TTiPf.jpg",
+      "local_path": "thumbnails/404954.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "漫画",
+      "NSFW",
+      "2020"
+    ],
+    "comment": "后面几篇的欧吉桑长得也太畸形了点",
+    "date": "2023-05-10",
+    "date_raw": "2023-5-10",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=13#item_404954"
+  }
+}

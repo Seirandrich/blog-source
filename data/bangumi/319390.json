@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 319390,
+  "subject": {
+    "name": "宇宙戦艦ヤマト2205 新たなる旅立ち 前章 -TAKE OFF-",
+    "name_cn": "宇宙战舰大和号2205 新的旅程 前篇 -TAKE OFF-",
+    "type": "anime",
+    "info": "4话 /  2021年10月8日 / 安田賢司 / 西崎義展 / 結城信輝；副角色设计：小林千鶴、岸田隆宏、立石聖",
+    "url": "https://bangumi.tv/subject/319390",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/fa/07/319390_8r4y4.jpg",
+      "local_path": "thumbnails/319390.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2021",
+      "剧场版",
+      "SUNRISE",
+      "Satelight",
+      "福井晴敏",
+      "西崎义展"
+    ],
+    "comment": "仍然在线的演出和配乐, 更紧凑的剧情安排, 短短6年间的两代人的传承. 以及德斯拉总统真是辛苦了, 纯纯劳模属于是. 苦迭打环节有戳到笑点. 古代:“我可是专业的啊!”bgm38 福井晴敏能这么正常也是为难他了.",
+    "date": "2022-11-25",
+    "date_raw": "2022-11-25",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=7#item_319390"
+  }
+}

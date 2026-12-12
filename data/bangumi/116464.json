@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 116464,
+  "subject": {
+    "name": "勇者と魔王のバトルはリビングで",
+    "name_cn": "勇者与魔王的客厅之战",
+    "type": "book",
+    "info": "2013-11-29 / 緋月薙 / ホビージャパン",
+    "url": "https://bangumi.tv/subject/116464",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/7a/4d/116464_L00pW.jpg",
+      "local_path": "thumbnails/116464.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2013",
+      "轻小说",
+      "HJ文庫"
+    ],
+    "comment": "Эх, ゆとり世代。別の言葉は必要なく、問答無用でバカップル専精そういう作者がある。",
+    "date": "2023-12-11",
+    "date_raw": "2023-12-11",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=10#item_116464"
+  }
+}

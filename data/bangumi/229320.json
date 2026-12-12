@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 229320,
+  "subject": {
+    "name": "やがて恋するヴィヴィ・レイン (4)",
+    "name_cn": "",
+    "type": "book",
+    "info": "2017-09-20 / 犬村小六 / 小学館 / 296",
+    "url": "https://bangumi.tv/subject/229320",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/6b/34/229320_JMeKs.jpg",
+      "local_path": "thumbnails/229320.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "轻小说",
+      "分卷",
+      "2017",
+      "ガガガ文庫"
+    ],
+    "comment": "用诸如自我满足, 幼稚肤浅, 短视一类的负面形容词来指摘お姫殿下都不为过, 也算是noblesse oblige的某种演绎. 历史的铁蹄可不会因为你的私情而停息啊, 星星之火已经燃起, 每次试图扑灭火苗的努力都只会在已连篇累牍的新仇旧恨帐面上再添上新的一笔. 不过我也没法置喙犬村老师什么, 五六年前构思的一个图哈切夫斯基X安娜斯塔西娅的脑洞写出来恐怕也差不了多少, 以《革命往事》主角为原型的去年9月的脑洞也是类似的冲突设计. 大概人设相近时代背景相近的情况下以概率1这类冲突被导出吧.//我操, 你是拿破仑吗? 还是街边地摊五块钱一本的小说里的那种. 约瑟芬.jpg//我说最后一个场景怎么既视感这么强, 格里菲斯强奸卡斯嘉啊突然发现是. 给我整笑了.//#200",
+    "date": "2024-01-06",
+    "date_raw": "2024-1-6",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=8#item_229320"
+  }
+}

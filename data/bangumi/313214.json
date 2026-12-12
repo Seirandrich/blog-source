@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 313214,
+  "subject": {
+    "name": "クロの戦記 異世界転移した僕が最強なのはベッドの上だけのようです",
+    "name_cn": "库洛诺战记 转移到异世界的我最强好像只有床上功夫",
+    "type": "book",
+    "info": "2020-12-04 / 白瀬優海 / KADOKAWA",
+    "url": "https://bangumi.tv/subject/313214",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/09/48/313214_ge8uA.jpg",
+      "local_path": "thumbnails/313214.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2020",
+      "轻小说改",
+      "漫画"
+    ],
+    "comment": "有黑皮半精灵也有大车, 主角不养胃而且还有摸尖耳朵的镜头. 你很懂嘛! 就是这漫画作者跑路了, 角川找了个新的不知道够不够懂.",
+    "date": "2023-02-07",
+    "date_raw": "2023-2-7",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=15#item_313214"
+  }
+}

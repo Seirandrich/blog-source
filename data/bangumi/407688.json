@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 407688,
+  "subject": {
+    "name": "傭兵と小説家",
+    "name_cn": "佣兵与小说家",
+    "type": "book",
+    "info": "83话 /  2019-07-16 / 南海遊 / 星海社",
+    "url": "https://bangumi.tv/subject/407688",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/e5/c1/407688_3K3k3.jpg",
+      "local_path": "thumbnails/407688.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2021",
+      "轻小说",
+      "Web"
+    ],
+    "comment": "二人の旅のラノベ、その二。物語の設定は古すぎ。世界線の変更は元々古臭い作意であり、振り落ちはつまらない。チャラの描出と主人公たちのバカップルらしいインタラクティブはステレオタイプであり、文筆は殆ど会話を組み合わせであり、文学的で修辞的な描写はすくない。未熟だ。「さすがデビュー作だ」と思った。読みの時は長すぎと思って、この本は文庫本は違う、単行本でありを探し出すんだ。ちょっと驚いた。",
+    "date": "2023-11-24",
+    "date_raw": "2023-11-24",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=11#item_407688"
+  }
+}

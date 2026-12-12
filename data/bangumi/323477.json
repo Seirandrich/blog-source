@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 323477,
+  "subject": {
+    "name": "少女ふぉんでゅ",
+    "name_cn": "少女性爱日记",
+    "type": "book",
+    "info": "9话 /  2021-02-25 / トロ太郎 / ジーオーティー",
+    "url": "https://bangumi.tv/subject/323477",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/84/0c/323477_kzNU9.jpg",
+      "local_path": "thumbnails/323477.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "2021",
+      "NSFW",
+      "漫画"
+    ],
+    "comment": "对岸已引进",
+    "date": "2023-06-29",
+    "date_raw": "2023-6-29",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=13#item_323477"
+  }
+}

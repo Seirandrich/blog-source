@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 6880,
+  "subject": {
+    "name": "イヴの時間 劇場版",
+    "name_cn": "夏娃的时间 剧场版",
+    "type": "anime",
+    "info": "1话 /  2010年3月6日 / 吉浦康裕 / 吉浦康裕 / 茶山隆介",
+    "url": "https://bangumi.tv/subject/6880",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/b5/55/6880_cEcJ2.jpg",
+      "local_path": "thumbnails/6880.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "剧场版",
+      "2010",
+      "吉浦康裕",
+      "萝卜",
+      "原创"
+    ],
+    "comment": "有想法但也仅限于有想法的一部, 处理称不上生硬也称不上多优秀. 你玩弄机器人三法则写蹩脚推理的样子真的很《I, Robot》. 家人式的关系提供的温暖感倒也不赖. 以及剧组肉眼可见地很穷.",
+    "date": "2023-02-20",
+    "date_raw": "2023-2-20",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=5#item_6880"
+  }
+}

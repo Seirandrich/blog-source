@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 320978,
+  "subject": {
+    "name": "僕は婚約破棄なんてしませんからね",
+    "name_cn": "我才不会退婚呢",
+    "type": "book",
+    "info": "2020-04-02 / ジュピタースタジオ / 一迅社",
+    "url": "https://bangumi.tv/subject/320978",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/50/36/320978_9kpj4.jpg",
+      "local_path": "thumbnails/320978.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 4,
+    "tags": [
+      "2020",
+      "轻小说",
+      "一迅社文庫"
+    ],
+    "comment": "差不多一年多之前我在esj大概是看过这部的Web版. 作为姬骑士保护协会的fellowship我看乙游恶役系作品基本上都是为了看看凛然的姬骑士们怎么获得大同小异的幸福, 但这部实在是味同嚼蜡乏善可陈平铺直叙而且最关键的姬骑士役居然是有着前世记忆的转生角. 太无聊了, 文库版还有爱猫TV的おまけ. 能让这种垃圾出版每个在syosetu上贡献了点击量的人都有责任.",
+    "date": "2024-03-25",
+    "date_raw": "2024-3-25",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=6#item_320978"
+  }
+}

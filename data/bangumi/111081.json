@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 111081,
+  "subject": {
+    "name": "這いよれ! ニャル子さんF",
+    "name_cn": "潜行吧！奈亚子F",
+    "type": "anime",
+    "info": "1话 /  2015年5月30日",
+    "url": "https://bangumi.tv/subject/111081",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/77/81/111081_NWWna.jpg",
+      "local_path": "thumbnails/111081.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "OVA",
+      "轻小说改",
+      "2015"
+    ],
+    "comment": "还是那么喜欢超时空要塞的梗啊, 15年拍出了16年动画的效果是闹哪样. 以及丢人邪神成了克系故事的主角又是怎样.",
+    "date": "2022-08-29",
+    "date_raw": "2022-8-29",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=10#item_111081"
+  }
+}

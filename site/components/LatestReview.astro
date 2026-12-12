@@ -1,0 +1,25 @@
+---
+import { getReviews } from '../lib/reviews';
+const latest = (await getReviews()).find(review => review.comment.trim());
+---
+<div class="header-bangumi" data-bangumi-slot>
+  {latest && <a class="latest-review" href={`/reviews/#review-${latest.subjectId}`} aria-label={`最近短评：${latest.title}`}>
+    <span class="latest-review-meta"><span>最近短评</span><time datetime={latest.date}>{latest.date}</time></span>
+    <span class="latest-review-title">{latest.title}{latest.rating !== null && <span class="latest-review-rating">{latest.rating}/10</span>}</span>
+    <span class="latest-review-excerpt">{latest.comment}</span>
+  </a>}
+</div>
+
+<style>
+  .latest-review { display: block; padding: 0.6rem 0; color: inherit; text-decoration: none; }
+  .latest-review-meta { display: flex; justify-content: space-between; gap: 0.5rem; color: var(--muted); font-size: 0.65rem; }
+  .latest-review-title { display: block; margin: 0.15rem 0; color: var(--ivory); font-size: 0.85rem; line-height: 1.6; }
+  .latest-review-rating { margin-left: 0.65rem; color: var(--accent); font-size: 0.75rem; white-space: nowrap; }
+  .latest-review-excerpt { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; color: var(--muted); font-size: 0.75rem; line-height: 1.65; overflow-wrap: anywhere; }
+  .latest-review:hover .latest-review-title { text-decoration: underline; text-underline-offset: 0.25em; }
+  @media (max-width: 760px) {
+    .latest-review-meta { flex-wrap: wrap; gap: 0 0.5rem; }
+    .latest-review-title { font-size: 0.75rem; }
+    .latest-review-excerpt { display: none; }
+  }
+</style>

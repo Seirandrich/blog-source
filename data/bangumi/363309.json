@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "subject_id": 363309,
+  "subject": {
+    "name": "地球外少年少女 後編",
+    "name_cn": "地球外少年少女 后篇",
+    "type": "anime",
+    "info": "3话 /  2022年2月11日 / 磯光雄 / 磯光雄 / 吉田健一",
+    "url": "https://bangumi.tv/subject/363309",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/27/63/363309_w55Ii.jpg",
+      "local_path": "thumbnails/363309.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "原创",
+      "矶光雄",
+      "科幻",
+      "Production+h.",
+      "2022",
+      "剧场版",
+      "WEB",
+      "吉田健一"
+    ],
+    "comment": "挂吊瓶的时候看的. 月海沉船plus, 吉田大概在做g-reco的时候在光头身上学到了不少, sf生活感细节之类, 阿克西斯之类. 最后的落脚点也是机器人第0法则, 属于是黄金时代复读了. 我不喜欢的地方大概在于其机械降神手段.",
+    "date": "2023-03-02",
+    "date_raw": "2023-3-2",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=4#item_363309"
+  }
+}

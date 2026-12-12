@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 411866,
+  "subject": {
+    "name": "僕らのハジメテ",
+    "name_cn": "我们的初体验",
+    "type": "book",
+    "info": "10话 /  2022-12-26 / 桃月すず / ワニマガジン社 / 194",
+    "url": "https://bangumi.tv/subject/411866",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/1f/72/411866_Z8cJ3.jpg",
+      "local_path": "thumbnails/411866.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2022",
+      "NSFW",
+      "漫画"
+    ],
+    "comment": "果然还是要看看纯爱本抚慰被考试强奸的狼狈心灵啊——青梅竹马的鴨の味实在是让人たまらない.",
+    "date": "2024-06-15",
+    "date_raw": "2024-6-15",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=4#item_411866"
+  }
+}

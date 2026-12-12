@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "subject_id": 2046,
+  "subject": {
+    "name": "王立宇宙軍 オネアミスの翼",
+    "name_cn": "王立宇宙军 欧尼亚米斯之翼",
+    "type": "anime",
+    "info": "1话 /  1987年3月14日 / 山賀博之 / 貞本義行",
+    "url": "https://bangumi.tv/subject/2046",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/38/75/2046_2rKHV.jpg",
+      "local_path": "thumbnails/2046.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "GAINAX",
+      "1987",
+      "庵野秀明",
+      "贞本义行",
+      "山贺博之",
+      "坂本龙一",
+      "剧场版",
+      "原创"
+    ],
+    "comment": "剧情有点抽象, 感觉是大量白描以塑造解构英雄的氛围: 完成壮举的人同样有着巨大多七情六欲, 且他们是如何乘上时代浪尖. 虽然我不懂作画, 但肉眼可见地十分精致. 配乐也很大制作. 找机会二刷吧. 最后那个火箭发射的场景总给我ac里追icbm的即视感.//20250205二刷。片尾的镜头太给人2001 A Space Odyssey感；片头（和片尾）坂本龙一的配乐也确实给人Also sprach zarathustra的感觉。确实大制作啊。可能是因为前阵子才听了机核网的播客，有时候会想起《中国太阳》。但《中国太阳》其实还是一种中式童话，是关于纯朴老实的人如何变成Ubermensch。《王立宇宙军》不是，它从头到尾都是der letzte Mensch们的狂欢——正如永远杀不完的鸡瘟老兵不会因为一次阿克西斯之光就不出来刷KPI。我也不知道我想表达什么了。",
+    "date": "2022-09-17",
+    "date_raw": "2022-9-17",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=9#item_2046"
+  }
+}

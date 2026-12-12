@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "kind": "bangumi_entity_sync",
+  "started_at": "2026-12-13T01:50:30+08:00",
+  "username": "seiran",
+  "catalog_id": null,
+  "items": [
+    {
+      "entity_type": "subject",
+      "entity_id": 77121,
+      "status": "saved",
+      "path": "data/bangumi/subjects/77121.json",
+      "pending_thumbnail": null
+    },
+    {
+      "entity_type": "subject",
+      "entity_id": 77122,
+      "status": "saved",
+      "path": "data/bangumi/subjects/77122.json",
+      "pending_thumbnail": null
+    },
+    {
+      "entity_type": "subject",
+      "entity_id": 82315,
+      "status": "saved",
+      "path": "data/bangumi/subjects/82315.json",
+      "pending_thumbnail": null
+    },
+    {
+      "entity_type": "subject",
+      "entity_id": 293916,
+      "status": "saved",
+      "path": "data/bangumi/subjects/293916.json",
+      "pending_thumbnail": null
+    },
+    {
+      "entity_type": "subject",
+      "entity_id": 1529,
+      "status": "saved",
+      "path": "data/bangumi/subjects/1529.json",
+      "pending_thumbnail": null
+    },
+    {
+      "entity_type": "subject",
+      "entity_id": 14271,
+      "status": "saved",
+      "path": "data/bangumi/subjects/14271.json",
+      "pending_thumbnail": null
+    }
+  ],
+  "finished_at": "2026-12-13T01:50:39+08:00",
+  "saved_count": 6,
+  "unavailable_count": 0,
+  "pending_thumbnail_count": 0
+}

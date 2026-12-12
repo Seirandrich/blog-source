@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 255982,
+  "subject": {
+    "name": "AIに負けた夏",
+    "name_cn": "AI恋爱模拟游戏",
+    "type": "book",
+    "info": "2017-07-25 / 土橋真二郎 / KADOKAWA / 290",
+    "url": "https://bangumi.tv/subject/255982",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/f7/cc/255982_2BY29.jpg",
+      "local_path": "thumbnails/255982.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "土橋真二郎",
+      "メディアワークス文庫",
+      "2017",
+      "轻小说"
+    ],
+    "comment": "这中文译名真是唐完了，不如直译。其实相当能看出土桥写作的个人风格，哪怕是AI恋爱proxy这种黄本常见设定都要弄出一个能够不透过社会直接支配人的类“系统”出来。毕竟是写大逃杀题材出身，只能说路径依赖可以理解。倒是也能同时看到在之后的短篇小说里出现的一些想法来源。该说是最后强行把饺子包上了吗...其实是不是好结局并不是太有关紧要的事情，不过好结局确实能让我晚上睡的更好一点。其实这系统也挺好玩的，譬如特征提取的部分。由女性角色开口表达的对女性的偏激刻板印象还是一如既往的土桥啊（笑",
+    "date": "2024-12-03",
+    "date_raw": "2024-12-3",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect#item_255982"
+  }
+}

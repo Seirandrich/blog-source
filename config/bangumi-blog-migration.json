@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "placeholder_images": [
+    {
+      "blog_id": 349205,
+      "host": "p.sda1.dev",
+      "file": "media/shared/cute-carlotta-placeholder.jpg",
+      "alt": "可爱小珂（原配图暂缺）",
+      "reason": "2026-12-13 作者要求：sda1 缺失图片先用 Carlotta 占位，保留原图地址"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 26330,
+  "subject": {
+    "name": "前略。ねこと天使と同居はじめました。",
+    "name_cn": "前略。我与猫和天使同居。",
+    "type": "book",
+    "info": "2010-07-31 / 緋月薙 / ホビージャパン",
+    "url": "https://bangumi.tv/subject/26330",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/5d/cd/26330_Sg8b8.jpg",
+      "local_path": "thumbnails/26330.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "轻小说",
+      "2010",
+      "HJ文庫"
+    ],
+    "comment": "『日常を守る』というテーマを持つ異能系ラノベ。内容は大体バカップルを描く。「鳴くまで待とう杜鵑」と思った主人公はある。（笑　//大体これ以降読まなさそう",
+    "date": "2023-12-11",
+    "date_raw": "2023-12-11",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=10#item_26330"
+  }
+}

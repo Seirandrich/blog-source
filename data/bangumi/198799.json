@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 198799,
+  "subject": {
+    "name": "ウォルテニア戦記",
+    "name_cn": "沃特尼亚战记",
+    "type": "book",
+    "info": "2015-09-19 / 保利亮太 / ホビージャパン",
+    "url": "https://bangumi.tv/subject/198799",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/58/6e/198799_i32eo.jpg",
+      "local_path": "thumbnails/198799.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2016",
+      "轻小说",
+      "Web",
+      "HJ文庫"
+    ],
+    "comment": "最初の三冊を読んだ。厚い色を塗るの絵はすごく綺麗でテンションがある。つまらないなRPG風な部分より、他の部分は良さそう。",
+    "date": "2023-12-04",
+    "date_raw": "2023-12-4",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=10#item_198799"
+  }
+}

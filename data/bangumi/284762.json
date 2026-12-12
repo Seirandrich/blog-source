@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 284762,
+  "subject": {
+    "name": "異邦人、ダンジョンに潜る 。",
+    "name_cn": "",
+    "type": "book",
+    "info": "2019-02-05 / 麻美ヒナギ / KADOKAWA",
+    "url": "https://bangumi.tv/subject/284762",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/47/3d/284762_fvE8P.jpg",
+      "local_path": "thumbnails/284762.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "轻小说",
+      "2019",
+      "WEB"
+    ],
+    "comment": "第一卷混合风味AD&D世界观与文明冲突味道异常正, 但这沟槽的第二卷怎么就开始往异世界套路方向发展了, 没活不要硬整//怎么感觉和迷深/十文字青的风味差不多了, 除了大量料理戏份, 是不是鬼子写的黑一点的笔法和世界观都差不多<-差很多!, 但是第一卷质量是真高啊//一种诸神和英雄都存在的Heroic Age//其实是相当正统的混合DRPG风味的看上去很high fantasy的东西, 但是玩弄chronic也算是从超时空之轮就开始的日系幻想悠久传统了. 还有真女主角作为故事主线的trigger的特性和老jrpg一样的草率世界观……果然还是日本人写的东西啊! 也是一种“网状叙事”了, 一切都汇流到最终幕前. 作者能写完13卷也真是厉害, 想必是写书之前先把大纲写好的那类人. 这种书三卷腰斩的出版业界和日本宅男哥的口味已经彻头彻尾地完蛋了.",
+    "date": "2025-03-23",
+    "date_raw": "2025-3-23",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect#item_284762"
+  }
+}

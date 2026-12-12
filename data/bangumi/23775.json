@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 23775,
+  "subject": {
+    "name": "ミスマルカ興国物語 (1)",
+    "name_cn": "",
+    "type": "book",
+    "info": "2008-02-01 / 林トモアキ / 角川書店 / 281",
+    "url": "https://bangumi.tv/subject/23775",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/e2/b5/23775_jp.jpg",
+      "local_path": "thumbnails/23775.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2008",
+      "轻小说",
+      "角川スニーカー文庫",
+      "角川"
+    ],
+    "comment": "很疯癫, 很狂气, 很时代特色.",
+    "date": "2023-03-21",
+    "date_raw": "2023-3-21",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=15#item_23775"
+  }
+}

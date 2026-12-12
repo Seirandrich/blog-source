@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 134922,
+  "subject": {
+    "name": "飛べない蝶と空の鯱 5 ~蒼の彼方より、最果てへ~2",
+    "name_cn": "",
+    "type": "book",
+    "info": "2013-10-18 / 手島 史詞 / 小学館 / 325",
+    "url": "https://bangumi.tv/subject/134922",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/35/43/134922_jp.jpg",
+      "local_path": "thumbnails/134922.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "分卷",
+      "2013",
+      "鵜飼沙樹",
+      "ガガガ文庫",
+      "轻小说",
+      "手島史詞"
+    ],
+    "comment": "后后启示录之下的代差战斗(规模小到无法称之为战役或战争), 作者缝出来的各种设定越来越让人心旷神怡了. 对阵无人机群和带有能量护盾的空中堡垒(arsenal bird), 完了之后还得追icbm, 中间夹杂各种各样的贝尔卡机动. 该说日本人的空战美学是一脉相承的呢还是作者多少沾点儿皇牌空战呢. 话说回来我对插画师很不满啊! 明明有拉丝环节不画画个事后害羞脸红, 你都给大伙看点啥啊.",
+    "date": "2023-04-20",
+    "date_raw": "2023-4-20",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=14#item_134922"
+  }
+}

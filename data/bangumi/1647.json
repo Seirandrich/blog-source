@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 1647,
+  "subject": {
+    "name": "StarCraft II: Wings of Liberty",
+    "name_cn": "星际争霸2：自由之翼",
+    "type": "game",
+    "info": "2010年7月27日 / Mac OS、PC / RTS 即时战略 / Blizzard Entertainment",
+    "url": "https://bangumi.tv/subject/1647",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/8d/42/1647_4J4V4.jpg",
+      "local_path": "thumbnails/1647.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "RTS",
+      "blizzard",
+      "PC",
+      "2010"
+    ],
+    "comment": "对我掏钱买的第一份正版游戏说再见",
+    "date": "2023-01-24",
+    "date_raw": "2023-1-24",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=3#item_1647"
+  }
+}

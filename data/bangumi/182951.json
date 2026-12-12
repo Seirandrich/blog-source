@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "subject_id": 182951,
+  "subject": {
+    "name": "茄子 アンダルシアの夏",
+    "name_cn": "",
+    "type": "music",
+    "info": "2003-07-24",
+    "url": "https://bangumi.tv/subject/182951",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/90/ed/182951_48m4b.jpg",
+      "local_path": "thumbnails/182951.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "OST",
+      "2003"
+    ],
+    "comment": "gypsy guitar/flamenco/un poco de jazz fusion, 最后的自転車ショー歌在sp1里的那个MV做的太好.",
+    "date": "2025-03-17",
+    "date_raw": "2025-3-17",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/music/list/seiran/collect#item_182951"
+  }
+}

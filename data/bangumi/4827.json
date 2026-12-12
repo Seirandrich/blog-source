@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 4827,
+  "subject": {
+    "name": "マブラヴ",
+    "name_cn": "Muv-Luv",
+    "type": "game",
+    "info": "2003-02-28、2006-09-22、2011-10-27等 / Nintendo Switch、PC、Xbox 360等 / ADV 超王道学園アドベンチャーゲーム / âge、aNCHOR Inc.",
+    "url": "https://bangumi.tv/subject/4827",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/58/57/4827_xiEf2.jpg",
+      "local_path": "thumbnails/4827.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "âge",
+      "2003",
+      "NSFW",
+      "ADV"
+    ],
+    "comment": "怎么说呢, 建议游玩alternative或者unlimited之后再来体验这份来之不易的和平.",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=4#item_4827"
+  }
+}

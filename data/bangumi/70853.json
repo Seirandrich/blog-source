@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 70853,
+  "subject": {
+    "name": "竜の学校は山の上 - 九井諒子作品集",
+    "name_cn": "龙的学校在山上",
+    "type": "book",
+    "info": "9话 /  2011-03-30 / 九井諒子 / イースト・プレス / 272",
+    "url": "https://bangumi.tv/subject/70853",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/0e/da/70853_3DjZ0.jpg",
+      "local_path": "thumbnails/70853.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "2011",
+      "九井諒子",
+      "漫画",
+      "raw"
+    ],
+    "comment": "20刷也太恐怖了, 想必阿姨已经躺在印花税上爽过日子了. 很难不感叹动画化对于资源的集中也太马太效应了点.//“the bitter of realism”.// 帰郷と魔王城問題的主题是相近的, 但是后者的最后两面确实让人暖心.//現代神話最後的“なんにも違わない”双关结尾结的真好.//進学天使最后的留白感觉解释自由度很高, 很有情感共鸣.//标题作这个风格只能说感觉是贯彻她创作生涯的了. 某种意义上大概能说是把幻想产物强引到现实层面然后开始用现实主义的方法论处理之, 再沾染上些许浪漫和人文的色彩.",
+    "date": "2024-04-23",
+    "date_raw": "2024-4-23",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=5#item_70853"
+  }
+}

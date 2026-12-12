@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 338404,
+  "subject": {
+    "name": "은둔마왕과 검의 공주",
+    "name_cn": "合集 隐遁魔王与剑之公主",
+    "type": "book",
+    "info": "비에이 / seednovel",
+    "url": "https://bangumi.tv/subject/338404",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/98/d6/338404_6RSjK.jpg",
+      "local_path": "thumbnails/338404.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "轻小说",
+      "2018",
+      "Web",
+      "高丽"
+    ],
+    "comment": "翻了第一卷, 好古典的恋爱喜剧, 起承转结给人一种安心的模板感. 还是棒子原作, 有点整蛊. 插画居然是Lpip难怪这么眼熟.",
+    "date": "2023-10-21",
+    "date_raw": "2023-10-21",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=12#item_338404"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 368829,
+  "subject": {
+    "name": "忍の一時",
+    "name_cn": "忍者一时",
+    "type": "anime",
+    "info": "12话 /  2022年10月4日 / 渡部周 / 鈴木勇",
+    "url": "https://bangumi.tv/subject/368829",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/90/c7/368829_2LOQ7.jpg",
+      "local_path": "thumbnails/368829.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 3,
+    "tags": [
+      "原创",
+      "TROYCA",
+      "TV",
+      "2022"
+    ],
+    "comment": "没活的staff就不要做原创，赶紧滚去写厕纸以免给人一些不该有的期待啊//抱着看还能多烂的心态看下去//最后几话青梅失神眼很色",
+    "date": "2022-12-21",
+    "date_raw": "2022-12-21",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=6#item_368829"
+  }
+}

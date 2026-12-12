@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 40256,
+  "subject": {
+    "name": "蒼き鋼のアルペジオ (04)",
+    "name_cn": "",
+    "type": "book",
+    "info": "2011-10-29 / Ark Performance / 少年画報社 / 222",
+    "url": "https://bangumi.tv/subject/40256",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/a5/6c/40256_jp.jpg",
+      "local_path": "thumbnails/40256.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2001",
+      "漫画",
+      "分卷",
+      "raw"
+    ],
+    "comment": "響さん、魔性の女すぎるじゃない?ただ十七歳のみ。//p91 简笔画伊欧娜可爱//ツンデレ高雄を見た時子供の頃を戻された。懐かしそうな気分はできた。//p116 伊欧娜你也军神是吧, 请渊上舞配音的理由找到了//???青梅竹马, 何时来的? 怎么就压码头了, 人4了变成深海妻舰(意味深)是吧",
+    "date": "2024-01-29",
+    "date_raw": "2024-1-29",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=8#item_40256"
+  }
+}

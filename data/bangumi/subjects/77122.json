@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "entity_type": "subject",
+  "entity_id": 77122,
+  "name": "WORLD END ECONOMiCA Episode.2",
+  "name_cn": "月界金融末世录 第二章",
+  "info": "無慈悲と欲望渦巻く月面では、人の心などなんの価値も持たないのか?\r\n月への移民が腰を落ち着けて、二十年になろうかという頃。\r\nマイナス250%の世界を見、夢破れた少年ハルは、大金とともにたくさんのものを失ったままだった。\r\nだが、ある日、ハルの目の前に一人の少女が現れ、物語が再び動き出す。\r\n",
+  "infobox": [
+    {
+      "key": "中文名",
+      "value": "月界金融末世录 第二章"
+    },
+    {
+      "key": "别名",
+      "value": [
+        {
+          "v": "世界经济崩溃 第二章"
+        }
+      ]
+    },
+    {
+      "key": "平台",
+      "value": [
+        {
+          "v": "Nintendo Switch"
+        },
+        {
+          "v": "PS4"
+        },
+        {
+          "v": "PC"
+        }
+      ]
+    },
+    {
+      "key": "游戏类型",
+      "value": "ADV"
+    },
+    {
+      "key": "游玩人数",
+      "value": "单人"
+    },
+    {
+      "key": "发行日期",
+      "value": "2012-08-11"
+    },
+    {
+      "key": "开发",
+      "value": "Spicy Tails"
+    },
+    {
+      "key": "剧本",
+      "value": "支倉凍砂"
+    },
+    {
+      "key": "链接",
+      "value": [
+        {
+          "k": "ErogameScape",
+          "v": "https://erogamescape.org/~ap2/ero/toukei_kaiseki/game.php?game=17508"
+        },
+        {
+          "k": "Steam",
+          "v": "https://store.steampowered.com/app/368160/"
+        }
+      ]
+    },
+    {
+      "key": "原画",
+      "value": "上月一式"
+    },
+    {
+      "key": "音乐",
+      "value": "松本文紀(szak)、ふゆ(-PF AUDIO-)"
+    }
+  ],
+  "cover": {
+    "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/e0/75/77122_86QP6.jpg",
+    "local_path": "../thumbnails/subject-77122.jpg"
+  },
+  "source": {
+    "method": "bangumi_api_v0",
+    "url": "https://api.bgm.tv/v0/subjects/77122",
+    "catalog_ids": []
+  },
+  "subject_type": "game"
+}

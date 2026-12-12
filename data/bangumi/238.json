@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 238,
+  "subject": {
+    "name": "イノセンス",
+    "name_cn": "攻壳机动队2 无罪",
+    "type": "anime",
+    "info": "1话 /  2004年3月6日 / 押井守 / 士郎正宗（「攻殻機動隊」講談社刊） / 沖浦啓之",
+    "url": "https://bangumi.tv/subject/238",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/ac/1d/238_jJONA.jpg",
+      "local_path": "thumbnails/238.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 10,
+    "tags": [
+      "押井守",
+      "剧场版",
+      "Production.I.G",
+      "士郎正宗",
+      "2004",
+      "川井宪次",
+      "原创"
+    ],
+    "comment": "在兼顾艺术性的情况下演出足够劲霸强, 剧情冲突的含金量也是十足, 剧中的哲学讨论也足够令人回味, 遗憾但也正常的是宗教隐喻和指涉我还是看不懂.",
+    "date": "2022-09-01",
+    "date_raw": "2022-9-1",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=9#item_238"
+  }
+}

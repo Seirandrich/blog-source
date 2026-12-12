@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "subject_id": 307850,
+  "subject": {
+    "name": "交響組曲 宇宙戦艦ヤマト",
+    "name_cn": "",
+    "type": "music",
+    "info": "1977-12-25、2012/07/18 / シンフォニック・オーケストラ・ヤマト / 西崎義展",
+    "url": "https://bangumi.tv/subject/307850",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/3e/78/307850_4Vkys.jpg",
+      "local_path": "thumbnails/307850.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "大友直人",
+      "TSO"
+    ],
+    "comment": "感觉不如羽田健太郎那张正经4乐章交响乐",
+    "date": "2022-09-06",
+    "date_raw": "2022-9-6",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/music/list/seiran/collect?page=2#item_307850"
+  }
+}

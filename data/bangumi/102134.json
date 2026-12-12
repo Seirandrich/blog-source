@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 102134,
+  "subject": {
+    "name": "やはり俺の青春ラブコメはまちがっている。続",
+    "name_cn": "我的青春恋爱物语果然有问题 续",
+    "type": "anime",
+    "info": "13话 /  2015年4月2日 / 及川啓 / 渡航（小学館「ガガガ文庫」刊） / 田中雄一",
+    "url": "https://bangumi.tv/subject/102134",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/1e/ef/102134_luzUc.jpg",
+      "local_path": "thumbnails/102134.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "轻小说改",
+      "2015",
+      "TV",
+      "Feel."
+    ],
+    "comment": "",
+    "date": "2024-06-01",
+    "date_raw": "2024-6-1",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=3#item_102134"
+  }
+}

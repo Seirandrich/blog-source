@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 115780,
+  "subject": {
+    "name": "下ネタという概念が存在しない退屈な世界",
+    "name_cn": "没有黄段子存在的无聊世界",
+    "type": "anime",
+    "info": "12话 /  2015年7月4日 / 鈴木洋平 / 赤城大空（小学館「ガガガ文庫」刊） / 藤井昌宏",
+    "url": "https://bangumi.tv/subject/115780",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/13/84/115780_P3a76.jpg",
+      "local_path": "thumbnails/115780.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "J.C.STAFF",
+      "2015",
+      "TV",
+      "轻小说改"
+    ],
+    "comment": "¡Adios, mi amigo!",
+    "date": "2023-07-07",
+    "date_raw": "2023-7-7",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=3#item_115780"
+  }
+}

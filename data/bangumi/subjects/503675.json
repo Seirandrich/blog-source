@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "entity_type": "subject",
+  "entity_id": 503675,
+  "name": "「負けヒロインが多すぎる！」マケイン応援！カバーソングコレクション",
+  "name_cn": "",
+  "info": "TVアニメ『負けヒロインが多すぎる！』のキャラクターソングアルバム。八奈見杏菜(CV.遠野ひかる)が歌うED曲「LOVE 2000」ほか収録。",
+  "infobox": [
+    {
+      "key": "发售日期",
+      "value": "2024-09-25"
+    },
+    {
+      "key": "价格",
+      "value": "￥ 3,520"
+    },
+    {
+      "key": "播放时长",
+      "value": "37 分"
+    },
+    {
+      "key": "碟片数量",
+      "value": "2"
+    },
+    {
+      "key": "艺术家",
+      "value": "八奈見杏菜(CV:遠野ひかる)、焼塩檸檬(CV:若山詩音)、小鞠知花(CV:寺澤百花)、温水和彦(CV:梅田修一朗)、温水佳樹(CV:田中美海)"
+    },
+    {
+      "key": "作词",
+      "value": "hitomi、磯貝サイモン、YUI、木村カエラ、小出祐介、宮崎朝子、コレサワ、渡邊亜希子"
+    },
+    {
+      "key": "作曲",
+      "value": "鎌田雅人、磯貝サイモン、YUI、會田茂一、小出祐介、宮崎朝子、コレサワ、大久保薫"
+    },
+    {
+      "key": "编曲",
+      "value": "村田祐一"
+    },
+    {
+      "key": "先行配信",
+      "value": [
+        {
+          "v": "第1弾 2024-07-14"
+        },
+        {
+          "v": "第2弾 2024-08-11"
+        },
+        {
+          "v": "第3弾 2024-09-01"
+        }
+      ]
+    },
+    {
+      "key": "厂牌",
+      "value": "アニプレックス"
+    }
+  ],
+  "cover": {
+    "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/09/60/503675_OAW9B.jpg",
+    "local_path": "../thumbnails/subject-503675.jpg"
+  },
+  "source": {
+    "method": "bangumi_api_v0",
+    "url": "https://api.bgm.tv/v0/subjects/503675",
+    "catalog_ids": [
+      66789
+    ]
+  },
+  "subject_type": "music"
+}

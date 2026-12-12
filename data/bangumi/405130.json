@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 405130,
+  "subject": {
+    "name": "Master Works",
+    "name_cn": "",
+    "type": "book",
+    "info": "15话 /  2023-01-31 / ななお / ジーオーティー / 180",
+    "url": "https://bangumi.tv/subject/405130",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/69/08/405130_H8H86.jpg",
+      "local_path": "thumbnails/405130.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 10,
+    "tags": [
+      "ななお",
+      "NSFW",
+      "漫画"
+    ],
+    "comment": "nanao的不朽名作",
+    "date": "2022-10-28",
+    "date_raw": "2022-10-28",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=16#item_405130"
+  }
+}

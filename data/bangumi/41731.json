@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 41731,
+  "subject": {
+    "name": "装甲騎兵ボトムズ ザ・ラストレッドショルダー",
+    "name_cn": "装甲骑兵 最后的红肩队",
+    "type": "anime",
+    "info": "1话 /  1985年8月21日 / 高橋良輔 / 高橋良輔 / 塩山紀生",
+    "url": "https://bangumi.tv/subject/41731",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/6a/a7/41731_e2Ug4.jpg",
+      "local_path": "thumbnails/41731.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "OVA",
+      "SUNRISE",
+      "高桥良辅",
+      "1985",
+      "萝卜",
+      "吉川惣司",
+      "千叶繁"
+    ],
+    "comment": "幕间故事, 描述了红肩队最后的复仇. 人物刻画都只是寥寥数笔, 但足以体现出其赴死一战的决意. 解释了epsilon的恋母情结, 果然这是机战少不了的要素(笑). 激励哥最后被夫目前犯的绝望眼神也给我整笑了.",
+    "date": "2022-11-29",
+    "date_raw": "2022-11-29",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=7#item_41731"
+  }
+}

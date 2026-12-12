@@ -1,0 +1,52 @@
+{
+  "fonts": [
+    {
+      "file": "media/fonts/HarmonyOS_Sans_SC_Medium.ttf",
+      "source": "https://github.com/openharmony/resources/blob/master/fonts/HarmonyOS_Sans_SC_Medium.ttf",
+      "blobSha": "6814ccec713b87f623785e58c2b47b609114df8a",
+      "sha256": "564b0d89943402e4b90fe764bc5726fee12ddbd7d4f681f5150b5b8271e685e8",
+      "license": "media/fonts/HarmonyOS-Sans-LICENSE.txt",
+      "scope": "Chinese characters in post preview titles and post detail main titles; native Medium weight, original unmodified TTF"
+    },
+    {
+      "file": "media/fonts/Gotham Medium.otf",
+      "source": "User-provided local file: Gotham Medium.otf",
+      "blobSha": "0fcb6c819829d9dd8961a90650574c2c62fab00c"
+    },
+    {
+      "file": "media/fonts/TrajanPro-Regular.ttf",
+      "source": "User-provided attachment: TrajanPro-Regular.ttf",
+      "blobSha": "b53d6c0b90c0ebc0273ae52a7a2d6959ee904d6e"
+    },
+    {
+      "file": "media/fonts/TrajanPro-Bold.otf",
+      "source": "User-provided attachment: TrajanPro-Bold.otf",
+      "blobSha": "c27f189594483430f8d617fef1b749f85e6ee05a"
+    },
+    {
+      "file": "media/fonts/source-sans-3.woff2",
+      "source": "https://github.com/adobe-fonts/source-sans/blob/release/WOFF2/VF/SourceSans3VF-Upright.ttf.woff2",
+      "blobSha": "96cc9fd06ceb275ec3d6103ad97c5647212c88c5"
+    },
+    {
+      "file": "media/fonts/eb-garamond.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/ebgaramond/EBGaramond[wght].ttf",
+      "blobSha": "52d34b86ec20977f222ce37e8158e6b3002c0a31"
+    },
+    {
+      "file": "media/fonts/rajdhani-regular.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/rajdhani/Rajdhani-Regular.ttf",
+      "blobSha": "d25bd37233b672ef565e01d998a9412d761d7b00"
+    },
+    {
+      "file": "media/fonts/rajdhani-semibold.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/rajdhani/Rajdhani-SemiBold.ttf",
+      "blobSha": "d43750bd05c130d36c8e7fbeb06ecd7c5d3c3b17"
+    },
+    {
+      "file": "media/fonts/barlow-condensed-semibold.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/barlowcondensed/BarlowCondensed-SemiBold.ttf",
+      "blobSha": "9df66576492bee4bd0559066825472808fa98adc"
+    }
+  ]
+}

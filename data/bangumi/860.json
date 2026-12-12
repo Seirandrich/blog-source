@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 860,
+  "subject": {
+    "name": "カウボーイビバップ 天国の扉",
+    "name_cn": "星际牛仔 天国之扉",
+    "type": "anime",
+    "info": "1话 /  2001年9月1日 / 渡辺信一郎 / 矢立肇 / 川元利浩",
+    "url": "https://bangumi.tv/subject/860",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/fc/49/860_gtiyS.jpg",
+      "local_path": "thumbnails/860.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "渡边信一郎",
+      "菅野洋子",
+      "2001",
+      "SUNRISE",
+      "剧场版"
+    ],
+    "comment": "虽然不如TV版惊艳, 但仍然算是个无懈可击的意识流[s]<-写这条评论的时候我并不知道什么叫做意识流[/s]小故事. 洋子阿姨水平持续在线, 几首新歌我都很喜欢. 确实有够枪花啊. 剧场版的新女人我很喜欢. 以上.",
+    "date": "2022-08-24",
+    "date_raw": "2022-8-24",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=10#item_860"
+  }
+}

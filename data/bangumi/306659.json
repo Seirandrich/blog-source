@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 306659,
+  "subject": {
+    "name": "異世界ハーレム物語",
+    "name_cn": "异世界后宫物语",
+    "type": "anime",
+    "info": "4话 /  2020年7月31日",
+    "url": "https://bangumi.tv/subject/306659",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/61/20/306659_HmBGb.jpg",
+      "local_path": "thumbnails/306659.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2020",
+      "OVA",
+      "漫画改",
+      "雷火剣",
+      "NSFW"
+    ],
+    "comment": "立花老师的魅力大概还是得看原作才能感受到",
+    "date": "2023-01-14",
+    "date_raw": "2023-1-14",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=6#item_306659"
+  }
+}

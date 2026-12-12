@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 130211,
+  "subject": {
+    "name": "紅い瞳に映るセカイ",
+    "name_cn": "你朱眸里的五彩世界",
+    "type": "game",
+    "info": "2015-07-24 / PC / 真紅の笑顔が世界を照らす恋愛ADV / FAVORITE",
+    "url": "https://bangumi.tv/subject/130211",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/19/e6/130211_3FiCp.jpg",
+      "local_path": "thumbnails/130211.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "PC",
+      "ADV",
+      "2015",
+      "NSFW"
+    ],
+    "comment": "",
+    "date": "2024-01-02",
+    "date_raw": "2024-1-2",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=2#item_130211"
+  }
+}

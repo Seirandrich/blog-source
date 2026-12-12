@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 184409,
+  "subject": {
+    "name": "スーパーロボット大戦V",
+    "name_cn": "超级机器人大战V",
+    "type": "game",
+    "info": "2017年2月23日 / PS4、PSV、Nintendo Switch等 / SRPG",
+    "url": "https://bangumi.tv/subject/184409",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/ef/77/184409_xf36w.jpg",
+      "local_path": "thumbnails/184409.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "SLG",
+      "2017",
+      "PC",
+      "SRPG",
+      "NBGI"
+    ],
+    "comment": "年轻人第一部机战. 60h+/全SR点差三四个. 台本梗密度真的好高啊. 文本写的还是很有意思的, 譬如涉及到一角驴的地方写的比文豪好. 作为新世代3作中真实系参战数量最高的机战我玩起来还是很有粉丝向快感的. 就是制作组为啥这么喜欢天使龙, 戏份也太多了点.",
+    "date": "2023-03-15",
+    "date_raw": "2023-3-15",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=3#item_184409"
+  }
+}

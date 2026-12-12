@@ -1,0 +1,9 @@
+# 选中背景的生成记录
+
+方式：内置图像生成工具。用户选择第一版；以下是该版本的完整提示词。
+
+输入：`references/eastern-reach.jpg`。输出保存在 `eastern-reach-contours-source.png`；发布使用其无损 WebP 副本。
+
+```text
+Use case: style-transfer. Asset type: decorative transparent cartographic background for a readable Chinese literary blog called DuckNest. Edit target: the supplied Pillars of Eternity Eastern Reach map. Convert this specific map into elegant sparse topographic contour line art. Preserve the recognizable coastline, bays, islands, north-up orientation, and relative geography of the supplied map: open ocean in the western/left third, Dyrwood coastline in the center-left, the large north-to-south White March mountain ridge in the eastern/right third, and the Vailian Republics coastline and small islands in the south. These are decorative imagined contours inspired by the illustrated mountain positions, not measured elevation data. Render the coastlines clearly and the land as thin, flowing, nested topographic contour lines, with generous spacing so the result works behind text. Remove every letter, number, label, crest, shield, compass rose, sailing ship, sea monster, building icon, road, decorative border, parchment texture, title and logo. Do not draw mountains pictorially. Use only consistent delicate pale blue-grey/cyan strokes, a restrained technical survey-map aesthetic inspired by Death Stranding map interfaces. Keep the west ocean mostly empty with just a few shoreline-following bathymetric contour lines. No rectangular grid, no symbols, no icons, no interface controls, no drop shadows, no glow, no filled landmass, no raster paper, no background color. Fully transparent background with real alpha, including between all lines. Preserve the map's original landscape proportions and avoid cropping the southern islands. Final result should look like a refined clean cartographic ink drawing, not a screenshot or website mockup.
+```

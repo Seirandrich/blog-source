@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 477130,
+  "subject": {
+    "name": "貴方の専属ソープ嬢",
+    "name_cn": "我独占的专属风俗娘",
+    "type": "book",
+    "info": "7话 /  2024-03-15 / 松河 / ワニマガジン社 / 184",
+    "url": "https://bangumi.tv/subject/477130",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/4d/5b/477130_GZwr1.jpg",
+      "local_path": "thumbnails/477130.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "NSFW",
+      "2024",
+      "漫画"
+    ],
+    "comment": "从fascinated nail开始的一如既往的高水准发挥",
+    "date": "2024-04-19",
+    "date_raw": "2024-4-19",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=5#item_477130"
+  }
+}

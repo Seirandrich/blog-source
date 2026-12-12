@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 477802,
+  "subject": {
+    "name": "夫妻は互いの知らぬ間に-誰が一番悪いで",
+    "name_cn": "外遇更激情 夫妻相互偷吃究竟是谁的错",
+    "type": "book",
+    "info": "2021-10-01 / 黒金真樹(黒金さつき) / クロエ出版",
+    "url": "https://bangumi.tv/subject/477802",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/64/9f/477802_nf7tU.jpg",
+      "local_path": "thumbnails/477802.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2021",
+      "漫画",
+      "NSFW"
+    ],
+    "comment": "有点成人漫画(指比青年漫还要现实一分)的味道了, 画风有那么一点像bifidus老师//后记好玩",
+    "date": "2024-01-28",
+    "date_raw": "2024-1-28",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=8#item_477802"
+  }
+}

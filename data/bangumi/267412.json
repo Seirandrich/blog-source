@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 267412,
+  "subject": {
+    "name": "機動戦士ガンダム THE ORIGIN 前夜 赤い彗星",
+    "name_cn": "机动战士高达 THE ORIGIN 前夜 红色彗星",
+    "type": "anime",
+    "info": "13话 /  2019年4月28日",
+    "url": "https://bangumi.tv/subject/267412",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/4f/e2/267412_XsOB3.jpg",
+      "local_path": "thumbnails/267412.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "SUNRISE",
+      "高达",
+      "2019",
+      "TV",
+      "安彦良和",
+      "萝卜",
+      "原创"
+    ],
+    "comment": "不管是文戏还是打戏都是带制作, 私活意外的少, 甚至还有反思环节. 最直接的就是基连的那几句批话感觉就差指着鼻子骂“反战败”. 最不喜欢的改动是雷比尔激情演讲, 最喜欢的改动是塞拉[s]的乳和声优[/s]. 感觉非富野uc里“联邦出兵痞, 鸡瘟真男儿”已经是约定俗成的事情了.",
+    "date": "2022-12-03",
+    "date_raw": "2022-12-3",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=7#item_267412"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 139115,
+  "subject": {
+    "name": "Dragons of Winter Night",
+    "name_cn": "冬夜之巨龙",
+    "type": "book",
+    "info": "1985-07 / Tracy Hickman、Margaret Weis / Random House / 399",
+    "url": "https://bangumi.tv/subject/139115",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/67/45/139115_SL2Dg.jpg",
+      "local_path": "thumbnails/139115.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "1985",
+      "轻小说",
+      "分卷"
+    ],
+    "comment": "根据作者脚注的说法从修玛陵寝(银龙纪念碑)处开始小说的进度就领先于龙枪的游戏设计. 就阅读体验而言的确是过半之后展开和场景都丰富了许多, 够得上“史诗”了, 跟第一卷的战报感截然相反(笑). 感觉主打一个人物弧光啊. 以及无忧无虑半身人和善良法师的搭配确实经典.",
+    "date": "2023-08-28",
+    "date_raw": "2023-8-28",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=12#item_139115"
+  }
+}

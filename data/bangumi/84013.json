@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 84013,
+  "subject": {
+    "name": "戦闘妖精・雪風",
+    "name_cn": "",
+    "type": "book",
+    "info": "1984-02-29 / 神林長平 / 早川書房 / 344",
+    "url": "https://bangumi.tv/subject/84013",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/4a/18/84013_Ygzna.jpg",
+      "local_path": "thumbnails/84013.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 10,
+    "tags": [
+      "神林长平",
+      "轻小说",
+      "ハヤカワ文庫"
+    ],
+    "comment": "性冷淡而说明书式的细节白描带来的真实感极强, 单论内容的充实程度来看三部曲的第一部已经和整个OVA的体量相当了. 没有被魔改/压缩过的剧情平缓而有利于情感的铺垫. 深井零和雪风的关系比起OVA中的互相呼唤也更多地是一厢情愿式的移情, 主角的形象也比简单的机性恋(笑)饱满许多, 其作为人的一面得以充分展现. 不论是否是OVA的粉丝, 本作都十分值得一读.//突然发现菲雅莉学正是索拉利斯学的同位语...",
+    "date": "2022-10-29",
+    "date_raw": "2022-10-29",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=16#item_84013"
+  }
+}

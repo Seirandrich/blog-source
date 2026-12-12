@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 165895,
+  "subject": {
+    "name": "Homeland",
+    "name_cn": "故土",
+    "type": "book",
+    "info": "1990-12 / R. A. Salvatore / Wizards of the Coast / 384",
+    "url": "https://bangumi.tv/subject/165895",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/5a/78/165895_us.jpg",
+      "local_path": "thumbnails/165895.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "轻小说",
+      "1990",
+      "分卷"
+    ],
+    "comment": "在连篇累牍的扭曲与谎言中寻求善良与秩序阵营诸神的垂怜. 卓尔的生活环境, 价值观与社会结构都充满了异域感. 第二章the Weapon Master和第五章Zaknafein相呼应, 当Drizzt真正看透了自己的父亲与导师在玩世不恭假面下的愤世嫉俗与无处容身时, Zaknafein也欣然走上了邪神的燔祭台. 以先行者的死为代价的英雄失意离乡只能说确实典, 但文字材料组织的太好, 以至于让人沉浸其中, 淋漓尽致地一气读完. 的确是极度优秀的类型小说. 一个题外话是朱学桓写在简中序里的个人博客url业已失效, 负责引进这堆dnd小说的“第三波”公司(宏基旗下子公司)也早已关门大吉, 不得不让人感叹一句的确是看到了时代的眼泪.",
+    "date": "2023-09-01",
+    "date_raw": "2023-9-1",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=12#item_165895"
+  }
+}

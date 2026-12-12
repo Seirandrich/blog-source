@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "entity_type": "character",
+  "entity_id": 40182,
+  "name": "ハガナ",
+  "name_cn": "羽贺那",
+  "info": "寂れた教会でリサと暮らす無口な美しい少女。数学に秀でた才能を持つ。",
+  "infobox": [
+    {
+      "key": "简体中文名",
+      "value": "羽贺那"
+    },
+    {
+      "key": "别名",
+      "value": [
+        {
+          "k": "日文名",
+          "v": "Hagana"
+        },
+        {
+          "k": "罗马字",
+          "v": "Hakana"
+        }
+      ]
+    },
+    {
+      "key": "性别",
+      "value": "女"
+    }
+  ],
+  "cover": {
+    "source_url": "https://lain.bgm.tv/r/400/pic/crt/l/1e/81/40182_crt_Ezt9P.jpg",
+    "local_path": "../thumbnails/character-40182.jpg"
+  },
+  "source": {
+    "method": "bangumi_api_v0",
+    "url": "https://api.bgm.tv/v0/characters/40182",
+    "catalog_ids": [
+      66789
+    ]
+  }
+}

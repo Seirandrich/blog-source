@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 2979,
+  "subject": {
+    "name": "勇者王ガオガイガーFINAL",
+    "name_cn": "勇者王GaoGaiGar Final",
+    "type": "anime",
+    "info": "8话 /  2000年1月21日 / 矢立肇 / 木村貴宏",
+    "url": "https://bangumi.tv/subject/2979",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/2d/71/2979_VygjJ.jpg",
+      "local_path": "thumbnails/2979.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "SUNRISE",
+      "OVA",
+      "2000",
+      "萝卜",
+      "原创",
+      "田中公平"
+    ],
+    "comment": "srw30补番//太子供向了点<-作为子供向确实合格, 看下去全靠田中公平//ep5的宗教要素场景(开头)和配乐(20分左右露妮登场)很有趣, 话说明明是子供向怎么那么多捆绑乳摇啊, 虽然我也爱看就是了.//之后的宗教要素都整挺好的//最后一集田中公平太给力了, 光凭这个就值得一看.//川澄绫子, 好!",
+    "date": "2023-04-23",
+    "date_raw": "2023-4-23",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=4#item_2979"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 501908,
+  "subject": {
+    "name": "아카데미에서 살아남기",
+    "name_cn": "学院生存指南",
+    "type": "book",
+    "info": "250话 /  코리타 / 라온 E&M",
+    "url": "https://bangumi.tv/subject/501908",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/57/05/501908_clE7L.jpg",
+      "local_path": "thumbnails/501908.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2020",
+      "WEB",
+      "轻小说",
+      "高丽"
+    ],
+    "comment": "第一部看完的高丽厕纸, 唔诶——//遮住作者的国籍时难以看出这是一部韩国而非日本作品. 虽然强度失衡, 但起码女主角们都很可爱.//沟槽的元meta神, 我在看的另一部韩厕也是类似的处理, 败笔啊败笔//授权英译刊于yonder, 该网站提供每天一章免费阅读的权利. 部分基于大模型的英译刊于yonglibrary, 进度在ch163. esj上有基于英译的中译. Novelmx上有英译但质量不佳, 像机翻. 如果有必要的话再在yonder上读一遍露西篇好了. 能给到7分也许主要就是因为露西篇吧. 用living natural disaster来形容的随性女主角其个人回的风格是如此tamed y mild, 也许就跟其本人一样随性.//感觉节奏比日轻紧凑很多, 也许更接近国内网络小说的刻板印象? 虽然对于后者我是几乎没什么了解.//后日谈插画质量好高",
+    "date": "2024-07-08",
+    "date_raw": "2024-7-8",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=4#item_501908"
+  }
+}

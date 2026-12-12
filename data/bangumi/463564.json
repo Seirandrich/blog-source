@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 463564,
+  "subject": {
+    "name": "セックスが好きで好きで大好きなクラスメイトのあの娘",
+    "name_cn": "",
+    "type": "book",
+    "info": "2023-09-01 / 藤村久 / クロエ出版",
+    "url": "https://bangumi.tv/subject/463564",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/69/2d/463564_738gg.jpg",
+      "local_path": "thumbnails/463564.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "NSFW",
+      "漫画",
+      "2023"
+    ],
+    "comment": "表情画的很可爱! 作品维持一种轻松的氛围和时不时的下流哏, 从头到尾的一致性很强.",
+    "date": "2023-11-03",
+    "date_raw": "2023-11-3",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=11#item_463564"
+  }
+}

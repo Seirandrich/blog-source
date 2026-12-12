@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 909,
+  "subject": {
+    "name": "とらドラ！",
+    "name_cn": "龙与虎",
+    "type": "anime",
+    "info": "25话 /  2008年10月1日 / 長井龍雪 / 竹宮ゆゆこ（アスキー・メディアワークス／電撃文庫） / 田中将賀",
+    "url": "https://bangumi.tv/subject/909",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/a4/30/909_e5zhk.jpg",
+      "local_path": "thumbnails/909.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "J.C.STAFF",
+      "TV",
+      "轻小说改",
+      "2008"
+    ],
+    "comment": "",
+    "date": "2025-12-17",
+    "date_raw": "2025-12-17",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect#item_909"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 228715,
+  "subject": {
+    "name": "君たちはどう生きるか",
+    "name_cn": "你想活出怎样的人生",
+    "type": "anime",
+    "info": "1话 /  2023年7月14日 / 宮崎駿 / 宮崎駿",
+    "url": "https://bangumi.tv/subject/228715",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/5e/0f/228715_pzZdJ.jpg",
+      "local_path": "thumbnails/228715.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "2023",
+      "原创",
+      "吉卜力",
+      "剧场版",
+      "宫崎骏",
+      "轻小说改",
+      "久石让"
+    ],
+    "comment": "例行感叹吉卜力的fetish, 光看画面和配乐就完全值回票价了. 44年saipan失守到战败的两年的社会与身为上级国民的“我”以一种魔幻的共形被扭曲成青春期症候群的一场光怪陆离的梦. PS.想听鸭子锐评这部",
+    "date": "2024-04-04",
+    "date_raw": "2024-4-4",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=3#item_228715"
+  }
+}

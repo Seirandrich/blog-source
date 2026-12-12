@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 501958,
+  "subject": {
+    "name": "劇場版 鬼滅の刃 無限城編 第一章 猗窩座再来",
+    "name_cn": "剧场版 鬼灭之刃 无限城篇 第一章 猗窝座再袭",
+    "type": "anime",
+    "info": "1话 /  2025年7月18日 / 外崎春雄 / 吾峠呼世晴（集英社ジャンプ コミックス刊） / 松島晃",
+    "url": "https://bangumi.tv/subject/501958",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/f6/0b/501958_VZs4W.jpg",
+      "local_path": "thumbnails/501958.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "ufotable",
+      "剧场版",
+      "2025",
+      "漫画改"
+    ],
+    "comment": "对于只云过前作的人而言打一段放一段回忆杀固然剧情上友善，但是节奏真是细碎到寸止。另外开局就把早见沙织丸吞了真是有点恶心到我了，现在的jump系能这么G向吗...",
+    "date": "2025-12-12",
+    "date_raw": "2025-12-12",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect#item_501958"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 65384,
+  "subject": {
+    "name": "ミナミノミナミノ",
+    "name_cn": "南方之岛·梦境之中",
+    "type": "book",
+    "info": "2005-01 / 秋山瑞人 / メディアワークス / 260",
+    "url": "https://bangumi.tv/subject/65384",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c5/f0/65384_jp.jpg",
+      "local_path": "thumbnails/65384.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "轻小说",
+      "2005",
+      "分卷",
+      "電撃文庫"
+    ],
+    "comment": "Эх, Isla del sur. あの子とかれはそこにいるかもしれない。//挖坑不填, 给你两拳.",
+    "date": "2023-12-29",
+    "date_raw": "2023-12-29",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=9#item_65384"
+  }
+}

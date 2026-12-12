@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "entity_type": "subject",
+  "entity_id": 409702,
+  "name": "搾精系彼女",
+  "name_cn": "榨精系女孩",
+  "info": "『COMIC快楽天』作家・えーすけの単行本第5弾！\r\n\r\n＜収録作品＞\r\n夢見るアプリ #1-3\r\nあうとろ♡\r\nわるくていい日\r\nクロール\r\nRoom022",
+  "infobox": [
+    {
+      "key": "中文名",
+      "value": "榨精系女孩"
+    },
+    {
+      "key": "作者",
+      "value": "えーすけ"
+    },
+    {
+      "key": "出版社",
+      "value": "ワニマガジン社"
+    },
+    {
+      "key": "价格",
+      "value": "￥1,320"
+    },
+    {
+      "key": "发售日",
+      "value": "2022-12-09"
+    },
+    {
+      "key": "页数",
+      "value": "194"
+    },
+    {
+      "key": "话数",
+      "value": "7"
+    },
+    {
+      "key": "ISBN",
+      "value": "9784862698810"
+    },
+    {
+      "key": "版本:暮想版",
+      "value": [
+        {
+          "k": "版本名",
+          "v": "榨精系女孩"
+        },
+        {
+          "k": "语言",
+          "v": "繁体中文"
+        },
+        {
+          "k": "价格",
+          "v": "NT$320"
+        },
+        {
+          "k": "出版社",
+          "v": "暮想出版"
+        },
+        {
+          "k": "发售日",
+          "v": "2023-11-01"
+        },
+        {
+          "k": "页数",
+          "v": "194"
+        },
+        {
+          "k": "ISBN",
+          "v": "9786267289273"
+        },
+        {
+          "k": "译者",
+          "v": "蘇聖翔"
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/28/49/409702_Ium90.jpg",
+    "local_path": "../thumbnails/subject-409702.jpg"
+  },
+  "source": {
+    "method": "bangumi_api_v0",
+    "url": "https://api.bgm.tv/v0/subjects/409702",
+    "catalog_ids": [
+      66789
+    ]
+  },
+  "subject_type": "book"
+}

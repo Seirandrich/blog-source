@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 364450,
+  "subject": {
+    "name": "リコリス・リコイル",
+    "name_cn": "莉可丽丝",
+    "type": "anime",
+    "info": "13话 /  2022年7月2日 / 足立慎吾 / Spider Lily / いみぎむる",
+    "url": "https://bangumi.tv/subject/364450",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/65/19/364450_xx2zx.jpg",
+      "local_path": "thumbnails/364450.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "A-1Pictures",
+      "TV",
+      "2022",
+      "足立慎吾",
+      "原创"
+    ],
+    "comment": "其全部意义在于描绘青春少女的18岁丰满肉体, 除此之外不过是单纯的平庸恶臭二刺螈罢了: 平庸地发病, 平庸的冲突和平庸的大团圆; 作为boy meets girl显然也是不够格的(喝口水就能破坏百合的圣域么, 笑). 一个值得一提的缺点是在dystopia主线和轻百合明快日常之间的撕裂感太严重, 以至于严肃叙事时缺乏气氛. 千束很色所以额外加一分.",
+    "date": "2022-09-29",
+    "date_raw": "2022-9-29",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=9#item_364450"
+  }
+}

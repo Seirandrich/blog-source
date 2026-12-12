@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 249498,
+  "subject": {
+    "name": "借り暮らしのご令嬢",
+    "name_cn": "",
+    "type": "book",
+    "info": "2016-10-05 / 江本マシメサ / 宝島社 / 315",
+    "url": "https://bangumi.tv/subject/249498",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/39/2f/249498_y8HTL.jpg",
+      "local_path": "thumbnails/249498.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "轻小说",
+      "WEB",
+      "2016"
+    ],
+    "comment": "记得当初有张屎黄色精英论坛攻击原神伞兵剧情的截图，大意说女性总喜欢幻想某个原本她们配不上的男性“沦落风尘”自降身价之后再由她们“救赎”，我看这一部分换个性别大家都一样。当然我没记错的话屎黄色截图的后半段是在吉列批判女性还喜欢“让角色与世界为敌，只有自己给予他爱情”来满足独占欲并占据优位，这一点格局上就被古早男频（16年）的愛を満たされた比下去了（笑。以及我总记得之前疑似在哪看过这东西，也许是漫画吧…？更整蛊的是masiro上只翻了2/3，原文厕度有点高遂用chrome网页翻译看之时出现了许先生啊等级的整蛊机翻。神来之笔了。",
+    "date": "2024-10-26",
+    "date_raw": "2024-10-26",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=2#item_249498"
+  }
+}

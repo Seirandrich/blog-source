@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 4583,
+  "subject": {
+    "name": "機動戦士ガンダム 逆襲のシャア",
+    "name_cn": "机动战士高达 逆袭的夏亚",
+    "type": "anime",
+    "info": "1话 /  1988年3月12日 / 富野由悠季 / 富野由悠季 / 北爪宏幸",
+    "url": "https://bangumi.tv/subject/4583",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/33/80/4583_RvVeE.jpg",
+      "local_path": "thumbnails/4583.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "SUNRISE",
+      "1988",
+      "富野由悠季",
+      "原创",
+      "萝卜",
+      "高达"
+    ],
+    "comment": "虽然在决定看之前剧情和名场面也云的七七八八了, 但还是感叹于哈撒维的塑造充满了cca制作组的恶意...比起此时已经从战士/驾驶员蜕变成政客的鸭子而言, 骡子倒是有够真男人, 感觉是系列形象的巅峰了. 占比可能70%甚至60%时长的打斗场景看得也是一本满足.曲子很好听. 牛高达可不是只有好看而已啊!",
+    "date": "2022-10-22",
+    "date_raw": "2022-10-22",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=8#item_4583"
+  }
+}

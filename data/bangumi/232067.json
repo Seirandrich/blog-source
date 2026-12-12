@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 232067,
+  "subject": {
+    "name": "Spider-Man: Into the Spider-Verse",
+    "name_cn": "蜘蛛侠：平行宇宙",
+    "type": "anime",
+    "info": "1话 /  2018年12月14日 / Bob Persichetti、Peter Ramsey、Rodney Rothman / Marvel Comics",
+    "url": "https://bangumi.tv/subject/232067",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/51/80/232067_h3t8A.jpg",
+      "local_path": "thumbnails/232067.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "2018",
+      "美国",
+      "SONY",
+      "漫画改",
+      "剧场版"
+    ],
+    "comment": "最近见过的有元叙事元素的作品中处理最好的一部。我也很喜欢他的动画风格尝试，我不知道对于美国动画电影而言算不算一种很新的东西，但反正对于我而言算。形式大于内容的作品，就像犬王和汤浅（mind game）吧大概。剧情上就是一堆家人侠打打闹闹，最不会错的白皮价值观。但是形式我是觉得挺厉害的。",
+    "date": "2026-01-13",
+    "date_raw": "2026-1-13",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect#item_232067"
+  }
+}

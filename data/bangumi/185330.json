@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 185330,
+  "subject": {
+    "name": "アクアノート・クロニクル",
+    "name_cn": "深海编年史",
+    "type": "book",
+    "info": "2014-03-29 / 中村学 / KADOKAWA / 328",
+    "url": "https://bangumi.tv/subject/185330",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/4a/0a/185330_jp.jpg",
+      "local_path": "thumbnails/185330.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2014",
+      "轻小说",
+      "ファミ通文庫"
+    ],
+    "comment": "在后启示录世界观下以前文明的残卷断章为谱进行历史与神话的重奏, 这种做法算是一个很典型的手段了... 表现力大概算合格, 结尾之前的主题很喜欢. 不如说所有结构上像《城市与群星》的东西我都很喜欢, 会有主观加分. G-reco同理了.",
+    "date": "2023-10-06",
+    "date_raw": "2023-10-6",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=12#item_185330"
+  }
+}

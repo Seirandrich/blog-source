@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 478637,
+  "subject": {
+    "name": "手に入れた催眠アプリで夢のハーレム生活を送りたい",
+    "name_cn": "",
+    "type": "book",
+    "info": "2024-03-29 / みょん / KADOKAWA / 276",
+    "url": "https://bangumi.tv/subject/478637",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/0f/de/478637_zNc02.jpg",
+      "local_path": "thumbnails/478637.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2024",
+      "轻小说",
+      "WEB"
+    ],
+    "comment": "你怎么知道我看了Web版",
+    "date": "2024-07-12",
+    "date_raw": "2024-7-12",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=3#item_478637"
+  }
+}

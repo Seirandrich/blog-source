@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 93739,
+  "subject": {
+    "name": "ピンポン THE ANIMATION",
+    "name_cn": "乒乓",
+    "type": "anime",
+    "info": "11话 /  2014年4月10日 / 湯浅政明 / 松本大洋（小学館 ビッグスピリッツコミックス刊） / 伊東伸高",
+    "url": "https://bangumi.tv/subject/93739",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/1e/63/93739_TZ9dS.jpg",
+      "local_path": "thumbnails/93739.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "汤浅政明",
+      "松本大洋",
+      "TV",
+      "漫画改",
+      "龙之子Production",
+      "2014"
+    ],
+    "comment": "不提汤浅的表现手法，但故意（？）减少张数来制造漫画感这种做法很有趣，我很喜欢。//有些镜头感觉能记一辈子，比如孔在和peko打球的时候不断闪回的归乡的飞机。//作为一部群像，没有沦为所有人都为“双生的双子星”做陪衬的日式陷阱（点名银英传/犬村小六这种三流作家），而是将笔力尽可能地照顾到每一个人，甚至包括早早退场的配角，这是相当难得的。譬如比起两位主角而言我更喜欢孔，归化之后改姓辻堂这个细节也很有趣，很此心安处是吾乡。//为了什么而从事一项竞技体育运动，想必在职业赛场上大家的答案都是为了赢，不管是维斯塔潘还是莫霍里奇。但是一旦抛开竞技属性和所谓的pro心态，那自然有挑挑拣拣，选择自己内心更重要的事物的余地。抓住了业余青训选手这种站在人生十字路上踟蹰不前左顾右盼的对象，主题不坏。?何だって、何時だって、気持ちいい事がしりたいだけ?",
+    "date": "2025-12-12",
+    "date_raw": "2025-12-12",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect#item_93739"
+  }
+}

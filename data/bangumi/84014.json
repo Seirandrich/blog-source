@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 84014,
+  "subject": {
+    "name": "グッドラック 戦闘妖精・雪風",
+    "name_cn": "",
+    "type": "book",
+    "info": "1999-05-10 / 神林長平 / 早川書房 / 384",
+    "url": "https://bangumi.tv/subject/84014",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/91/6d/84014_yH7OM.jpg",
+      "local_path": "thumbnails/84014.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "神林长平",
+      "轻小说",
+      "ハヤカワ文庫"
+    ],
+    "comment": "愈发激烈的冲突不仅发生在直接对抗jam的战场上, 更潜藏于人与机械的交界带的阴影中. 对非人的生命形式的探讨和急转直下的颇有日本风味的苦跌打和独走也是这一作魅力的直接来源. 神林的语言风格还是如前作一般吸引人且艰涩, 中间夹杂着的白开水式幽默和近乎哲学的讨论让这33万字消磨了我4小时的时间.",
+    "date": "2022-10-30",
+    "date_raw": "2022-10-30",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=16#item_84014"
+  }
+}

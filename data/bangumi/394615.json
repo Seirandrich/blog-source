@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 394615,
+  "subject": {
+    "name": "タクティクスオウガ リボーン",
+    "name_cn": "皇家骑士团 重生",
+    "type": "game",
+    "info": "2022年11月11日 / PS5、PS4、Nintendo Switch等 / SRPG",
+    "url": "https://bangumi.tv/subject/394615",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/24/87/394615_K7FzF.jpg",
+      "local_path": "thumbnails/394615.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 10,
+    "tags": [
+      "SRPG",
+      "2022",
+      "SquareEnix",
+      "SLG",
+      "PC"
+    ],
+    "comment": "165h/白金/0死/dlc2-4, 浮游遗迹群没打, 日后有缘死宫周回再战.//方法论上毫无疑义是「うぃち's crucible」, 以刻画多民族国家内战期间众人的选择为锚点塑造的战记, 松野算是把加贺的“srpg的好处在于群像叙事”做到淋漓了. 题外话是边玩边查南斯拉夫内战史, 玩到战争罪剧情吐槽真敢写后即刻看到了巴尔干人干过更过分的事…看了不少访谈, 譬如松野要求崎元在超任时代就把8bit曲谱成“交响乐风格”, 这次诚意拉满的重制也是请了管弦乐团全部现场录制; 还譬如三人轮流吐槽卡秋雅, 确是与正统派女主角或加贺笔下悲情公主相去甚远. 有空也许可以整理下访谈. 配音风格与现在主流的极度追求生活感的随意的风格截然相反, 炽烈燃烧的情感颇有CCA的舞台剧风余韵. 作为“拟真”的游戏性上的开创不必多提, 只说火纹到现在为止都做不好高低差更遑论弹道.",
+    "date": "2023-09-02",
+    "date_raw": "2023-9-2",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=2#item_394615"
+  }
+}

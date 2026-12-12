@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 27236,
+  "subject": {
+    "name": "恋と選挙とチョコレート",
+    "name_cn": "恋爱与选举与巧克力",
+    "type": "anime",
+    "info": "12话 /  2012年7月5日 / 喜多幡徹 / sprite/fairys / 合田浩章",
+    "url": "https://bangumi.tv/subject/27236",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/5a/18/27236_7T6Is.jpg",
+      "local_path": "thumbnails/27236.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "GAL改",
+      "TV",
+      "2012"
+    ],
+    "comment": "甚至五年前买过这游戏的一个playmat到现在都被我用作桌垫",
+    "date": "2024-02-24",
+    "date_raw": "2024-2-24",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=3#item_27236"
+  }
+}

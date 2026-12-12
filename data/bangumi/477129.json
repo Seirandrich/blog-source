@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 477129,
+  "subject": {
+    "name": "飴色プロローグ",
+    "name_cn": "蜜糖色序曲",
+    "type": "book",
+    "info": "8话 /  2024-03-29 / 木瀬樹 / ワニマガジン社 / 176",
+    "url": "https://bangumi.tv/subject/477129",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/40/04/477129_KK3Kf.jpg",
+      "local_path": "thumbnails/477129.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2024",
+      "NSFW",
+      "漫画"
+    ],
+    "comment": "\\setminus 第一篇, 中间那篇诱受小偶像和最后一篇之后就是没什么有趣之处的线虫纯爱物语, 虽然大名鼎鼎的麦的报恩也没啥好玩的剧情可言...但是黄本比起剧情果然还是画风先行吧. 纯爱本本身剧情就难写, 不如指望塑造氛围感.",
+    "date": "2024-05-11",
+    "date_raw": "2024-5-11",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=5#item_477129"
+  }
+}

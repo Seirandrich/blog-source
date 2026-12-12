@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 182239,
+  "subject": {
+    "name": "ストライク・ザ・ブラッド II",
+    "name_cn": "噬血狂袭 II",
+    "type": "anime",
+    "info": "8话 /  2016年11月23日 / 山本秀世 / 三雲岳斗（電撃文庫／KADOKAWA刊） / 佐野恵一",
+    "url": "https://bangumi.tv/subject/182239",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/43/d4/182239_LWzC1.jpg",
+      "local_path": "thumbnails/182239.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2016",
+      "OVA",
+      "轻小说改",
+      "SILVERLINK.",
+      "种田梨沙",
+      "三雲岳斗",
+      "細谷佳正"
+    ],
+    "comment": "女主很可爱, 剧情节奏很紧凑. 非常合适的下饭片. \r\n\r\nova的尺度就大起来了啊, 好事.",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=11#item_182239"
+  }
+}

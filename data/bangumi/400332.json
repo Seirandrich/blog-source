@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 400332,
+  "subject": {
+    "name": "俺のクラスに若返った元嫁がいる",
+    "name_cn": "和前妻重返同学时代",
+    "type": "book",
+    "info": "26话 /  2022-05-02 / 猫又ぬこ / 講談社",
+    "url": "https://bangumi.tv/subject/400332",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/1e/21/400332_99H3X.jpg",
+      "local_path": "thumbnails/400332.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "轻小说",
+      "raw",
+      "WEB",
+      "2022",
+      "講談社ラノベ文庫"
+    ],
+    "comment": "不是哥们你原来有文库版还有汉化的啊, 那去看了Webraw的我是不是被欺诈了",
+    "date": "2024-06-23",
+    "date_raw": "2024-6-23",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=4#item_400332"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 112339,
+  "subject": {
+    "name": "イースVIII -Lacrimosa of DANA-",
+    "name_cn": "伊苏VIII -丹娜的陨涕日-",
+    "type": "game",
+    "info": "2016年7月21日 / PSV、PS4、PC等 / ARPG / 日本ファルコム",
+    "url": "https://bangumi.tv/subject/112339",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/41/3a/112339_67W3w.jpg",
+      "local_path": "thumbnails/112339.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "falcom",
+      "2016",
+      "JRPG",
+      "PS4"
+    ],
+    "comment": "我玩过的法老控游戏里近藤写剧本最正常的一部. 看看同期闪4是什么臭鱼烂虾. \r\n\r\nteam jdk依然稳定发挥, ost还是一如既往的耐听. 再多写丹娜病就要犯了所以就此打住. \r\n\r\n在成年前一天白了这部, 挺值得纪念的.\r\n\r\n2026年回来补一句：我对被鸣潮3.1折磨/打动的潮友报以善意而非任何其他感情，因为总有年龄合适的人第一次遇到自己的世界系女主角...",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=4#item_112339"
+  }
+}

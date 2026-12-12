@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 122267,
+  "subject": {
+    "name": "蒼き鋼のアルペジオ (10)",
+    "name_cn": "",
+    "type": "book",
+    "info": "2014-12-26 / Ark Performance / 少年画報社 / 183",
+    "url": "https://bangumi.tv/subject/122267",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/53/39/122267_jp.jpg",
+      "local_path": "thumbnails/122267.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2014",
+      "漫画",
+      "分卷",
+      "raw"
+    ],
+    "comment": "depth.057 激萌吸血鬼, 啊好想截图做表情//p.141 ダイナマイト漁绷不住了, 瑞鹤, 你还会炸鱼啊?//p.142 是我的戏份啊喂!//金刚一个归国子女旗舰装备居然是鸟居, 以及真的好板野马戏啊",
+    "date": "2024-01-31",
+    "date_raw": "2024-1-31",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=7#item_122267"
+  }
+}

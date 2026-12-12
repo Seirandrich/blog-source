@@ -1,0 +1,36 @@
+---
+import emblem from '../../media/branding/ishida-mitsunari-emblem.jpg';
+---
+<span class="site-logo" aria-hidden="true">
+  <img src={emblem.src} width={emblem.width} height={emblem.height} alt="" decoding="async" />
+</span>
+
+<style>
+  .site-logo {
+    display: inline-grid;
+    place-items: center;
+    width: 80px;
+    height: 80px;
+    flex: 0 0 auto;
+    overflow: hidden;
+    background: #010147;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+  }
+
+  .site-logo img {
+    display: block;
+    width: 76%;
+    height: 76%;
+    max-width: none;
+    margin: 0;
+    object-fit: fill;
+  }
+
+  @media (max-width: 760px) {
+    .site-logo { width: 46px; height: 46px; }
+  }
+
+  @media (max-width: 420px) {
+    .site-logo { width: 36px; height: 36px; }
+  }
+</style>

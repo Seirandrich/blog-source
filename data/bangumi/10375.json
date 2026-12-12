@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 10375,
+  "subject": {
+    "name": "伝説巨神イデオン",
+    "name_cn": "传说巨神伊迪安",
+    "type": "anime",
+    "info": "39话 /  1980年5月8日 / 矢立肇、富野喜幸[富野由悠季] / 湖川友謙",
+    "url": "https://bangumi.tv/subject/10375",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c7/1d/10375_K5S7E.jpg",
+      "local_path": "thumbnails/10375.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "富野由悠季",
+      "SUNRISE",
+      "TV",
+      "1980",
+      "萝卜",
+      "原创"
+    ],
+    "comment": "(ep1-38)感觉所有不尽人意之处里9/10可以归结于子供向的窠臼, 1/10归结于光头确实不大擅长写这些东西(感情戏, etc). 要是ZZ能做成这样就好了(叹). ep39就不看了, 把完整的震撼留给发动篇吧.",
+    "date": "2023-01-07",
+    "date_raw": "2023-1-7",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=6#item_10375"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "kind": "sample",
+  "captured_on": "2026-12-12",
+  "username": "seiran",
+  "acquisition": "browser_dom",
+  "source_url": "https://bangumi.tv/game/list/seiran/collect",
+  "scope": {
+    "subject_types": [
+      "game"
+    ],
+    "collection_status": "done",
+    "visibility": "public",
+    "selection": "first_six_entries",
+    "complete": false
+  },
+  "observed_collection_total": 84,
+  "imported_count": 6,
+  "rated_count": 3,
+  "commented_count": 3,
+  "extraction": {
+    "subject_key": "li[id^=item_]",
+    "rating": ".collectInfo .starlight (starsN; absent => null)",
+    "date": ".collectInfo .tip_j",
+    "tags": ".collectInfo .tip",
+    "comment": ".comment-box .text",
+    "cover_source": "img.cover src"
+  },
+  "artifacts": [
+    {
+      "subject_id": 56706,
+      "path": "data/bangumi/56706.json",
+      "sha256": "3c913ed4ed321f49cfc9bfcf14692dd2abc29e2b92f3eaca58fdade76a5cd3aa",
+      "bytes": 1745
+    },
+    {
+      "subject_id": 3504,
+      "path": "data/bangumi/3504.json",
+      "sha256": "62665df30bee13d6d0ed75f42e65f0d2a991fa6167374b658e54f2d12e508c9e",
+      "bytes": 1893
+    },
+    {
+      "subject_id": 66279,
+      "path": "data/bangumi/66279.json",
+      "sha256": "05083d78ee2c5af4c0bf464ee513b3d6d1b705b95f1206ed0749a74121282258",
+      "bytes": 900
+    },
+    {
+      "subject_id": 37664,
+      "path": "data/bangumi/37664.json",
+      "sha256": "493ab83784ce6ab92dd1ea939c1a1f67180cee59dfffd041f0975bfbd09367eb",
+      "bytes": 883
+    },
+    {
+      "subject_id": 8612,
+      "path": "data/bangumi/8612.json",
+      "sha256": "bb254f001fef5843bb8ba192e324ad36c29f29dc8a3a3f5a729d3626a2f7a67a",
+      "bytes": 872
+    },
+    {
+      "subject_id": 96750,
+      "path": "data/bangumi/96750.json",
+      "sha256": "640c480fb2870d13c5352fa47d692f7a2d153e246f1bd6a3f13d4bf149e4031c",
+      "bytes": 1880
+    }
+  ],
+  "limitations": [
+    "终端无法解析 api.bgm.tv；本次仅核对浏览器公开收藏页，未验证 API 自动抓取。",
+    "作品名称与基础信息来自收藏页，未补抓作品 API 详情。",
+    "仅取网页日期的天级精度，未推测时分秒。",
+    "未覆盖登录、R18、私密收藏、其他作品类型、日志及年度目录。",
+    "尚未接入前端，也未提交、推送或发布。"
+  ],
+  "thumbnails": [
+    {
+      "subject_id": 56706,
+      "path": "data/bangumi/thumbnails/56706.jpg",
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/58/07/56706_amOHO.jpg",
+      "sha256": "a3fe55e5f4db99c9f50ce8037754739e6916b046a1a950d4c00bbe1d939b93b8",
+      "bytes": 27346,
+      "width": 400,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "subject_id": 3504,
+      "path": "data/bangumi/thumbnails/3504.jpg",
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/73/23/3504_j5X35.jpg",
+      "sha256": "010d7ac9bfd069fc1f546826e82d00b615b74b3749cdc136c317b61de0670562",
+      "bytes": 52276,
+      "width": 400,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "subject_id": 66279,
+      "path": "data/bangumi/thumbnails/66279.jpg",
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c9/8a/66279_e29pk.jpg",
+      "sha256": "cb92af1e3a8e8b1e74bb2add88562c93b0673a1b53b9a3b989d8fb86dd82d635",
+      "bytes": 48585,
+      "width": 400,
+      "height": 510,
+      "format": "jpeg"
+    },
+    {
+      "subject_id": 37664,
+      "path": "data/bangumi/thumbnails/37664.jpg",
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/3f/ae/37664_6rr94.jpg",
+      "sha256": "aef9eecf151cbc3f44037fb2946e02ca7ef532e7b33693590d31aa34a1eb7d50",
+      "bytes": 49742,
+      "width": 400,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "subject_id": 8612,
+      "path": "data/bangumi/thumbnails/8612.jpg",
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/ec/79/8612_BjVCj.jpg",
+      "sha256": "41da8e54bbb1241baa5ee69ba27b83323972e2cad0360e16e00e9da2b7b959f2",
+      "bytes": 38755,
+      "width": 400,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "subject_id": 96750,
+      "path": "data/bangumi/thumbnails/96750.jpg",
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/6b/5b/96750_0DDX5.jpg",
+      "sha256": "e1a7d240e2936b40d712c3aa3b6a7a6f9d08a24620feb44a9075ed632f040cf9",
+      "bytes": 40091,
+      "width": 400,
+      "height": 504,
+      "format": "jpeg"
+    }
+  ],
+  "thumbnail_acquisition": "browser_page_assets",
+  "layout": {
+    "record": "data/bangumi/<subject_id>.json",
+    "thumbnail": "data/bangumi/thumbnails/<subject_id>.<extension>",
+    "local_path_base": "JSON file directory"
+  }
+}

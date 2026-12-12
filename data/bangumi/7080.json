@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 7080,
+  "subject": {
+    "name": "AURA 〜魔竜院光牙最後の闘い〜",
+    "name_cn": "AURA ～魔龙院光牙最后的战斗～",
+    "type": "book",
+    "info": "2008-07-23 / 田中ロミオ / 小学館 / 360",
+    "url": "https://bangumi.tv/subject/7080",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/1c/b5/7080_W50Ix.jpg",
+      "local_path": "thumbnails/7080.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 1,
+    "tags": [
+      "轻小说",
+      "2008",
+      "ガガガ文庫"
+    ],
+    "comment": "操你妈, 对岛国通俗文艺中高中班级的hierarchical architecture——另一种\"想象的共同体\"——说操你妈, 对所有对着海市蜃楼水中月镜中花猛塞自己赛博牛子的赛博性压抑者——亦即\"性关系本质上是权力结构\"的逆命题的演绎——说操你妈, 对オタ自信を持たない的所有不配自称オタク的失掉了想象力和热忱的所有贵物——如果你觉得你被冒犯了, 那我的确正在冒犯你!——说操你妈!//我太讨厌这一部作品和其传递的恶意了, 这尤指最后的羞辱大脑的说理和自我感动和大团圆. 小男孩也好大伊万也好side-2也好波动炮也好快点把这个该死的不\"合群\"就不能\"生存\"的该死的孤岛永远, 永远地从Sol III的表面抹去吧.//打了用班谷米以来第一个1分, 很遗憾以这种方式认识你, 田中口三才先生.",
+    "date": "2023-12-21",
+    "date_raw": "2023-12-21",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=9#item_7080"
+  }
+}

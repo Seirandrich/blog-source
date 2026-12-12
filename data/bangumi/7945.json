@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 7945,
+  "subject": {
+    "name": "ある日、爆弾がおちてきて",
+    "name_cn": "某一天，炸弹从天而降",
+    "type": "book",
+    "info": "7话 /  2005-10-11 / 古橋秀之 / メディアワークス / 253",
+    "url": "https://bangumi.tv/subject/7945",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/d3/37/23897_jp.jpg",
+      "local_path": "thumbnails/7945.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "轻小说",
+      "2005",
+      "電撃文庫",
+      "古橋秀之"
+    ],
+    "comment": "笔触温馨而让人会心一笑, 让我想起郝景芳.//老旧的城市, 打着哈欠, 从地底钻出/他抖掉身上的灰尘, 驱散船只/在裸露的涅瓦河床种上青草/叶子盖住了亚历山大纪念柱, 犹如幻梦/所有的房子颠倒过来, 一切陷入癫狂/在那远处, 在那涅瓦河畔的. 就是她——/……爱!……爱!……",
+    "date": "2023-12-17",
+    "date_raw": "2023-12-17",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=10#item_7945"
+  }
+}

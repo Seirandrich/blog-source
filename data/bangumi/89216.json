@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 89216,
+  "subject": {
+    "name": "僕らはみんな河合荘",
+    "name_cn": "我们大家的河合庄",
+    "type": "anime",
+    "info": "13话 /  2014年4月3日 / 宮繁之 / 宮原るり『僕らはみんな河合荘』（「ヤングキングアワーズ」連載／少年画報社） / 栗田新一、河野真貴",
+    "url": "https://bangumi.tv/subject/89216",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/0b/80/89216_ZQFLX.jpg",
+      "local_path": "thumbnails/89216.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2014",
+      "花泽香菜",
+      "漫画改",
+      "TV"
+    ],
+    "comment": "突然想起来17年的时候也看过这个, 印象里女主挺可爱的, 动画看下来也没啥大问题.",
+    "date": "2022-08-24",
+    "date_raw": "2022-8-24",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=10#item_89216"
+  }
+}

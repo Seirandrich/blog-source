@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 109115,
+  "subject": {
+    "name": "タイム・リープ あしたはきのう",
+    "name_cn": "时间跳跃的你来自昨日",
+    "type": "book",
+    "info": "1997-01-01 / 高畑京一郎 / メディアワークス(発行)／主婦の友社(発売)",
+    "url": "https://bangumi.tv/subject/109115",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/ed/a5/109115_mMwm0.jpg",
+      "local_path": "thumbnails/109115.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "1995",
+      "轻小说",
+      "電撃文庫"
+    ],
+    "comment": "逻辑小玩具, 玩弄现象的超轻sf抑或是boy meets girl.",
+    "date": "2023-12-22",
+    "date_raw": "2023-12-22",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=9#item_109115"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 985,
+  "subject": {
+    "name": "機動戦士Vガンダム",
+    "name_cn": "机动战士V高达",
+    "type": "anime",
+    "info": "51话 /  1993年4月2日 / 矢立肇、富野由悠季 / 逢坂浩司",
+    "url": "https://bangumi.tv/subject/985",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/54/a3/985_3btR3.jpg",
+      "local_path": "thumbnails/985.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "富野由悠季",
+      "SUNRISE",
+      "TV",
+      "萝卜",
+      "1993",
+      "原创",
+      "高达"
+    ],
+    "comment": "对白的舞台剧感与象征意义重于推动剧情意义的对白与情节设计(艰涩的NT语)//(很大程度上由光之翼提供的)宗教感//犹太复国主义//(光头式的)女性主义和相对复杂的(恶役)女性角色塑造//象征化的反派MS设计:“邪恶的”, “动物化的”//浪漫主义风格管弦乐配乐//优秀的群像塑造//真正的恶意不是角色死亡, 而是能写成神回的回数写成了尿回(ep44)//V值得一篇小作文, 哪天有空了再写吧.",
+    "date": "2022-11-24",
+    "date_raw": "2022-11-24",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=7#item_985"
+  }
+}

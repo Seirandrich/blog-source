@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 32330,
+  "subject": {
+    "name": "ゲキ・ガンガー3 熱血大決戦!!",
+    "name_cn": "激钢人3 热血大决战!!",
+    "type": "anime",
+    "info": "1话 /  1998年2月21日",
+    "url": "https://bangumi.tv/subject/32330",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/05/07/32330_gpvNo.jpg",
+      "local_path": "thumbnails/32330.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "OVA",
+      "萝卜",
+      "1998",
+      "原创",
+      "XEBEC"
+    ],
+    "comment": "“努力, 胜利, 友情还有爱, 对人而言最重要的情感都包含在作品里!”//片尾结婚了草",
+    "date": "2023-02-04",
+    "date_raw": "2023-2-4",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=5#item_32330"
+  }
+}

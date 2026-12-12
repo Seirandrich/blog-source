@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "subject_id": 768,
+  "subject": {
+    "name": "トップをねらえ2!",
+    "name_cn": "飞跃巅峰2！",
+    "type": "anime",
+    "info": "6话 /  2004年11月26日 / 鶴巻和哉 / GAINAX / 貞本義行",
+    "url": "https://bangumi.tv/subject/768",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/3a/83/768_2E3Rm.jpg",
+      "local_path": "thumbnails/768.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "GAINAX",
+      "OVA",
+      "萝卜",
+      "鹤卷和哉",
+      "2004",
+      "贞本义行",
+      "田中公平",
+      "榎户洋司",
+      "坂本真绫",
+      "原创"
+    ],
+    "comment": "管弦乐配乐十分震撼, 镜头语言也很潮. 自觉已经过了看努力友情胜利的年龄了, 还是留给她们的受众去评判吧. 比起初代的玩梗巨魔式同人向作品, 鹤卷和哉显然是一个更知道自己在干什么的导演——在“致敬”和主线上的平衡是远强于初代的. 虽然单论科幻点子而言这一代约等于没有, 但放在“动画”这一整体层面上看, 续篇的表现力还是强上不少.",
+    "date": "2022-11-04",
+    "date_raw": "2022-11-4",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=8#item_768"
+  }
+}

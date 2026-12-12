@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "subject_id": 151345,
+  "subject": {
+    "name": "機動戦士ガンダム サンダーボルト",
+    "name_cn": "机动战士高达 雷霆宙域",
+    "type": "anime",
+    "info": "4话 /  2015年12月25日 / 松尾衡 / 矢立肇、富野由悠季；漫画原作：太田垣康男 / 高谷浩利",
+    "url": "https://bangumi.tv/subject/151345",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/d7/e5/151345_KK6YQ.jpg",
+      "local_path": "thumbnails/151345.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "高达",
+      "SUNRISE",
+      "OVA",
+      "2015",
+      "萝卜",
+      "松尾衡",
+      "菊地成孔",
+      "漫画改"
+    ],
+    "comment": "演出属实是带制作, btw有fa78这种好东西也给本火力不足恐惧症患者开开啊. 作为一个非严肃爵士乐和乡村乐爱好者我听的也挺满足的. 主题主要还是“战争把所有人都变成疯批”的新世纪uc系的自我复读, 但是掺杂了不少其他东西大概因为集数原因没有表现出来, 譬如ep1的“护佑我吧, 故乡的雷”和男主的摩尔人身份认同, 只能说主创可能是有想法的, 确实令人遗憾.",
+    "date": "2022-12-11",
+    "date_raw": "2022-12-11",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=7#item_151345"
+  }
+}

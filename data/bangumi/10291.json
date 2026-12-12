@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 10291,
+  "subject": {
+    "name": "GHOST IN THE SHELL / 攻殻機動隊2.0",
+    "name_cn": "攻壳机动队2.0",
+    "type": "anime",
+    "info": "1话 /  2008年7月12日 / 押井守",
+    "url": "https://bangumi.tv/subject/10291",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/ef/18/10291_4dGhK.jpg",
+      "local_path": "thumbnails/10291.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "押井守",
+      "Production.I.G",
+      "2008",
+      "漫画改",
+      "士郎正宗",
+      "川井宪次"
+    ],
+    "comment": "比tv版文艺/意识流不少啊……比起讲shell的故事更偏重ghost吗",
+    "date": "2022-08-25",
+    "date_raw": "2022-8-25",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=10#item_10291"
+  }
+}

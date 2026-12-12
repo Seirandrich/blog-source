@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 103073,
+  "subject": {
+    "name": "恋乳ているず",
+    "name_cn": "",
+    "type": "book",
+    "info": "11话 /  2013-09-26 / momi / マックス / 198",
+    "url": "https://bangumi.tv/subject/103073",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/61/03/103073_74Z27.jpg",
+      "local_path": "thumbnails/103073.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "2013",
+      "NSFW",
+      "漫画"
+    ],
+    "comment": "现在回头看pyon吉和momi夫妇在当年的业界画风确实是比较遥遥领先的存在, 重看这本发现这内容不就是现在业界各类桃文的prototype吗(",
+    "date": "2023-11-20",
+    "date_raw": "2023-11-20",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=11#item_103073"
+  }
+}

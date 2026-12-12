@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 769,
+  "subject": {
+    "name": "トップをねらえ!",
+    "name_cn": "飞跃巅峰！",
+    "type": "anime",
+    "info": "6话 /  1988年10月7日 / 庵野秀明 / 岡田斗司夫 / 窪岡俊之",
+    "url": "https://bangumi.tv/subject/769",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/28/8c/769_oP9Vs.jpg",
+      "local_path": "thumbnails/769.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "GAINAX",
+      "庵野秀明",
+      "OVA",
+      "1988",
+      "原创",
+      "美树本晴彦",
+      "萝卜"
+    ],
+    "comment": "用双生子佯谬讲的一个称不上烂的小短篇故事, 但前面人物感情线的单薄混乱和后面几乎全部用感情线来推动剧情的笔法叠加后让人感觉到手段并不高明. 机械的美术风格有不少星战的痕迹. Gunbuster本身给人以“皮套里面塞了个人”的特摄风格, 明明是真实系却还要在出招之前喊出土味招式名称的土味设定也让人不那么愉快. 所谓的神回和前面几话的衔接也并不顺畅. 不过虽然小问题不少, 但总比同监督的某神作强多了.",
+    "date": "2022-10-25",
+    "date_raw": "2022-10-25",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=8#item_769"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 465473,
+  "subject": {
+    "name": "すいーとメイドワールド",
+    "name_cn": "",
+    "type": "book",
+    "info": "2020-11-26 / キャンベル議長 / ジーウォーク / 216",
+    "url": "https://bangumi.tv/subject/465473",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/e3/a5/465473_H98U3.jpg",
+      "local_path": "thumbnails/465473.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "2020",
+      "漫画",
+      "NSFW"
+    ],
+    "comment": "デカおっぱいを持つの長身メイド服女性と一緒イチャラブセックスのエロ本、ものすごくエロい、特に柔らかい体の方。",
+    "date": "2023-11-15",
+    "date_raw": "2023-11-15",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=11#item_465473"
+  }
+}

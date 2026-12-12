@@ -1,0 +1,18 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import carlotta from '../../media/shared/cute-carlotta-placeholder.jpg';
+---
+<Base title="404 · 页面不存在" noindex>
+  <section class="not-found">
+    <h1>404</h1>
+    <p>页面不存在或已移除。</p>
+    <Image src={carlotta} alt="可爱小珂" width={478} height={474} />
+    <p><a href="/">返回首页</a></p>
+  </section>
+</Base>
+<style>
+  .not-found { padding: 2rem 0; text-align: center; }
+  .not-found h1 { margin-bottom: .5rem; }
+  .not-found img { display: block; max-width: 100%; height: auto; margin: 1.5rem auto; }
+</style>

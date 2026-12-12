@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 261663,
+  "subject": {
+    "name": "やがて恋するヴィヴィ・レイン (5)",
+    "name_cn": "",
+    "type": "book",
+    "info": "2018-01-18 / 犬村小六 / 小学館 / 371",
+    "url": "https://bangumi.tv/subject/261663",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/62/2a/261663_X5Xa9.jpg",
+      "local_path": "thumbnails/261663.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "轻小说",
+      "分卷",
+      "2018",
+      "ガガガ文庫"
+    ],
+    "comment": "火药炸毁了骑士阶级!//莱茵邦联, 反法同盟和雾月政变都要来了吗? 拿破仑剧本拿过头了吧, 但凡多缝几个人也好呢.//东方专员辖区是吧. 拿破仑大战希特勒, 读起来就像散落一地弄乱了顺序的历史大事记卡片一样难以下咽.//感觉不如冬将军",
+    "date": "2024-01-11",
+    "date_raw": "2024-1-11",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=8#item_261663"
+  }
+}

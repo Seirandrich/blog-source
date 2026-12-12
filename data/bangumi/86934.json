@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 86934,
+  "subject": {
+    "name": "蒼き鋼のアルペジオ (08)",
+    "name_cn": "",
+    "type": "book",
+    "info": "2013-10-30 / Ark Performance / 少年画報社 / 166",
+    "url": "https://bangumi.tv/subject/86934",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/47/8e/86934_jp.jpg",
+      "local_path": "thumbnails/86934.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "漫画",
+      "分卷",
+      "2013",
+      "raw"
+    ],
+    "comment": "p.22 なんてオトメゴコロを持ったんだタカオさん... 流石におとめプラグインを実装されたツンデレ重巡//p.27 高雄可爱, 垮起个402批脸.jpg//pp.42-43 大的 以及高雄新衣服//p.50 少女のわがままはいいんじゃない//depth.045彩页 我超HD700//p.81 捅了千早窝了?//p.88 早期心智模型sakana～实录//depth.046 虽然老土真心换真心但有点感人, 某种意义上像beatless?//p.144 反击萌的, 虽然刻板印象眼镜女仆长但确实萌//pp.162 すごくそぐいデカπが揺らしている",
+    "date": "2024-01-31",
+    "date_raw": "2024-1-31",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=7#item_86934"
+  }
+}

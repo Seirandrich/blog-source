@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 1266,
+  "subject": {
+    "name": "交響詩篇エウレカセブン",
+    "name_cn": "交响诗篇",
+    "type": "anime",
+    "info": "50话 /  2005年4月17日 / 京田知己 / BONES",
+    "url": "https://bangumi.tv/subject/1266",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/8e/2c/1266_h6m69.jpg",
+      "local_path": "thumbnails/1266.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "BONES",
+      "2005",
+      "原创",
+      "TV",
+      "萝卜",
+      "河森正治"
+    ],
+    "comment": "都是拉郎世界系异度23你看看人家…我甚至觉得这脚本可以直接拿来改jrpg. pt1(-ep27)不看大河内回可以给9, 算上大河内回只有8. pt2(ep28-)剧情很土所以只有7, 但世界观有点酷所以加1分. タルホ直击性癖. 作为一个以成长为主题的故事, 把补完的对象扩大到所有人倒也罕见. 如果我14岁看到这部动画, 想必会成为我心中的十分作吧. 毕竟它把14岁小孩的屁事交待得再清楚不过了.",
+    "date": "2022-12-13",
+    "date_raw": "2022-12-13",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=7#item_1266"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 48700,
+  "subject": {
+    "name": "ハイスクールD×D NEW",
+    "name_cn": "恶魔高校 D×D NEW",
+    "type": "anime",
+    "info": "12话 /  2013年7月7日 / 柳沢テツヤ / 石踏一榮（ドラゴンマガジン連載／富士見ファンタジア文庫・刊） / ごとうじゅんじ",
+    "url": "https://bangumi.tv/subject/48700",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/08/a7/48700_zh99x.jpg",
+      "local_path": "thumbnails/48700.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2013",
+      "轻小说改",
+      "TV"
+    ],
+    "comment": "拼胶下饭片",
+    "date": "2022-07-11",
+    "date_raw": "2022-7-11",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=10#item_48700"
+  }
+}

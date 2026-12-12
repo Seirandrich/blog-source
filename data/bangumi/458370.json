@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 458370,
+  "subject": {
+    "name": "白夜の弔鐘",
+    "name_cn": "白夜的吊钟",
+    "type": "book",
+    "info": "1986-07-01 / 徳間書店 / 380",
+    "url": "https://bangumi.tv/subject/458370",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/b2/26/458370_yFqGY.jpg",
+      "local_path": "thumbnails/458370.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "1986",
+      "轻小说",
+      "田中芳树",
+      "徳間文庫"
+    ],
+    "comment": "田中芳树大键特键的长篇处女作, 跟鸭子的《雷轰》算是同类作品吧. 某种意义上的黄昏双镖客, 可惜这次Mortimer上校死了. 能看出一部分日本知识分子的态度, 即两边都不是什么好东西, 不如犬儒地扮演一个badass anti-hero, 一个轻佻的Eastwood式的佣兵尽情加以嘲弄, 然后status quo抑或说是saves the day, 再同美人潇洒地分别, 留下一句三船敏郎耸肩式的浪人“あばよ”作结.",
+    "date": "2023-10-07",
+    "date_raw": "2023-10-7",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=12#item_458370"
+  }
+}

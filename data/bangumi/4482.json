@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "subject_id": 4482,
+  "subject": {
+    "name": "機動戦士ガンダムF91",
+    "name_cn": "机动战士高达F91",
+    "type": "anime",
+    "info": "1话 /  1991年3月16日 / 富野由悠季 / 富野由悠季 / 安彦良和",
+    "url": "https://bangumi.tv/subject/4482",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/cc/8b/4482_EVev7.jpg",
+      "local_path": "thumbnails/4482.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "SUNRISE",
+      "富野由悠季",
+      "1991",
+      "剧场版",
+      "萝卜",
+      "安彦良和",
+      "原创",
+      "高达"
+    ],
+    "comment": "因为孙半城的原因算是第一部听过名字的高达了, 看之前也是做足了功课. 冲突略显无趣, 演绎也有点抽象, 本篇的NT的存在感也略低. 整个剧情也确实只是拍了个prologue(片尾字幕). 但是F91也确实够帅, 电风扇给我看傻了. 男主他妈也挺像卡喵的. 什么嘛, 是个女人啊(笑). 希望有生之年能看到海盗高达动画化吧.",
+    "date": "2022-10-22",
+    "date_raw": "2022-10-22",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=8#item_4482"
+  }
+}

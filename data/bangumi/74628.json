@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 74628,
+  "subject": {
+    "name": "ニセコイ",
+    "name_cn": "伪恋",
+    "type": "anime",
+    "info": "20话 /  2014年1月11日 / 龍輪直征 / 古味直志 (集英社「週刊少年ジャンプ」連載) / 杉山延寛",
+    "url": "https://bangumi.tv/subject/74628",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/98/71/74628_8HHlL.jpg",
+      "local_path": "thumbnails/74628.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2014",
+      "新房昭之",
+      "SHAFT",
+      "TV",
+      "漫画改"
+    ],
+    "comment": "",
+    "date": "2024-03-19",
+    "date_raw": "2024-3-19",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=3#item_74628"
+  }
+}

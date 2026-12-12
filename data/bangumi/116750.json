@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 116750,
+  "subject": {
+    "name": "フレイム王国興亡記",
+    "name_cn": "弗雷姆王国兴亡记",
+    "type": "book",
+    "info": "2014-04-24 / 疎陀陽 / オーバーラップ",
+    "url": "https://bangumi.tv/subject/116750",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/da/5b/116750_9F9mE.jpg",
+      "local_path": "thumbnails/116750.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 5,
+    "tags": [
+      "轻小说",
+      "2014",
+      "オーバーラップ文庫",
+      "Web"
+    ],
+    "comment": "封建制から初期の資本主義へのプロセス（笑。10年間1％利益の国債は笑わせた。",
+    "date": "2023-11-25",
+    "date_raw": "2023-11-25",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=11#item_116750"
+  }
+}

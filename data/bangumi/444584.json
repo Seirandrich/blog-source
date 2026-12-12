@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 444584,
+  "subject": {
+    "name": "乳と眼鏡とエトセトラ",
+    "name_cn": "乳与眼镜与其他性癖",
+    "type": "book",
+    "info": "9话 /  2023-04-20 / ばーるん / ヒット出版社",
+    "url": "https://bangumi.tv/subject/444584",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/20/a6/444584_ZlYz2.jpg",
+      "local_path": "thumbnails/444584.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "NSFW",
+      "漫画",
+      "2023",
+      "ばーるん"
+    ],
+    "comment": "barlun老师画的一向是很合我性癖的, 黄本看多了其实对于颜艺兔那种汁水飞溅系的已经充分地审美疲劳了, 干净的人体还是看来比较清爽. 感觉是笔触更细的常盤緑老师, 不管从绘画风格还是从内容. 以及眼镜娘性癖一本满足, 在这个时代真是难能可贵.",
+    "date": "2023-08-26",
+    "date_raw": "2023-8-26",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=12#item_444584"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 243429,
+  "subject": {
+    "name": "機動戦士ガンダム 閃光のハサウェイ",
+    "name_cn": "机动战士高达 闪光的哈萨维",
+    "type": "anime",
+    "info": "1话 /  2021年6月11日 / 村瀬修功 / 矢立肇、富野由悠季 / Pablo Uchida、恩田尚之、工原しげき",
+    "url": "https://bangumi.tv/subject/243429",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c5/46/243429_l49P7.jpg",
+      "local_path": "thumbnails/243429.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "SUNRISE",
+      "2021",
+      "剧场版",
+      "富野由悠季",
+      "上田丽奈",
+      "萝卜",
+      "高达"
+    ],
+    "comment": "三或者四刷//重 信 房 子//我会斩断给你看的, 不管是奇怪的人际关系, 还是琪琪安达卢西亚!",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=11#item_243429"
+  }
+}

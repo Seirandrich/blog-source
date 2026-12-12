@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "entity_type": "subject",
+  "entity_id": 293916,
+  "name": "WORLD END ECONOMiCA",
+  "name_cn": "月界金融末世录",
+  "info": "",
+  "infobox": [
+    {
+      "key": "中文名",
+      "value": "月界金融末世录"
+    },
+    {
+      "key": "别名",
+      "value": [
+        {
+          "v": "世界经济崩溃"
+        },
+        {
+          "v": "ワールド エンド エコノミカ"
+        }
+      ]
+    },
+    {
+      "key": "话数",
+      "value": "*"
+    },
+    {
+      "key": "放送开始",
+      "value": "*"
+    }
+  ],
+  "cover": {
+    "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/91/fa/293916_0dzdU.jpg",
+    "local_path": "../thumbnails/subject-293916.jpg"
+  },
+  "source": {
+    "method": "bangumi_api_v0",
+    "url": "https://api.bgm.tv/v0/subjects/293916",
+    "catalog_ids": []
+  },
+  "subject_type": "anime"
+}

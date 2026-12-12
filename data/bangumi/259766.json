@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 259766,
+  "subject": {
+    "name": "僕らはみんな河合荘コレクションBOOK入居の手引き",
+    "name_cn": "",
+    "type": "book",
+    "info": "2018-08-30 / 宮原るり / 少年画報社 / 175",
+    "url": "https://bangumi.tv/subject/259766",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/73/c4/259766_083jP.jpg",
+      "local_path": "thumbnails/259766.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "漫画",
+      "画集",
+      "2018",
+      "raw"
+    ],
+    "comment": "彩绘画的真厉害……//シロさん代表漫画的暗线“大人的犹豫期”, 这一点确实是构成区位优势了. 在刻画成年人的悩みと苦しさ一点上做的确实有趣许多, 比之主题单一的青春期小故事而言.//我相当厌恶试情马的风气. 虽说设计“随着剧情推进自然地接近男/女主角的异性”(原文)没问题, 让角色和读者急都不是什么大问题, 但别搞得那么戏剧与刻意, 分镜别太都合了啊混蛋! 而且你一部以穏やかな雰囲気为卖点的作品不该更自重点吗……之前林さん的剧情不过渡的挺平稳的.//全彩シロさんと俺, 完全值回票价了//彩绘画的是真厉害……//“友人评价「乡土爱溢出了」”, 还真是! 畅销书作者和地方政府合作, 都是好事. 买书也算交地方税了罢! //从一开始就想吐槽作者的rkgk手写小字还真是难认清……//彩绘画的是真厉害……",
+    "date": "2024-02-24",
+    "date_raw": "2024-2-24",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=6#item_259766"
+  }
+}

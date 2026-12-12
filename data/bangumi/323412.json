@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 323412,
+  "subject": {
+    "name": "多淫性女系一家",
+    "name_cn": "欲求不满的好色女一家人",
+    "type": "book",
+    "info": "9话 /  2020-11-06 / 泥っせる / クロエ出版 / 205",
+    "url": "https://bangumi.tv/subject/323412",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/0d/fd/323412_S6o1E.jpg",
+      "local_path": "thumbnails/323412.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2020",
+      "NSFW",
+      "漫画"
+    ],
+    "comment": "阵营Chaotic Neutral的一本, 但略扭曲的表情和脂肪块都画的很色.",
+    "date": "2023-11-12",
+    "date_raw": "2023-11-12",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=11#item_323412"
+  }
+}

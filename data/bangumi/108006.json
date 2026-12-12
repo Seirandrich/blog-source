@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 108006,
+  "subject": {
+    "name": "微熱空間",
+    "name_cn": "微热空间",
+    "type": "book",
+    "info": "2016-04-28 / 蒼樹うめ / 白泉社",
+    "url": "https://bangumi.tv/subject/108006",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/6c/75/108006_gzBi5.jpg",
+      "local_path": "thumbnails/108006.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "漫画",
+      "2014",
+      "raw"
+    ],
+    "comment": "家有儿女恋爱喜剧版, 基本无害的柠檬水兑方糖块//把乙女向男二设计成女性真是一个方便又无害的技术手段, 然后再来个僚机男二把女同掰直, 真是经经又典典啊.//因为骏河屋国际上前4卷纸质版卖的比kindle还便宜就先买了前四卷, 但这不是完全断在令人超——在意的地方了吗! kuso——//卷5并非想要急死你，多看有利于心理健康",
+    "date": "2024-10-07",
+    "date_raw": "2024-10-7",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=3#item_108006"
+  }
+}

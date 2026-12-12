@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 39008,
+  "subject": {
+    "name": "スピカ 〜羽海野チカ初期短編集〜",
+    "name_cn": "Spica~羽海野千花初期短篇集~",
+    "type": "book",
+    "info": "2011-07-20 / 羽海野チカ / 白泉社、尖端出版 / 104",
+    "url": "https://bangumi.tv/subject/39008",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/44/d1/39008_jp.jpg",
+      "local_path": "thumbnails/39008.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 5,
+    "tags": [
+      "漫画",
+      "2011",
+      "raw"
+    ],
+    "comment": "标题作还行但是这种世纪初的纯爱小故事我这两天已经受够了……再然后两篇童话一篇疑似男同还是饶了我……因为短篇集而对作者失去兴趣的一例, 三月的狮子就下辈子再看吧!",
+    "date": "2024-07-08",
+    "date_raw": "2024-7-8",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=3#item_39008"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 92462,
+  "subject": {
+    "name": "美少女万華鏡 -神が造りたもうた少女たち-",
+    "name_cn": "美少女万华镜 -为神所创的少女们-",
+    "type": "game",
+    "info": "2015-03-27 / PC / AVG / ωstar",
+    "url": "https://bangumi.tv/subject/92462",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/72/1c/92462_d0q4I.jpg",
+      "local_path": "thumbnails/92462.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "PC",
+      "ADV",
+      "2015",
+      "NSFW"
+    ],
+    "comment": "实用",
+    "date": "2024-01-02",
+    "date_raw": "2024-1-2",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=2#item_92462"
+  }
+}

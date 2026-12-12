@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 38435,
+  "subject": {
+    "name": "機動戦士ガンダム",
+    "name_cn": "机动战士高达 剧场版",
+    "type": "anime",
+    "info": "1话 /  1981年3月14日 / 藤原良二 / 矢立肇、富野喜幸[富野由悠季] / 安彦良和",
+    "url": "https://bangumi.tv/subject/38435",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/e1/16/38435_W2ooZ.jpg",
+      "local_path": "thumbnails/38435.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "SUNRISE",
+      "剧场版",
+      "富野由悠季",
+      "1981",
+      "萝卜",
+      "原创",
+      "高达"
+    ],
+    "comment": "劲 霸 典",
+    "date": "2022-10-06",
+    "date_raw": "2022-10-6",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=9#item_38435"
+  }
+}

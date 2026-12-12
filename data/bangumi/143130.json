@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 143130,
+  "subject": {
+    "name": "戦うパン屋と機械じかけの看板娘〈オートマタンウェイトレス〉",
+    "name_cn": "战斗面包师与机械看板娘",
+    "type": "book",
+    "info": "2015-03-30 / SOW / ホビージャパン",
+    "url": "https://bangumi.tv/subject/143130",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/01/c5/143130_VVZ5z.jpg",
+      "local_path": "thumbnails/143130.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 5,
+    "tags": [
+      "轻小说",
+      "HJ文庫",
+      "2015"
+    ],
+    "comment": "除了能看见日本人哈德仇俄之外很难看到别的东西了, 另外这东西能给出版8卷? 你烤面包真就是只做面包仙人啊. 感觉不如海盗高达ghost里的西布克...面包师傅.",
+    "date": "2024-05-01",
+    "date_raw": "2024-5-1",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=5#item_143130"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 210018,
+  "subject": {
+    "name": "Pillars of Eternity II: Deadfire",
+    "name_cn": "永恒之柱2：死火",
+    "type": "game",
+    "info": "2018-05-08 (PC) / PC、PS4、Xbox One / RPG",
+    "url": "https://bangumi.tv/subject/210018",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/b1/71/210018_qy7jd.jpg",
+      "local_path": "thumbnails/210018.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "PC",
+      "obsidian",
+      "2018",
+      "CRPG"
+    ],
+    "comment": "70H全成就，本作rtwp深度大概比前作高不少（毕竟wall of many colors会打队友了），不过开个低难然后tayn's chaotic ball乱扔差不多得了。battlemage做的我很喜欢，简单上几个自体buff召唤武器然后战法转换。//缺了一个durance式的队友（两部柱子我最喜欢的角色，大概，一团燃烧的灰烬），换来俩小朋友xoti和tekehu（要不还是别写LinkedIn式恋爱了吧…）还有一个faction给塞一个队友的草率设计。虽然尤西弗罗难题，但“人类的黎明”或者说“上帝死了”这种主题配上发挥良好的narrator和足够大的世界尺度后对我还是相当有杀伤力的。//不得不偷师黑曜石在conlang设计上的手段，浸淫70h之后我说话都会带出per complanca和ekera了…vailian这东西对于懂罗曼语的玩家太洗脑了",
+    "date": "2026-09-12",
+    "date_raw": "2026-9-12",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect#item_210018"
+  }
+}

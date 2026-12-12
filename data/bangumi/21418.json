@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 21418,
+  "subject": {
+    "name": "蒼き鋼のアルペジオ",
+    "name_cn": "苍蓝钢铁的琶音",
+    "type": "book",
+    "info": "2010-04-30 / Ark Performance / 少年画報社",
+    "url": "https://bangumi.tv/subject/21418",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/db/9a/21418_Ni5D2.jpg",
+      "local_path": "thumbnails/21418.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "2010",
+      "漫画",
+      "raw"
+    ],
+    "comment": "稚童挥舞银叉//诸如每一本的书衣上添加试图丰富世界观的文字的努力至少我是看在眼里. 尽管蒼き鋼确实给了我许久不曾有过的追长篇快感, 但是商业长篇连载看到后面就总会给人一种泄气感. 学院篇以降就越来越倾向于一种女孩子带着浮游炮波动炮和垂发打架的异能系战斗喜剧作品了; 为什么越画严肃性越弱, 原来作为调剂的东西逐渐成了主菜呢…//坑只管挖不管填尤其是欧洲战线, 我看完结得30卷.//新设定塞成这样了大概怎么画都算烂尾, 从不会背叛期待的角度来讲也怎么画都不算烂尾就是…//Vol27：唉，生态法西斯//vol28: 唉, 后宫漫画",
+    "date": "2025-02-03",
+    "date_raw": "2025-2-3",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=7#item_21418"
+  }
+}

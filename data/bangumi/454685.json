@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 454685,
+  "subject": {
+    "name": "ユニコーンオーバーロード",
+    "name_cn": "圣兽之王",
+    "type": "game",
+    "info": "2024年3月8日 / Xbox Series X/S、PS5、PS4等 / シミュレーションRPG / ヴァニラウェア",
+    "url": "https://bangumi.tv/subject/454685",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/85/3e/454685_j0mXu.jpg",
+      "local_path": "thumbnails/454685.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "Vanillaware",
+      "SRPG",
+      "emulator",
+      "2024",
+      "ATLUS",
+      "崎元仁"
+    ],
+    "comment": "83h//“你的剧本和人设是后加贺火纹的王子复国记样板戏, 你的属性成长值和转职系统是火纹, 你的大地图准即时制战斗系统是皇骑1, 你的配音和艺术风格是更媚宅的皇骑2, 打通之后一看staff甚至连配乐都是我跌崎元仁写的, 你究竟是谁?”//王道系也仅限于王道系. 更多的吐槽见日志. 真不是兄弟要拿皇骑2的脚本拉踩你, 打的时候一直在想皇骑2以至于前两天又下单了本皇骑命轮设定集换掉之前那本运损的倒是真的.//三大印象: 汝窑高叉透明裙, 算上崎元仁的配乐就是四大了.//tactics难度数值平衡后期崩坏, 但是毕竟给了探索的自由度. 可以原谅.//最喜欢的女角是ロザリンデ和ヤーナ. 最大的怨念大概是不能开后宫了. 很喜欢メリザンド的一句话: “正妃だなんて贅沢は言わないわ、王ならお妾の十人や二十人いいでしょ”. アレイン你的王者气量呢你这混蛋!",
+    "date": "2024-04-13",
+    "date_raw": "2024-4-13",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect#item_454685"
+  }
+}

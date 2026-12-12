@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 30213,
+  "subject": {
+    "name": "旅に出よう、滅びゆく世界の果てまで。",
+    "name_cn": "旅行，直至毁灭世界的终焉",
+    "type": "book",
+    "info": "2008-03-10 / 萬屋直人 / メディアワークス / 327",
+    "url": "https://bangumi.tv/subject/30213",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/ef/d6/30213_jp.jpg",
+      "local_path": "thumbnails/30213.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "轻小说",
+      "2008",
+      "電撃文庫"
+    ],
+    "comment": "二人の旅を描って終末物語のラノベであり、第一幕の『居場所』、第二幕の『夢と希望』、第三幕の『人々』という序破急の構文である。ちょうど未熟と微妙な仕組みがいり、シナリオはまだ新味ないし、恋の部分は泥臭いし、それでも僕はこうようの物語が好きです。//剩下的只能用中文写了: 作为失去signifiant的signifie的(名为amnesia的)世界的疾病, 其作为一个后天启世界观的成因确实是十分“轻”的, 而且好像并没有什么有趣的可挖掘的人文关怀在里面? 在这类世界观中对技术文明的衰退的刻画是最重要的主题之一, 这部的处理上大概是不如天国大魔境的吧, 刻画的对象始终是个体而非是更复杂的对象(这也很轻!). 不过我也就随便嘴两句, 半睡半醒之间看完这部还是相对有趣的, 甚至为了编出前面那段罕见话给我整精神了.",
+    "date": "2023-11-22",
+    "date_raw": "2023-11-22",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=11#item_30213"
+  }
+}

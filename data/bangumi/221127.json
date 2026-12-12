@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 221127,
+  "subject": {
+    "name": "ゴールデンカムイ",
+    "name_cn": "黄金神威",
+    "type": "anime",
+    "info": "12话 /  2018年4月9日 / 難波日登志 / 野田サトル（集英社「週刊ヤングジャンプ」連載） / 大貫健一",
+    "url": "https://bangumi.tv/subject/221127",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/0d/59/221127_v6nv6.jpg",
+      "local_path": "thumbnails/221127.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2018",
+      "漫画改",
+      "TV",
+      "Genostudio"
+    ],
+    "comment": "阿依努风情!//刚看完黑礁看这个确实是缺乏一点冲击力了//后面全靠吃屎段子和黄段子来维持注意力, 这么说不过本来就是搞笑向, 主打一个颜艺.//最后一集能登开口我就射了",
+    "date": "2023-03-27",
+    "date_raw": "2023-3-27",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=4#item_221127"
+  }
+}

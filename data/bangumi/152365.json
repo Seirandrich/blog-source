@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 152365,
+  "subject": {
+    "name": "劇場版 Gのレコンギスタ I 行け！コア・ファイター",
+    "name_cn": "剧场版 高达Reconguista in G I 去吧！核心战机",
+    "type": "anime",
+    "info": "1话 /  2019年11月29日 / 矢立肇、富野由悠季 / 吉田健一",
+    "url": "https://bangumi.tv/subject/152365",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/16/67/152365_L335A.jpg",
+      "local_path": "thumbnails/152365.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "富野由悠季",
+      "剧场版",
+      "SUNRISE",
+      "2019",
+      "高达",
+      "萝卜",
+      "原创"
+    ],
+    "comment": "感谢neo qsw组的一周目字幕注释, 二周目方便厘清势力/人物关系和世界观太多……bd官中真不行. 有5*200的小作文余裕就随便写点一周目感想抄抄访谈想到哪写哪吧. 贝尔利的声优选的太合适了, 感觉就像是对富野uc系主角的声音取MLE(笑). 一周目里青少版格利普斯战役我是没完全看透, 访谈中光头提到在g-reco演出上做了些与元祖“anime will tell”完全相反的尝试.",
+    "date": "2023-01-16",
+    "date_raw": "2023-1-16",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=6#item_152365"
+  }
+}

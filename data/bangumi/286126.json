@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 286126,
+  "subject": {
+    "name": "劇場版 Gのレコンギスタ Ⅳ 激闘に叫ぶ愛",
+    "name_cn": "剧场版 高达Reconguista in G Ⅳ 在激斗中呼唤爱",
+    "type": "anime",
+    "info": "1话 /  2022年7月22日 / 矢立肇、富野由悠季 / 吉田健一",
+    "url": "https://bangumi.tv/subject/286126",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/4e/b1/286126_SyfvJ.jpg",
+      "local_path": "thumbnails/286126.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "剧场版",
+      "SUNRISE",
+      "富野由悠季",
+      "高达",
+      "2022",
+      "萝卜",
+      "原创"
+    ],
+    "comment": "Capital军, 亚美尼亚军与香芝神轿在内的全员, 都被光子鱼雷吹飞到了因果的地平…… 重看第三部和这一部新加的内容的一大感受是果然“大机器人动画的本质是代替少年的性冲动, 以得到巨大的机器身体从而弥补缺失的性的自我实现”, 贝尔利的无能狂怒完全是这一思路下的产物. 金地的青い海の夢大概是唯一一个不是光头自我复读性质的元素——毕竟此般希望在他过往的作品里罕有. 总有人应当去思考一千年之后的事情.",
+    "date": "2023-04-19",
+    "date_raw": "2023-4-19",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=4#item_286126"
+  }
+}

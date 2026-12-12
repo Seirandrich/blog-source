@@ -1,0 +1,118 @@
+# 前端重建与交付规范
+
+`blog-source` 必须保存重建博客前端所需的全部输入。换电脑、移动工作目录或更换生成器后，文章和素材仍由 Git 管理；取得一个完整的源码版本并安装匹配的工具与依赖，就能生成可独立发布的静态网站。
+
+这是长期维护约定。每次内容、页面或构建工具的修改都必须保持这一能力。
+
+## 重建需要保存什么
+
+| 输入 | 仓库中的位置与约定 |
+| --- | --- |
+| 文章、关于页与元信息 | `content/`；使用普通 Markdown，固定日期和 slug 明确保存在源文件中 |
+| 文章配图 | 与 Markdown 放在同一目录或其子目录，引用相对于 Markdown 所在位置解析 |
+| 友链与头像 | `content/friends/index.md` 与同目录 `thumbnails/`；`/links/` 直接渲染 Markdown，旧 `/friends/` 地址跳转保留 |
+| 共用素材 | `media/`，包括占位图和 logo；需要发布的静态附件放在 `site/public/` |
+| 页面与交互 | `site/` 内的模板、样式、脚本、日期表及换算代码 |
+| 数据和配置 | `data/`、`config/`；包括迁移记录和主动删除的旧文章清单 |
+| 收藏库格式 | `schemas/bangumi/`；JSON 格式与 SQLite 导出表结构，配合 `tools/bangumi.py` 离线校验和重建 |
+| 构建与检查 | `tools/`、`Makefile`、`astro.config.mjs`、`tsconfig.json` |
+| 测试输入 | `tools/fixtures/`；只在测试构建中加载，日常文章目录保持独立 |
+| 版本与依赖 | `.node-version`、`.uv-version`、`.python-version`、`tools/checksums.txt`、`package.json`、`package-lock.json` |
+| 使用约定 | `AGENTS.md`、`README.md`、`docs/` |
+
+新增图片、字体、数据或组件时，相关源文件必须与引用它们的代码一起提交。文件路径不得依赖某台电脑的用户名或目录布局；迁移记录中用于溯源的旧绝对路径不参与日常构建。
+
+文章标题的鸿蒙黑体使用 `media/fonts/HarmonyOS_Sans_SC_Medium.ttf` 完整原文件；来源与校验和在 `config/fonts.json`。原始许可在 `media/fonts/HarmonyOS-Sans-LICENSE.txt`，发布副本在 `site/public/fonts/`。重建不需要下载或重新转换字体，也不依赖 `.work/font-conversion/` 中已停止的 MGSV 字库试验。
+
+文章正文、手写主题标签和作品关联独立于 Astro，沿用 `tags: [游戏, 随笔]`、`bgm: [12345, 67890]`。编译阶段只读取源内容。单张源码图片及发布图片上限为 3,000,000 字节，缺失图片或错误路径应阻止构建通过。
+
+友链作为独立 Markdown 页面无需发布日期；内容检查仍核对标题、唯一 slug、本地图片路径和大小。头像必须与 Markdown 一起保存，构建只使用本地图片，由 Astro 生成发布资源；重建不需要再次访问旧友链页或图片源站。
+
+Bangumi 手动同步先将收藏、短评和封面保存进源码目录，前端接入时只读取已保存的内容。收藏数据库本体是按作品 ID 保存的格式化 UTF-8 JSON，可直接阅读；取得完整 Git 版本就恢复了文本库。SQL／SQLite 需要时再由记录、schema 和导出脚本离线生成。长日志后续直接保存为 Markdown 长文章，通过 `bgm` 引用数据库 key，正文不进入收藏库。普通构建不联网抓取，也不要求先生成 SQLite。导出的数据库文件和本机缓存不能成为唯一的数据来源。同步规则见 [架构说明](architecture.md)。
+
+收藏库已有 781 条正式记录及 781 张缩略图。日常只保存 JSON 与图片，不保留 SQL／SQLite 数据库文件，也不自动生成它们。`make bangumi-check` 校验 JSON；`make bangumi-test` 检查两种同步模式、空值、原始换行、文本及关联还原，临时数据库在测试结束后清理。这些命令仅依赖 Python 标准库，不依赖 Astro、Node.js 包或 Bangumi 网络。首次验收时曾在独立目录中仅复制文本库、缩略图、schema 和工具后运行 46 项测试及导出，SQL 与当时工作区逐字节一致；随后按作者要求删除工作区导出物。该历史结果与范围见 [首次导入验收](bangumi-import-audit.md)。按需导出能力仍保留，但必须明确提供 `tools/bangumi.py export --output-dir <目录>`，没有默认输出目录。
+
+手动补入新 key 使用 `make bangumi-new`，比较并更新全部当前已完成收藏使用 `make bangumi-update`（兼容旧入口 `make bangumi-sync`），需要联网和个人 Token，与离线重建分开。认证、API／网页合并、分页及图片下载代码都在 `tools/bangumi_*.py`，只使用 Python 标准库。断点分别在 `.work/bangumi-new/` 和 `.work/bangumi-update/`；若发现私密记录，临时保管到 `.local/bangumi/`，不纳入 Git 或前端，`make clean` 保留它，长期私有备份另行处理。详见 [抓取与认证验证](bangumi-sync.md)。
+
+## 环境与网络边界
+
+Markdown 的 `[[bangumi:ID]]` 由 `site/lib/bangumi-references.mjs` 在编译时读取本地收藏与图片，样式在 `site/styles/bangumi.css`；不请求远端封面。`site/lib/bangumi-loader.mjs` 将所引用 JSON 和卡片渲染器源码纳入内容缓存摘要，开发预览同时监听 JSON 的变化。修改资料或卡片输出后，即使 Markdown 未改动也会重新编译；无需手动清缓存。引用、渲染器、加载器和收藏库必须作为完整源码保存，避免沿用旧卡片。卡片保留名称链接，不在正文显示 Bangumi 编号，`make smoke` 同时检查这一输出规则。
+
+角色 `[[bangumi:character:ID]]` 和人物 `[[bangumi:person:ID]]` 也遵循相同规则；其 JSON 分别位于 `data/bangumi/characters/` 和 `persons/`，本地图片位于同一文本库的 `thumbnails/`，以类型前缀避免同号覆盖。格式由 `schemas/bangumi/entity.schema.json` 定义，`tools/bangumi_entities.py` 负责校验和目录导入时的资料／图片同步，也提供 `npm run bangumi:entity -- character:ID`／`person:ID` 独立下载入口。独立 key 不要求来源目录，`catalog_ids` 可为空；命令只修改文本库、图片与导入清单，不修改 Markdown。显式 SQL 导出保留角色／人物全字段，日常只保存 JSON 和图片。
+
+目录引用的库外作品同样保存可重建资料，位于 `data/bangumi/subjects/<id>.json`；封面为 `thumbnails/subject-<id>.*`。这些记录复用引用资料 schema，类型为 `subject`，另有必须的 `subject_type`，没有收藏字段。`[[bangumi:ID]]` 优先读取真实收藏、其次读取独立资料；缓存摘要和预览监听都包含两种路径。校验与显式 SQL 导出包含此类 JSON，收藏统计及日常收藏 key 扫描不包含它们。自动同步与单独的 `bangumi:entity -- subject:ID` 都在联网阶段下载图片，构建不访问源站。
+
+目录评语由作者维护在该文章 Markdown；API 未返回人物时允许先保存作品草稿，再独立下载人物并补写引用和评语，缺项记录不会触发构建联网补抓。导入时用过的 `.work/bangumi-catalog/<id>/page.html` 或一次性截图补录不属于重建输入；不能遗漏正式文章、角色 JSON 或缩略图而只保留临时补录。Token 只在显式同步时隐藏输入，不保存网页 Cookie；换机重建不需要认证。
+
+年度目录按 `config/bangumi-annual-catalogs.json` 显式选择，通过 `tools/bangumi_catalog.py` 联网导入成普通 Markdown 草稿；`npm run catalog:sync -- ID` 单篇重新导入先保存候选差异，保护作者手动补入的人物。构建、换机重建均不需要重新运行导入。`npm run catalog:test` 校验引用解析、作品分页、人物缺项时生成草稿、独立 key 下载、不覆盖手写内容及批量范围；`make smoke` 从 `tools/fixtures/posts/bangumi-catalog/` 加载目录样例，正式构建排除测试样例。使用方式见 [条目引用与 Markdown 目录](bangumi-catalogs.md)。
+
+日志采用一次性迁移：`npm run blog:migrate` 将公开日志保存为 Markdown 草稿及同目录图片。`source.kind: bangumi-blog` 的字段规则由 `site/content.config.ts` 保存；正文为通用 Markdown。迁移器及离线测试随源码保存，复用现有 Python 标准库、`yaml`、`satteri` 与 `sharp`，没有新增依赖。完成迁移后，重建无需 `.work/bangumi-blogs/` 的 HTML、下载断点或网络；已有 Markdown 不再与源站同步。用法见 [日志一次性迁移](bangumi-blogs.md)。
+
+目前 `make setup` 支持 macOS 13.5 及以上的 Intel 和 Apple Silicon，不需要 Homebrew 或 sudo。GitHub Actions 使用 `macos-15`，复用同一安装与构建入口；本轮不引入 Linux、Windows 的自动安装支持。
+
+首次安装工具和依赖允许联网。工具版本与直接依赖固定，完整依赖由 `package-lock.json` 锁定；更新依赖时必须同时保存配置和锁文件。维护规则见 [依赖维护](dependencies.md)。
+
+安装完成后，普通构建使用仓库内的源内容和本地依赖，不请求 Bangumi、旧 Gridea 站点或日期服务，也不需要发布凭证。原文中的外链和第三方播放器仍由相应网站提供，但不影响静态网页生成。日期栏使用随源码保存的 [Eora 日期规则](eora-calendar.md)，在浏览器本地更新。
+
+以下目录是可重建的运行时、依赖或产物，不提交到源码仓库：`.tools/`、`.venv/`、`.cache/`、`node_modules/`、`.astro/`、`.work/`、`dist/`。凭证使用本地环境变量或发布平台的 Secrets，不写入公开仓库。
+
+清理工作区使用 `make clean`，先停止预览。清理只移除构建产物与缓存，保留已安装的运行环境和依赖。文档、迁移证据、测试样例和归档原图虽不发布，也是需要保存在 Git 中的项目文件。
+
+## 在另一台 Mac 重建
+
+前提是需要还原的源码版本已经提交并推送。选择一个新的父目录，在系统 Terminal 中执行：
+
+```sh
+git clone https://github.com/Seirandrich/blog-source.git
+cd blog-source
+make setup
+make deps
+make build
+make serve
+```
+
+`make deps` 在存在锁文件时使用 `npm ci`；`make build` 执行内容与类型检查，生成 `dist/` 并检查资源完整性及发布目录。`site/public/.nojekyll` 随源码保存并进入正式产物。`make serve` 用于查看这次正式构建，浏览器地址以终端输出为准，按 Ctrl-C 停止。
+
+批量转正式的入口为 `npm run drafts:publish`，脚本是 `tools/publish-drafts.mjs`，复用已锁定的 `yaml` 依赖。它只修改源码中的 `draft` 布尔值，普通构建不会替作者执行此步骤；`-- --dry-run` 可查看清单。范围是文章和关于页，测试样例与 `.work/` 候选保持草稿。`make check` 包含批量操作的字段保留、预览不写入、重复执行及错误元信息检查。
+
+日常写作使用 `make preview`，包含草稿并支持修改预览。正式构建会过滤 `draft: true`。首次换机或修改构建链路后，再运行 `make smoke` 检查含草稿的 Markdown、图片和依赖兼容性。
+
+`make preview`（即 `npm run dev`）先运行 `BLOG_PREVIEW_SYNC=1 astro sync --force`：清除旧内容缓存，由 `site/lib/bangumi-reviews-loader.mjs` 全量读取 `data/bangumi/<id>.json`，校验后重建包含全部公开已完成收藏的页面集合；成功后才运行 `astro dev` 启动或复用开发服务器。`BLOG_PREVIEW_SYNC` 只作用于这一步同步，将缓存目录设为 `.astro/`，更新开发服务器实际读取并监听的内容快照；普通同步的 `.cache/astro/` 快照不能刷新已运行的开发服务器。因此即使 Astro 复用已有预览进程，也能加载这次全量读取的结果，无需结束原进程。随后 `/reviews/` 按请求渲染全部收藏，页眉引用最新一条有评语的记录。该命令仍是开发预览，不写正式 `dist/`。修改、新增或移除本地收藏 JSON，以及修改本地缩略图，会触发全量刷新。无评语收藏也生成条目，已有评分照常显示；未评分、未写评语或没有标签的字段留空，不添加占位文案。`subjects/`、`characters/`、`persons/` 独立资料不进入收藏列表；不抓取 Bangumi，不生成 SQL／SQLite，不修改源 JSON。
+
+`make build` 与 `make smoke` 使用相同加载器，生成包含全部短评正文和本地封面的静态页面。分类、搜索及每页 20 条分页只在浏览器内运行，关闭 JavaScript 仍可阅读全部短评。日期使用收藏网页日期，保留原始短评换行；页眉按同一日期从有评语的记录中选择最近一条。启动时数据无效会报错，运行中的刷新失败会打印错误并保留上次有效内容。`make check` 覆盖重新启动时读取修改、增删记录、清空评分或评语后保留条目、从空字段补写评价、排除独立资料、出错后保留有效快照；输出检查核对全部收藏、短评正文、缺失字段留空、排序、封面资源和页眉链接。
+
+重建不需要运行旧 Gridea 迁移工具。迁入后的 Markdown 与素材已经是源文件；迁移工具只用于明确需要重新导入的场景。
+
+每台机器独立建立运行环境，不在机器之间复用 `.venv/` 或 `node_modules/`。移动工作目录后，按 README 重新建立本地环境，避免沿用含旧路径的虚拟环境。
+
+## 验收与保存状态
+
+涉及构建链路、依赖或源码完整性的修改，应在独立目录中验证：只使用该版本可纳入 Git 的源码，重新按锁文件安装依赖并构建。已经提交的版本优先用全新克隆验证；未提交的候选变更可用独立源码副本验证，但这只证明候选内容完整，不能证明远端已保存。
+
+验收覆盖：
+
+1. 不读取旧 Gridea 目录、发布仓库或本机独有素材；不复制旧 `dist/`、`node_modules/` 代替安装和构建。
+2. `make smoke`、`make build` 成功；正文、图片、附件、CSS 和字体引用完整，图片满足大小限制。
+3. 文章固定网址、主动删除记录、草稿与隐藏文章的可见性符合内容约定。
+4. 生成的 `dist/` 可以作为完整静态站点独立托管；今日日期按访问时刻变化。
+
+一次修改的保存与发布状态需要明确区分：
+
+| 状态 | 能说明什么 |
+| --- | --- |
+| 工作区修改并构建通过 | 本机现有文件可以生成网站 |
+| 已提交 | 该源码版本已记录在本地 Git 历史中 |
+| 已推送 | 另一台机器可以从远端取得这个版本 |
+| 已发布 | 对应构建产物已经更新到线上网站 |
+
+交付时应检查 `git status --short`，将需要的新增、修改、删除文件作为完整变更纳入同一次或相互依赖的提交。只改生成文件、遗漏未跟踪图片，或只在本机保存配置，都不算完成源码交付。
+
+## 两个仓库的发布约定
+
+源码和发布仓库均公开。日常维护 `blog-source` 的 `main`；`Seirandrich.github.io` 的 `gh-pages` 接收编译产物。工作流 `.github/workflows/deploy.yml` 与 `tools/deploy.py` 已保存；远端首次启用还需配置密钥、推送完整源码并切换 Pages 来源，步骤见 [发布说明](deploy.md)。本地验证不能替代云端首次构建和线上验收。
+
+源码推送触发 macOS 上的 `make setup`、`make deps`、`make bangumi-check`、`make deploy-test`、`make smoke`、`make build`，成功后才将 `dist/` 连同 `.nojekyll` 发布到目标分支；Pull Request 只构建检查。构建失败保留现有线上版本。发布提交记录源码提交编号，发布前再次核对远端 `main`，拒绝旧源码覆盖新发布；并发冲突使用普通 Git 推送报错，不强制覆盖。现有 `master` 保留。
+
+跨仓库使用仅授权发布仓库的可写 Deploy Key，私钥存放在源码仓库的 Actions Secret `PAGES_DEPLOY_KEY`。部署凭证只参与发布，不参与本地构建；SSH 主机公钥在 `config/github-known-hosts` 中固定。发布仓库中的生成文件由源码重建；修复和回退从源码版本开始，用 `git revert` 形成新的源码提交，再构建发布。
+
+`make deploy-test` 使用临时本地 Git 仓库离线验证首次发布、旧资源移除、提交历史保留、无变化、过期任务、并发冲突与无效产物保护。修改发布链路时，与 `make check`、`make smoke`、`make build` 及独立源码重建一并执行。

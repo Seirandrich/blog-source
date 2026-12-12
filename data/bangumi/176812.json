@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 176812,
+  "subject": {
+    "name": "WORLD END ECONOMiCA",
+    "name_cn": "月界金融末世录",
+    "type": "book",
+    "info": "2014-12-20 / 支倉凍砂 / KADOKAWA",
+    "url": "https://bangumi.tv/subject/176812",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/71/50/176812_7R95O.jpg",
+      "local_path": "thumbnails/176812.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "轻小说",
+      "2014",
+      "電撃文庫"
+    ],
+    "comment": "un tipo de sueño americano//Эх, капитал//多做高频, 少当赌徒(笑//不少世界观细节与剧情与其说是太空殖民时代, 不如说是自大西洋电缆铺设到西蒙斯转行之间的纽交所的图景. 作者也尝试引导“月球时兴20世纪的地球风雅”. 要苛求的话异域感和未来感太少(同样是“自由的月面”真该学学《严厉的月亮》), 新瓶装旧酒.//都写成小说了专有名词列个术语表不行吗, 我知道你要靠设计科普对话来充填文章, 但横亘于叙事的大段科普确实影响连贯性. //\"戏剧性\"元素多一分就造作, 少一分就平乏, 这部大概处在一种Sir Humphrey的\"yes and no\"式的叠加态. 换言之有时造作而有时平乏.//全篇“直觉”和“量化”的冲突设计都让人不快. 参见攻壳SAC ep14全自动资本主义, 虽然完全不同.//本质羁绊式大团圆……",
+    "date": "2024-01-01",
+    "date_raw": "2024-1-1",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=9#item_176812"
+  }
+}

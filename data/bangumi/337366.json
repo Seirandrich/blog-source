@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 337366,
+  "subject": {
+    "name": "俺だけレベルが上がる世界で悪徳領主になっていた",
+    "name_cn": "在只有我能升級的世界成為惡德領主",
+    "type": "book",
+    "info": "2020-11-30 / わるいおとこ / KADOKAWA",
+    "url": "https://bangumi.tv/subject/337366",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/3a/ad/337366_6M4Wi.jpg",
+      "local_path": "thumbnails/337366.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 4,
+    "tags": [
+      "ファミ通文庫",
+      "2020",
+      "轻小说"
+    ],
+    "comment": "真是随便又都合...你管这东西叫战记来糊弄大家? 故事就像那种金手指开一半对线的时候还振振有词“我只不过就开了个无限金钱”的人一样. 还不如马上动画化那个女主香菜配音的太阁立志传呢. 你们fami通文库是这样的. 我猜《现实是恋爱游戏》的原作也就这样了.",
+    "date": "2024-03-30",
+    "date_raw": "2024-3-30",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=5#item_337366"
+  }
+}

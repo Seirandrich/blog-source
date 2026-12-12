@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 1422,
+  "subject": {
+    "name": "戦場のヴァルキュリア",
+    "name_cn": "战场女武神",
+    "type": "game",
+    "info": "2008年4月24日 / Nintendo Switch、PS4、PC等 / SRPG",
+    "url": "https://bangumi.tv/subject/1422",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/0e/d9/1422_g4bi7.jpg",
+      "local_path": "thumbnails/1422.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "SRPG",
+      "SEGA",
+      "PS4",
+      "PC",
+      "2008"
+    ],
+    "comment": "日式JRPG日常和“非日常的”战争的一个平衡点, 完全就是第07战车小队嘛, 笑. 虽然能看出制作组在试图平衡策略性和即时操作体验上的努力, 但后期不自己上强度则难度骤降, 最后几关有赶工嫌疑, 不是机制关就是跟AI斗智斗勇找漏洞. Steam57小时, 档内17小时, SLG=Save&Load Game. 三观真的太正了, 主角完全就是勇者役嘛. 情感渲染和伏笔回收都很到位, 不失为一部佳作.",
+    "date": "2023-01-17",
+    "date_raw": "2023-1-17",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=3#item_1422"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 65360,
+  "subject": {
+    "name": "さみしさの周波数",
+    "name_cn": "寂寞的频率",
+    "type": "book",
+    "info": "4话 /  2002-12 / 乙一 / 角川書店 / 205",
+    "url": "https://bangumi.tv/subject/65360",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/be/95/65360_Gg83A.jpg",
+      "local_path": "thumbnails/65360.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "轻小说",
+      "角川文庫",
+      "2002",
+      "乙一",
+      "raw"
+    ],
+    "comment": "#未来予報: 飞机上看了这篇. 说好听点是物哀说难听点是献祭ヒロイン换新生活但我操你妈的日本人我受到了精神攻击, 最彷徨的一集. 看了30分钟是大臣都缓不过来.//#手を握る泥棒の物語: Yet another反抗期故事, 叙诡被骗了//#フィルムの中の少女: 呃呃这是什么莫名其妙的东西...明线家庭狗血猎奇剧系怪谈, 暗线替她活下去式的情感, 真有人能被这东西感动到吗//#失われた物語: 没有什么多的感想了, 后记都说了要写抱憾终生文学, 那我也只能搬出林少华先生的话了. “年轻人少看日本文学”, 确实该少看, 对精神健康没有好处的. 我要服用巨大多工业糖精缓解内心的郁结了.",
+    "date": "2024-09-12",
+    "date_raw": "2024-9-12",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=2#item_65360"
+  }
+}

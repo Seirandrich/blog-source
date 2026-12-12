@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 217414,
+  "subject": {
+    "name": "哲学さんと詭弁くん",
+    "name_cn": "哲学小姐姐与诡辩君",
+    "type": "book",
+    "info": "23话 /  2016-10-08 / 里好 / KADOKAWA",
+    "url": "https://bangumi.tv/subject/217414",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/91/f0/217414_34oGU.jpg",
+      "local_path": "thumbnails/217414.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2015",
+      "KADOKAWA",
+      "漫画"
+    ],
+    "comment": "ん...我怎么还买过这个",
+    "date": "2024-01-28",
+    "date_raw": "2024-1-28",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=8#item_217414"
+  }
+}

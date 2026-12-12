@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 182005,
+  "subject": {
+    "name": "この世界がゲームだと俺だけが知っている",
+    "name_cn": "只有我知道这个世界是个游戏",
+    "type": "book",
+    "info": "2013-04-27 / ウスバー / エンターブレイン(発行)／角川グループホールディングス(発売)→エンターブレイン(発行)／KADOKAWA(発売)→KADOKAWA",
+    "url": "https://bangumi.tv/subject/182005",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/b7/30/182005_b1nlc.jpg",
+      "local_path": "thumbnails/182005.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "轻小说",
+      "2012",
+      "Web",
+      "角川"
+    ],
+    "comment": "不是bug, 是游戏特性//评论区还有魂5的给我整笑了//半年ぶりようやく読み終わった。マナチキンすぎで無茶苦茶乱暴な冒険である。TRPGならDMは必ず狂われるでしょう。突っ込み役はルールブックだ。厳粛な雰囲気から喧騒へと変わって、毎度感動の寸前「騙された」と思った。ヒロインたちは個性満載が、誰でも覚えやすい。伏線の設計は巧みで、意想外の展開が多い。とっても面白い作品だ。",
+    "date": "2023-12-07",
+    "date_raw": "2023-12-7",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=10#item_182005"
+  }
+}

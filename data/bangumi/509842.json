@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 509842,
+  "subject": {
+    "name": "金烏玉兎恋歌",
+    "name_cn": "金乌玉兔恋歌",
+    "type": "book",
+    "info": "2024-10-31 / 腐蝕 / ジーオーティー / 192",
+    "url": "https://bangumi.tv/subject/509842",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/a9/ef/509842_pEwFO.jpg",
+      "local_path": "thumbnails/509842.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "2024",
+      "NSFW",
+      "漫画"
+    ],
+    "comment": "虽然很想说假小子是世界的至宝，但这一本里腐蚀老师也算是摆脱了只画八头身假小子的魔咒。第二篇和第三篇看得我春心萌动。太青春了！太青春了！不管是表情描写还是感情描写都动人心弦，让人意识到情欲的情字还是不能少啊！",
+    "date": "2024-11-11",
+    "date_raw": "2024-11-11",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=2#item_509842"
+  }
+}

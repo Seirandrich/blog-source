@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 326,
+  "subject": {
+    "name": "攻殻機動隊 S.A.C. 2nd GIG",
+    "name_cn": "攻壳机动队 S.A.C. 2nd GIG",
+    "type": "anime",
+    "info": "26话 /  2004年1月1日 / 神山健治 / 士郎正宗「攻殻機動隊」（講談社 ヤングマガジン KCDX 刊） / 後藤隆幸、西尾鉄也",
+    "url": "https://bangumi.tv/subject/326",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/a6/66/326_D8wjw.jpg",
+      "local_path": "thumbnails/326.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "菅野洋子",
+      "士郎正宗",
+      "2004",
+      "Production.I.G",
+      "TV",
+      "神山健治",
+      "漫画改"
+    ],
+    "comment": "还好设定上和人设上的狗血没有太弥散到剧情上...很明显是想写母猩猩「人」的一面但是活整烂了, 我看就是把致死量的角色个人感情带到了主线剧情上. 还好最后解决全剧终极问题的不是一脸玛丽苏像的某个角色, 而是我期待看到的场景(以至于不会太狗血). 这块已经私下跟朋友骂了很多了就不赘述了. 另外提一下反派, 本篇的反派算是最有魅力的二刺螈反派角色之一, 不管从手腕, 设定以及和主旨的契合上都是很棒的设计",
+    "date": "2022-08-15",
+    "date_raw": "2022-8-15",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=10#item_326"
+  }
+}

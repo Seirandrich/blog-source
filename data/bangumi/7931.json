@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "subject_id": 7931,
+  "subject": {
+    "name": "OVERMANキングゲイナー",
+    "name_cn": "返乡战士",
+    "type": "anime",
+    "info": "26话 /  2002年9月7日 / 森邦宏 / 富野由悠季 / 中村嘉宏、西村キヌ (カプコン) 、吉田健一",
+    "url": "https://bangumi.tv/subject/7931",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/36/dc/7931_fJJad.jpg",
+      "local_path": "thumbnails/7931.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "富野由悠季",
+      "SUNRISE",
+      "TV",
+      "萝卜",
+      "大河内一楼",
+      "2002",
+      "原创",
+      "田中公平"
+    ],
+    "comment": "只剩下有趣的一部动画, 大概感受富野天马行空的电波就好了吧. 可以看出前承turn A后启g-reco的印记.//很富野式自我复读, 什么强化人什么被武器操纵的人什么地球寒冷化作战都出来了, 还有夏亚最喜欢的萝莉妈妈.//吉田健一: 童话/儿童文学是具有一般性的共同记忆.//光头系男主选角大概可以单拉一个tag出来叫“光头系”了.",
+    "date": "2023-02-28",
+    "date_raw": "2023-2-28",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=4#item_7931"
+  }
+}

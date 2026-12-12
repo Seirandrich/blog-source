@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 430437,
+  "subject": {
+    "name": "だれでも抱けるキミが好き",
+    "name_cn": "喜欢投怀送抱的你",
+    "type": "book",
+    "info": "2023-09-06 / 武田スーパー / 講談社",
+    "url": "https://bangumi.tv/subject/430437",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/08/78/430437_bZbZb.jpg",
+      "local_path": "thumbnails/430437.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "漫画",
+      "NSFW",
+      "2023"
+    ],
+    "comment": "看了里版也是看了, 摘抄一段e的高赞评论:“神作了。对garu的超现实幻想是对“线虫”生活的意淫，希望有个弥撒亚能“拯救”阴郁宅男。那些关于辣妹的，或婊或纯情或兼而有之的属性都是服务这种圣女幻想。如果是纯粹的圣女形象只会让宅男出戏“我也配吗？”，但如果是公车辣妹又有相互拯救的感觉。这本在两方面都做到了极致，easy的部分够easy，纯爱的部分又够纯，太棒了。”//后面的部分来自群聊讨论// 一定程度上可以用来作为烂裤裆系的可选解释, 但具体到作品上观感差异就取决于作者能耐了. 反正这种fetish妄想就是把特定人群内心深处的欲望外化, 其实还是主打挖掘阿宅心中的自卑.//这作者真的好喜欢画接吻蒙太奇分镜, 浓郁的程度都快赶上宮原一佐了.//里版叫做[牛牛牛牛牛牛] ギャルjkエロ漫画",
+    "date": "2024-01-19",
+    "date_raw": "2024-1-19",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=8#item_430437"
+  }
+}

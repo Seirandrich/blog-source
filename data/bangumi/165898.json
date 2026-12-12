@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 165898,
+  "subject": {
+    "name": "The Crystal Shard",
+    "name_cn": "碎魔晶",
+    "type": "book",
+    "info": "31话 /  1988-08-04 / R. A. Salvatore / Wizards of the Coast / 344",
+    "url": "https://bangumi.tv/subject/165898",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/18/29/165898_us.jpg",
+      "local_path": "thumbnails/165898.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "轻小说",
+      "1988",
+      "分卷"
+    ],
+    "comment": "战争描写太霍比特人了点草, 打完之后半身人连“最后一次冒险”这种话都出来了, 很难不认为是致敬.",
+    "date": "2023-09-03",
+    "date_raw": "2023-9-3",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=12#item_165898"
+  }
+}

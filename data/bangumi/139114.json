@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 139114,
+  "subject": {
+    "name": "Dragons of Autumn Twilight",
+    "name_cn": "秋暮之巨龙",
+    "type": "book",
+    "info": "1984-11 / Tracy Hickman、Margaret Weis / Random House / 448",
+    "url": "https://bangumi.tv/subject/139114",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/81/cc/139114_GNZzh.jpg",
+      "local_path": "thumbnails/139114.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "1984",
+      "轻小说",
+      "分卷"
+    ],
+    "comment": "朱学桓真是梦想照进现实的中二病楷模了, 记得我小时候看的魔戒译本也是他的. 附带的大量作者脚注感觉有种看评论音轨版本的快感. 比起作为奇幻文学的优秀, 给我带来的更多是AD&D世界观和剧本创作的方法论. 文中一直提到的“三角”均衡(e.g. 半精灵主角: 人类女剑士(恶), 纯血精灵(善), 世界危机(混沌))是一个填充框架的好点子. 以及战斗场景确实传神, 传神到看到文字我就能全自动转译table game时的场景了(笑).",
+    "date": "2023-08-27",
+    "date_raw": "2023-8-27",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=12#item_139114"
+  }
+}

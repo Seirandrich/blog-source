@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "subject_id": 3172,
+  "subject": {
+    "name": "超時空要塞マクロス 愛・おぼえていますか",
+    "name_cn": "超时空要塞 可曾记得爱",
+    "type": "anime",
+    "info": "1话 /  1984年7月21日 / 石黒昇、河森正治 / スタジオぬえ / 美樹本晴彦",
+    "url": "https://bangumi.tv/subject/3172",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/e2/5c/3172_F4mZ6.jpg",
+      "local_path": "thumbnails/3172.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "1984",
+      "剧场版",
+      "萝卜",
+      "河森正治",
+      "美树本晴彦",
+      "羽田健太郎",
+      "出渊裕",
+      "龙之子",
+      "板野一郎",
+      "原创"
+    ],
+    "comment": "镜头语言和板野马戏都好强! 蒙太奇镜头十分精湛; 比起强行拖时间的肥皂剧TVA而言, 在人设重做(虽然好像是整个设定都重做了)之后大家双商都在线了十倍甚至九倍, 大概得益于此观感好了不少. 最后初代歌+决战的那段我反复看了三四遍. 不过话说回来基调是真的怨妇(笑). 总之就是好看啊!",
+    "date": "2022-11-12",
+    "date_raw": "2022-11-12",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=8#item_3172"
+  }
+}

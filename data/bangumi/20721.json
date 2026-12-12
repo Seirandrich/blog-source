@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 20721,
+  "subject": {
+    "name": "“本の姫”は謳う",
+    "name_cn": "書姬吟遊錄",
+    "type": "book",
+    "info": "多崎礼 / 中央公論新社",
+    "url": "https://bangumi.tv/subject/20721",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/1c/c1/20721_NdIN6.jpg",
+      "local_path": "thumbnails/20721.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 5,
+    "tags": [
+      "2007",
+      "轻小说",
+      "中央公論新社"
+    ],
+    "comment": "黑皮菈妮人偶和她的el tarnished//呜哇莫名其妙的感情线扑面而来//命名序列里混用libertas（拉丁）和emma（古日耳曼）, 你是神罗孽贼吗?//食之无味啊, 看甘地在全世界被打左脸伸上右脸就能让世界变得更美好也挺无聊的, 剧情同质化是真的高, 唉仇恨连锁//也许你真的很喜欢量子力学, 天天观测这观测那, 还有从第一本就开始混的集体潜意识. 也许你觉得你可以通过恋辞癖的形式变得很sf?//不同时代的双视角并行最终交汇让我想起我第114514喜欢的伊苏8, 但叙事的新颖也掩盖不了内容的单薄...",
+    "date": "2024-03-07",
+    "date_raw": "2024-3-7",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=6#item_20721"
+  }
+}

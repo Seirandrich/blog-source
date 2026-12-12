@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 47056,
+  "subject": {
+    "name": "空声",
+    "name_cn": "空声",
+    "type": "book",
+    "info": "2011-09-27 / こがわみさき / アスキー・メディアワークス / 191",
+    "url": "https://bangumi.tv/subject/47056",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/59/a4/47056_jp.jpg",
+      "local_path": "thumbnails/47056.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2011",
+      "漫画",
+      "raw"
+    ],
+    "comment": "普通的女作者温馨纯爱小故事合集...?",
+    "date": "2024-07-08",
+    "date_raw": "2024-7-8",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=3#item_47056"
+  }
+}

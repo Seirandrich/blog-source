@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 459449,
+  "subject": {
+    "name": "メイド奇譚",
+    "name_cn": "女仆奇谭",
+    "type": "book",
+    "info": "2023-06-21 / はらざきたくま / ヒット出版社 / 207",
+    "url": "https://bangumi.tv/subject/459449",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/f4/c7/459449_J5yz0.jpg",
+      "local_path": "thumbnails/459449.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "NSFW",
+      "漫画",
+      "2023"
+    ],
+    "comment": "immoral maid fetish, 线条充分地漂亮干净.",
+    "date": "2024-02-06",
+    "date_raw": "2024-2-6",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=7#item_459449"
+  }
+}

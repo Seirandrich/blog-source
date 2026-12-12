@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 317492,
+  "subject": {
+    "name": "俺の死亡フラグが留まるところを知らない",
+    "name_cn": "不知我的死亡flag将于何处停止",
+    "type": "book",
+    "info": "2015-08-06 / 泉 / 宝島社",
+    "url": "https://bangumi.tv/subject/317492",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/7a/7a/317492_p5878.jpg",
+      "local_path": "thumbnails/317492.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2014",
+      "宝島社",
+      "轻小说"
+    ],
+    "comment": "三年前疫情那会看的东西以为译者弃坑了居然在esj意外翻到了, 惊了. 絵理香感觉算是我第一个印象够深的隐藏心意在主角背后默默支撑的别扭?坚强?女角了? 作为姬骑士保护协会的成员, 我对此自然来者不拒. //看了推特访谈, 作者居然是传说系列的粉丝, 战斗描写确实很传说.//补完进度了, 考虑到更新速度还是丢到“看过”里吧……",
+    "date": "2023-06-29",
+    "date_raw": "2023-6-29",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=15#item_317492"
+  }
+}

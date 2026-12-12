@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 236,
+  "subject": {
+    "name": "マクロスFrontier",
+    "name_cn": "超时空要塞Frontier",
+    "type": "anime",
+    "info": "25话 /  2008年4月3日 / 菊地康仁 / 河森正治／スタジオぬえ / 江端里沙、高橋裕一",
+    "url": "https://bangumi.tv/subject/236",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/01/16/236_CBL7B.jpg",
+      "local_path": "thumbnails/236.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "菅野洋子",
+      "河森正治",
+      "2008",
+      "TV",
+      "萝卜"
+    ],
+    "comment": "最后几集的空战是真的精彩绝伦, anisong的质量也高过绝大多数竞品. 优点太多就不提了, 简单写几个遗憾. 一个是有几个设定太随意而金手指化了, 可以毫无逻辑可言地改变剧情走向和关键设定; 一个是有些政治戏细节没有交代以至最后几集的一些走向显得突兀. 不过前面反派coup d\\\\\\'Etat的时候还是很有手腕的. 非要说就还有阴谋论情结+西式普世价值观(永远污名化神圣的卡拉).",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=12#item_236"
+  }
+}

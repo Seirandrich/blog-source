@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 46308,
+  "subject": {
+    "name": "ACE COMBAT 04 shattered skies",
+    "name_cn": "皇牌空战04 破碎的天空",
+    "type": "game",
+    "info": "2001-10-23（日版、美版） / PS2 / 飞行射击",
+    "url": "https://bangumi.tv/subject/46308",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/3a/e3/46308_dH97z.jpg",
+      "local_path": "thumbnails/46308.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "PS2",
+      "NBGI",
+      "STG",
+      "2001",
+      "emulator"
+    ],
+    "comment": "想起来点格子的时候已经打到法班提之战了，存档时间不到3小时草//因为即时存档总时间也才2小时54分. 笑了. //如果以后有人问我ac系列最重要的一部我大概会说5, 系列正式从街机转向重叙事的定位转换. 这一代的街机要素实在太多, 譬如打够多少分作为通关条件的任务数不胜数, 而且大量对地任务关卡. 难怪隔代的AC0专门做个B7R让大家打爽.//背景故事里的黄13无非是历代都爱的chivalry, 以及“天空”在战争中是更“自由”的. 虽然法班提和stonehenge的黄中队纯被mobius1当猪宰了.//我不太喜欢这一代的机制关设计. 两个机炮关一个纯瞎眼(尤其是 渲染失败的模拟器打气球, 啥也看不见)一个更是直接用ugbl炸就完了. 毕竟只是系列ps2上的第一作, 原谅它吧...//起码2026年不用说一部游戏都没打了, 就这样吧!",
+    "date": "2026-01-23",
+    "date_raw": "2026-1-23",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect#item_46308"
+  }
+}

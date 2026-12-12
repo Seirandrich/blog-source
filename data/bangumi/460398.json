@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 460398,
+  "subject": {
+    "name": "処女がサカっちゃだめですか?",
+    "name_cn": "处女不能发情吗？",
+    "type": "book",
+    "info": "9话 /  2023-11-15 / どじろー / ワニマガジン社 / 160",
+    "url": "https://bangumi.tv/subject/460398",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/72/bb/460398_uzNH0.jpg",
+      "local_path": "thumbnails/460398.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "NSFW",
+      "漫画",
+      "2023"
+    ],
+    "comment": "太神了doji ro...其服务于色情的简单设定与剧情所传递的色情氛围感可以说是独一档的, 和有料少女这种见面开干的相比进步太大.",
+    "date": "2023-12-28",
+    "date_raw": "2023-12-28",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=9#item_460398"
+  }
+}

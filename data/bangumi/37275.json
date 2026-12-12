@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 37275,
+  "subject": {
+    "name": "宇宙の戦士",
+    "name_cn": "星船伞兵",
+    "type": "anime",
+    "info": "6话 /  1988年10月25日 / アミノテツロー / 稲野義信",
+    "url": "https://bangumi.tv/subject/37275",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/b8/92/37275_G235i.jpg",
+      "local_path": "thumbnails/37275.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 4,
+    "tags": [
+      "1988",
+      "OVA",
+      "SUNRISE",
+      "小说改",
+      "会川升",
+      "萝卜"
+    ],
+    "comment": "哪怕不是母语也有肉眼掩盖不住的尴尬, 三癞子你改的什么戟把玩意儿. 声优阵容倒是真的豪华. 而且把我第一喜欢的军国排外内容删了不就和其他二流B级片没两样了吗(恼). 不过体量也确实太小了, 要把原作拍的七七八八怎么压缩6集ova肯定不够, 6集剧场版还差不多.",
+    "date": "2023-02-28",
+    "date_raw": "2023-2-28",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=4#item_37275"
+  }
+}

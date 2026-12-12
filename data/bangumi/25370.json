@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 25370,
+  "subject": {
+    "name": "DRACU-RIOT!",
+    "name_cn": "",
+    "type": "game",
+    "info": "2012-03-30 / PC / トキメキバンパイアADV / ゆずソフト",
+    "url": "https://bangumi.tv/subject/25370",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/3b/de/25370_x2oXr.jpg",
+      "local_path": "thumbnails/25370.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2012",
+      "柚子社",
+      "PC",
+      "NSFW",
+      "ADV"
+    ],
+    "comment": "美羽线/爱丽娜线clear",
+    "date": "2023-02-13",
+    "date_raw": "2023-2-13",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=3#item_25370"
+  }
+}

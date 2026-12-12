@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 472661,
+  "subject": {
+    "name": "日本へようこそエルフさん。",
+    "name_cn": "欢迎来到日本，精灵小姐。",
+    "type": "anime",
+    "info": "12话 /  2025年1月10日 / 喜多幡徹 / まきしま鈴木（HJノベルス／ホビージャパン） / 平山円、堀井久美",
+    "url": "https://bangumi.tv/subject/472661",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/ca/22/472661_hjrMm.jpg",
+      "local_path": "thumbnails/472661.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "TV",
+      "轻小说改",
+      "2025",
+      "ZERO-G"
+    ],
+    "comment": "我们人外厨也要有自己的糖水桃文轻改动画!//超便宜ppt+SD小人, 能动就是胜利, 实在不行当广播剧//总觉得mari的CV和预想中的还是有点差距, 可能是漫画版的超绝美少女形象滤镜太强了吧. 但是男主的声优意外地合适.//感情線拍出来的感觉太刻晴了//ep9黑龙吃醋不像演的(指声优结婚//好笑吗, 我只看到了一个首都圈外過疎化下的空巢老人//看了12集了我真想吐槽这个片尾曲的男声vocal, 好阳痿啊这个声线",
+    "date": "2025-03-30",
+    "date_raw": "2025-3-30",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect#item_472661"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 406634,
+  "subject": {
+    "name": "ゴブリン令嬢と転生貴族が幸せになるまで 婚約者の彼女のための前世知識の上手な使い方",
+    "name_cn": "哥布林千金与转生贵族的幸福之路 为了未婚妻竭尽所能运用前世知识",
+    "type": "book",
+    "info": "2022-12-09 / 新天新地 / KADOKAWA / 340",
+    "url": "https://bangumi.tv/subject/406634",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/6e/eb/406634_065Ny.jpg",
+      "local_path": "thumbnails/406634.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 2,
+    "tags": [
+      "2022",
+      "轻小说",
+      "Web",
+      "角川"
+    ],
+    "comment": "看标题本以为是赛博无盐女或者黄月英结果是牛魔龙傲天宠妻文中间还一转万变不离其宗之倭人特有的校园霸凌. 甚至还是三视角一句废话说一万遍. 最后主旨落脚到\"要让女主角真正获得幸福就不得不改善她的外貌\" 一点上, 真给我看麻了. 感觉大脑被强碱.",
+    "date": "2023-12-16",
+    "date_raw": "2023-12-16",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=10#item_406634"
+  }
+}

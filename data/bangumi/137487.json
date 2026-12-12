@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 137487,
+  "subject": {
+    "name": "機動戦士クロスボーン・ガンダム ゴースト",
+    "name_cn": "机动战士海盗高达 Ghost",
+    "type": "book",
+    "info": "52话 /  2012-05-26 / 長谷川裕一 / 角川書店",
+    "url": "https://bangumi.tv/subject/137487",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/41/65/137487_HB5d0.jpg",
+      "local_path": "thumbnails/137487.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "长谷川裕一",
+      "2011",
+      "萝卜",
+      "高达",
+      "漫画"
+    ],
+    "comment": "确实是“完全长谷川式冒险传”, 光是看着就能让人心情高昂起来. 出彩的地方包括但不限于恋童癖长谷川对恋母情结光头的嘲讽, 三天治好了精神内耗的一般通过面包店老板, 次世代机娘哈罗, 长谷川对玛丽亚主义的解读和系列一贯的少年漫风格的足够优秀的剧情核心. 12卷量大管饱看起来属实是酣畅淋漓.//现在回头看商业长篇能画成这样长谷川你是真的牛逼…",
+    "date": "2022-11-25",
+    "date_raw": "2022-11-25",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=16#item_137487"
+  }
+}

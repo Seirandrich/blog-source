@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "subject_id": 165906,
+  "subject": {
+    "name": "Legacy of the Drow",
+    "name_cn": "血脉四部曲",
+    "type": "book",
+    "info": "1992 / R. A. Salvatore / Wizards of the Coast / 1088",
+    "url": "https://bangumi.tv/subject/165906",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/64/aa/165906_us.jpg",
+      "local_path": "thumbnails/165906.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "1992",
+      "轻小说"
+    ],
+    "comment": "续作水平的断崖式下跌. 让我们的英雄们退场吧, 换一拨没什么关系的人吧(也许像伊苏那样就挺好?); 中规中矩的大团圆结局也算是给所有官方中译本画了个比较句号的句号. 冲着暂时没给catti-brie的某种意义下的父嫁结局和第三卷的秘银厅之战写的不赖姑且给个及格分. 以及在写多视角行动的时候到关键场景(比如谁看着要翘辫子了)就切镜头大概算是一个很好用的手段?",
+    "date": "2023-10-16",
+    "date_raw": "2023-10-16",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=12#item_165906"
+  }
+}

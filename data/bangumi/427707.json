@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 427707,
+  "subject": {
+    "name": "衒学始終相談",
+    "name_cn": "衒学始终相谈",
+    "type": "book",
+    "info": "2023-03-31 / 三島芳治 / 白泉社",
+    "url": "https://bangumi.tv/subject/427707",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/25/27/427707_tdoST.jpg",
+      "local_path": "thumbnails/427707.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2023",
+      "raw",
+      "漫画"
+    ],
+    "comment": "像是老师推上的碎碎念(说好听点, 文字block)系列化的产物, 但是当我想到大学里真的有大量沟槽的税金米虫安插一个宏大的名目做着莫名其妙的研究的时候我就不能再给高半分了",
+    "date": "2024-07-10",
+    "date_raw": "2024-7-10",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=3#item_427707"
+  }
+}

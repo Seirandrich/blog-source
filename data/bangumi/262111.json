@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 262111,
+  "subject": {
+    "name": "なんでここに先生が!?",
+    "name_cn": "为什么老师会在这里！？",
+    "type": "anime",
+    "info": "13话 /  2019年4月7日 / 所俊克 / 蘇募ロウ『なんでここに先生が!?』（講談社「ヤングマガジン」連載） / たむらかずひこ",
+    "url": "https://bangumi.tv/subject/262111",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/ef/65/262111_Qczq5.jpg",
+      "local_path": "thumbnails/262111.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2019",
+      "Tear_Studio",
+      "漫画改",
+      "TV"
+    ],
+    "comment": "挺色的就",
+    "date": "2022-09-03",
+    "date_raw": "2022-9-3",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=9#item_262111"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 489114,
+  "subject": {
+    "name": "いいなりっ娘",
+    "name_cn": "",
+    "type": "book",
+    "info": "2024-07-19 / ビフィダス / 渋谷六花舎(発行)／星雲社(発売)",
+    "url": "https://bangumi.tv/subject/489114",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/77/ed/489114_FZ8KK.jpg",
+      "local_path": "thumbnails/489114.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "2022",
+      "NSFW",
+      "漫画"
+    ],
+    "comment": "真神，写条目那天就感觉神，今夜温故。bifidus老师难得的少文字量黄本，全程是男主角的视角和心理，对话几乎没有。女主角在第一卷的“いいなり”，第三卷的对外人的反抗（并非いいなり），焦灼不安（甚至对话都以符号表达），再到第五卷的身体相合与感情的互相确认（在床上的三格表情转身体的分镜画的太好），第六卷结尾男主角的条件反射——该说爱是最好的催情剂吗（“言听计从的原来是我也说不定”）。老师在表情和眼神上将画技发挥的淋漓尽致。毕竟女主角在少台词的情况下看起来就是比起语言更偏好于用身体传达感情的类型。彼此交换的眼神，视线外的嘴唇相碰与激烈忘我的性爱都是爱载体的侧面。男主角的感情发展是简单的，从玩笑般的性到第四本的混着肉欲的家人之爱到最后的深陷；无口的女主角是神秘的。她是无法被理解的埃尼格马，唯一的明确输出就是她的爱。但这已然足够。求你了再画一本吧我什么都会做的",
+    "date": "2024-08-29",
+    "date_raw": "2024-8-29",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=3#item_489114"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "subject_id": 9979,
+  "subject": {
+    "name": "機動警察パトレイバー the Movie",
+    "name_cn": "机动警察剧场版1 东京毁灭战",
+    "type": "anime",
+    "info": "1话 /  1989年7月15日 / 押井守 / ヘッドギア / 高田明美",
+    "url": "https://bangumi.tv/subject/9979",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/12/99/9979_BK8B4.jpg",
+      "local_path": "thumbnails/9979.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "Production.I.G",
+      "1989",
+      "押井守",
+      "剧场版",
+      "萝卜",
+      "川井宪次",
+      "伊藤和典",
+      "原创"
+    ],
+    "comment": "基调比93剧场版轻松太多, 鸭子彼时设想的高科技犯罪放在今日就是未来已来. 一些桥段稍嫌老套, 但足以引发情感共鸣——至少是会心一笑的程度. 小年轻的故事确实让人舒心, 而权力斗争也在明快的日常中戏谑地将官僚的丑态刻画的惟妙惟肖. 作为萝卜片也十分过瘾, 诸多处在浪漫与尴尬的一线间的镜头都倒向了前者. 虽然惯有的宗教隐喻仍然看不懂, 但对于一部笑点, 燃点和泪点都一应俱全的作品又有什么能指摘的呢?",
+    "date": "2022-10-28",
+    "date_raw": "2022-10-28",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=8#item_9979"
+  }
+}

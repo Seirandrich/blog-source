@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 39901,
+  "subject": {
+    "name": "アンブロークンアロー 戦闘妖精・雪風",
+    "name_cn": "",
+    "type": "book",
+    "info": "2009-07-23 / 神林長平 / 早川書房 / 328",
+    "url": "https://bangumi.tv/subject/39901",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/23/fd/39901_VlKEO.jpg",
+      "local_path": "thumbnails/39901.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "神林长平",
+      "轻小说",
+      "ハヤカワ文庫"
+    ],
+    "comment": "与初代时隔二十年的用NT系短篇凑成的一部长篇. 说NT系其实并不准确, 因为无非是神林笔下ghost与shell的异步和时空的错位营造的魔幻氛围罢了. 倒错的场域中深井以雪风的视角审视世界的同时司他“另一个大脑”的传感器一职带来的(人与机械的)主客的更迭也给读者以“感官不完备”的体验. 而本作中的飞机更多地是一个情感载体; 而不论飞机还是菲雅莉星, 本质上都是将(异质化的)人从社会中隔离的手段.",
+    "date": "2022-10-30",
+    "date_raw": "2022-10-30",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=16#item_39901"
+  }
+}

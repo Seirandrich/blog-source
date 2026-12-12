@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "subject_id": 493044,
+  "subject": {
+    "name": "ソード・ワールド２．０ノベル 堕女神ユリスの奇跡",
+    "name_cn": "",
+    "type": "book",
+    "info": "2011-06-18 / 北沢慶 / 富士見書房 / 286",
+    "url": "https://bangumi.tv/subject/493044",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/38/90/493044_2n6n7.jpg",
+      "local_path": "thumbnails/493044.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 4,
+    "tags": [
+      "2011",
+      "轻小说"
+    ],
+    "comment": "只有世界观和第一章有可取之处, 看完之后发现原来这就是大名鼎鼎的sword world世界观官方小说...暂且不论Salvatore在血脉四部曲之后的三十多本猴鸡狗猪尾续貂, 只能说感觉这剑世界大概很难跟遗忘国度或者开拓者扳手腕平起平坐了. 感觉世界观不如内海...多样性. 大概是透着一股jrpg模板的小家子气.",
+    "date": "2024-05-04",
+    "date_raw": "2024-5-4",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=5#item_493044"
+  }
+}

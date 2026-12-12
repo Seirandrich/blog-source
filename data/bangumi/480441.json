@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 480441,
+  "subject": {
+    "name": "ルックバック",
+    "name_cn": "蓦然回首",
+    "type": "anime",
+    "info": "1话 /  2024年6月28日 / 押山清高 / 藤本タツキ「ルックバック」（集英社ジャンプコミックス刊） / 押山清高",
+    "url": "https://bangumi.tv/subject/480441",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/fa/a8/480441_6o9oX.jpg",
+      "local_path": "thumbnails/480441.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "剧场版",
+      "藤本树",
+      "漫画改",
+      "2024",
+      "StudioDURIAN"
+    ],
+    "comment": "如果在anime movie里展现不出animation，身为动画监督的人生就要结束了吧。对了，大声播放音乐使用蒙太奇掩盖过去吧！原作固然如此但是否适合作为动画电影如此嘈杂地改编仍有待商榷，当然正如访谈里监督所说动感的地方还是存在的，譬如藤野吉列地跳跃的场景。btw在另一条世界线里女主角的房间里的海报是《穿越时空的少女》那个经典蓝色，不记得原作里是否如此了，但确实很符合主题。//京本第一印象性别一换完全就是恶宅gachi形象吧草，监督桑你说话好伤人（笑",
+    "date": "2024-10-26",
+    "date_raw": "2024-10-26",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=2#item_480441"
+  }
+}

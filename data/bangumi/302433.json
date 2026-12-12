@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 302433,
+  "subject": {
+    "name": "家出ギャルに生中出ししまくって、同棲性活始めました",
+    "name_cn": "",
+    "type": "book",
+    "info": "2020-05-29 / 鬼遍かっつぇ / ジーオーティー",
+    "url": "https://bangumi.tv/subject/302433",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/62/5e/302433_a6wcx.jpg",
+      "local_path": "thumbnails/302433.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "2020",
+      "NSFW",
+      "漫画"
+    ],
+    "comment": "片桐奈々瀬之故这两周都在找ギャル本看, 突然在几年前的老库里翻到了这个. 同人志版毫不意外地被高桥瘟删掉了, 好在商业单行本和同人志的版权归属是分开的, 还能方便地看到. 现在看来oniben老师确实是厉害到极, 生活感和情色感自然地重ねる, 如同男女主角的身体一般. 这种比现实略高出一点的写实感让人怀疑老师的性生活是不是有点稳定了. 以及最后那几面单行本加笔宣传漫画我非常喜欢, 定点拍摄, 蒙太奇与默片, 一切言语在身体的顺理成章下都变得冗余. 窗外的雨诉说着平凡的一日, 映出窗内纠缠在一起的慵懒, 疲累与满足并举的肢体. 每一个小单元的剧情都单薄而平淡, 就如看着肥皂剧的某对情侣所经历的日常, 而本作将这种日常感描绘的淋漓尽致.",
+    "date": "2024-03-08",
+    "date_raw": "2024-3-8",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=6#item_302433"
+  }
+}

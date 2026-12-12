@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "kind": "full_collections",
+  "method": "api_with_collection_html_date",
+  "started_at": "2026-12-12T20:28:08+08:00",
+  "username": "seiran",
+  "scope": {
+    "subject_types": [
+      "book",
+      "anime",
+      "music",
+      "game",
+      "real"
+    ],
+    "status": "done",
+    "visibility": "public",
+    "logs": false,
+    "indices": false
+  },
+  "metadata_complete": false,
+  "media_complete": false,
+  "stopped_at": "2026-12-12T20:30:39+08:00",
+  "error": "HTTP 502"
+}

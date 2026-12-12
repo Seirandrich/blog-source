@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 243428,
+  "subject": {
+    "name": "機動戦士ガンダムNT",
+    "name_cn": "机动战士高达NT",
+    "type": "anime",
+    "info": "1话 /  2018年11月30日 / 吉沢俊一 / 矢立肇、富野由悠季 / 金世俊",
+    "url": "https://bangumi.tv/subject/243428",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/1a/a6/243428_h9d6S.jpg",
+      "local_path": "thumbnails/243428.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 4,
+    "tags": [
+      "SUNRISE",
+      "2018",
+      "福井晴敏",
+      "萝卜",
+      "高达",
+      "剧场版",
+      "原创"
+    ],
+    "comment": "把男主也换成女的大概这网站上的评分会高不少吧. 我不知道拍这个意味不明的东西除了帮代哥卖NT的ABC装和菲尼克斯和新安洲stein之外还有什么意义, 文豪究竟想干啥? 一个半小时的模型广告也算是回归大机器人动画的初心了吧.",
+    "date": "2023-02-21",
+    "date_raw": "2023-2-21",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=4#item_243428"
+  }
+}

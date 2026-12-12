@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 423348,
+  "subject": {
+    "name": "エルフが現代にいたら",
+    "name_cn": "",
+    "type": "book",
+    "info": "2023-03-01 / 琴か / KADOKAWA / 128",
+    "url": "https://bangumi.tv/subject/423348",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/08/76/423348_EE09O.jpg",
+      "local_path": "thumbnails/423348.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 4,
+    "tags": [
+      "漫画",
+      "2023",
+      "raw"
+    ],
+    "comment": "全彩简笔画. 我还以为是什么elf在现代遭受文化冲击或者是悠然自得生活的故事呢, 原来还是老一套黑心公司加班族X神待elf吗...大失所望//如果我是一话一话在推上追完的话也许能多个一两分",
+    "date": "2024-02-09",
+    "date_raw": "2024-2-9",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=7#item_423348"
+  }
+}

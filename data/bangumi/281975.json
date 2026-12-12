@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 281975,
+  "subject": {
+    "name": "戦争は女の顔をしていない",
+    "name_cn": "战争中没有女人的面容",
+    "type": "book",
+    "info": "2020-01-27 / 小梅けいと / KADOKAWA",
+    "url": "https://bangumi.tv/subject/281975",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/b9/bd/281975_4Ec1J.jpg",
+      "local_path": "thumbnails/281975.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 10,
+    "tags": [
+      "小梅けいと",
+      "漫画",
+      "2019",
+      "非虚构作品",
+      "raw"
+    ],
+    "comment": "太久不看严肃题材作品后第一幕就被扑面而来的战争气味呛得缓不过气——遭到空袭的基辅孤儿院里的西班牙内战孑遗们自觉地开始挖战壕. 战争并非是仅限某一代人的事, Wars, wars never change. 小梅けいと的画风太适合这题材, 线条素朴干净, 就像老照片中的集体葬礼上的素白色的裹尸布.//罗斯母亲, 你沉默地怀抱所有苦难, 正如你用唇轻抚你所孕育的赤子的眼睑, 灰色的牛犊在你广袤的胸前长眠. 你既是母亲, 又是父亲. 他们说“你在这里!”, 于是马马耶夫与基辅便堆起了你的像. 他们说你是剑, 是盾, 说乱葬岗下的亡魂为你死去. 但我知道, 你是不合身的平角裤与剪断的齐腰长辫, 是雪地上匍匐的莫辛纳甘的枪口反光, 是铜管乐声中踟蹰的妇人脸上的每一道沟壑——就如你满身遍布的皱纹与疮痍无声地诉说. 你在我脚下, 在我身旁.",
+    "date": "2024-04-03",
+    "date_raw": "2024-4-3",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=5#item_281975"
+  }
+}

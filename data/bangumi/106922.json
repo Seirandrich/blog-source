@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 106922,
+  "subject": {
+    "name": "百億の昼と千億の夜",
+    "name_cn": "百亿昼千亿夜",
+    "type": "book",
+    "info": "20话 /  1977-11-20 / 萩尾望都 / 秋田書店→小学館",
+    "url": "https://bangumi.tv/subject/106922",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/af/ed/106922_7MIcx.jpg",
+      "local_path": "thumbnails/106922.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 3,
+    "tags": [
+      "萩尾望都",
+      "轻小说改",
+      "漫画",
+      "1992",
+      "raw"
+    ],
+    "comment": "序章可以, 终章可以, 中间真不好评价. 就像把马勒第二交响曲的234乐章抽出来换成了超便宜anisong一样. 一开始以为是什么新兴宗教宣传, 再往后开始查询作者精神状况, 后面实在是越看越难绷. 把几个物理名词当成设定报菜名很好玩吗? 以及这种让传说人物大乱斗是不是也得算开了诸如fate的一大堆东西的烂头了. 结尾确实很酷, 大概就像《再见木星》最后响起的《VOYAGER〜日付のない墓標》一样酷. 更显得中间那些B级片情节有多么廉价.",
+    "date": "2024-03-02",
+    "date_raw": "2024-3-2",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=6#item_106922"
+  }
+}

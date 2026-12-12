@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 100919,
+  "subject": {
+    "name": "イリヤの空、UFOの夏—オフィシャル・イラストレーションズ",
+    "name_cn": "",
+    "type": "book",
+    "info": "2005-10 / メディアワークス / 96页",
+    "url": "https://bangumi.tv/subject/100919",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/aa/8d/100919_OTs0S.jpg",
+      "local_path": "thumbnails/100919.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "画集",
+      "2005",
+      "轻小说",
+      "raw"
+    ],
+    "comment": "秋山老师的短篇写的太见笔力. 故事舞台的设计, 情感渲染, 场景/视角的切换还有他(引以为傲)的文字能力都足以扣动我的心弦. 伊里野的人物形象又深刻丰满了不少. 虽然我真的很讨厌EVA的TV, 但是在绝望的伊里野眼前出现的浅羽として最后的救命稻草想必是不亚于在极度压抑的玉玉小子眼前出现的渚薰的吧. 不过我点这个格子主要是想说我把小说汉化了——虽然没人问我, 而且以我的文字水平来翻译秋山老师的作品大概纯纯是糟践原作.",
+    "date": "2024-02-15",
+    "date_raw": "2024-2-15",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=7#item_100919"
+  }
+}

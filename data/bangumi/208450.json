@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 208450,
+  "subject": {
+    "name": "アホガール",
+    "name_cn": "笨女孩",
+    "type": "anime",
+    "info": "12话 /  2017年7月4日 / 玉木慎吾 / ヒロユキ（講談社「別冊少年マガジン」連載） / 石川雅一",
+    "url": "https://bangumi.tv/subject/208450",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/bf/83/208450_0l5MJ.jpg",
+      "local_path": "thumbnails/208450.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "TV",
+      "Diomedéa",
+      "2017",
+      "漫画改"
+    ],
+    "comment": "",
+    "date": "2025-03-25",
+    "date_raw": "2025-3-25",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect#item_208450"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 317048,
+  "subject": {
+    "name": "悪役令嬢の執事様   破滅フラグは俺が潰させていただきます",
+    "name_cn": "恶役大小姐的执事大人 破灭旗帜由我来摧毁",
+    "type": "book",
+    "info": "2020-04-03 / 緋色の雨 / KADOKAWA",
+    "url": "https://bangumi.tv/subject/317048",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/8e/42/317048_LxS6V.jpg",
+      "local_path": "thumbnails/317048.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 5,
+    "tags": [
+      "2020",
+      "轻小说",
+      "角川",
+      "Web",
+      "ドラゴンノベルス"
+    ],
+    "comment": "只娇不病的病娇现在也能算病娇了吗? 鉴定为都合主义龙傲天官场宠妻文. 要不是看在老早之前看过他漫画的份上分还能再低一点.",
+    "date": "2023-04-28",
+    "date_raw": "2023-4-28",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=13#item_317048"
+  }
+}

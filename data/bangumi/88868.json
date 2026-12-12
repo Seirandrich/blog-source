@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 88868,
+  "subject": {
+    "name": "ペルソナ5",
+    "name_cn": "女神异闻录5",
+    "type": "game",
+    "info": "2016年9月15日 / PS4、PS3 / RPG / アトラス",
+    "url": "https://bangumi.tv/subject/88868",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/57/cc/88868_wSSyP.jpg",
+      "local_path": "thumbnails/88868.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 10,
+    "tags": [
+      "ATLUS",
+      "2016",
+      "JRPG",
+      "PS4"
+    ],
+    "comment": "集天时地利的jrpg之巅, 任何17年之后的jrpg都要接受p5的审判.",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=4#item_88868"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 10459,
+  "subject": {
+    "name": "まよチキ！",
+    "name_cn": "迷茫管家与懦弱的我",
+    "type": "anime",
+    "info": "13话 /  2011年7月7日 / 川口敬一郎 / あさのハジメ（メディアファクトリー MF文庫J刊） / 川村幸祐",
+    "url": "https://bangumi.tv/subject/10459",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/03/da/10459_HH35c.jpg",
+      "local_path": "thumbnails/10459.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2011",
+      "TV",
+      "轻小说改",
+      "Feel."
+    ],
+    "comment": "",
+    "date": "2024-09-10",
+    "date_raw": "2024-9-10",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=2#item_10459"
+  }
+}

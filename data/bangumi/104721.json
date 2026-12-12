@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "subject_id": 104721,
+  "subject": {
+    "name": "BEATLESS - Give Me the Beat -",
+    "name_cn": "",
+    "type": "music",
+    "info": "2014-06-25",
+    "url": "https://bangumi.tv/subject/104721",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/08/a7/104721_lCtq7.jpg",
+      "local_path": "thumbnails/104721.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "OST",
+      "2014"
+    ],
+    "comment": "不懂edm//喜欢带爵士味道的Door<-byd怎么还有喘息采样的啊",
+    "date": "2023-12-28",
+    "date_raw": "2023-12-28",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/music/list/seiran/collect#item_104721"
+  }
+}

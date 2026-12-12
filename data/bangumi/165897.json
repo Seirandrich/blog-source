@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 165897,
+  "subject": {
+    "name": "Sojourn",
+    "name_cn": "旅居",
+    "type": "book",
+    "info": "1991-05 / R. A. Salvatore / Wizards of the Coast / 346",
+    "url": "https://bangumi.tv/subject/165897",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/15/22/165897_us.jpg",
+      "local_path": "thumbnails/165897.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "1991",
+      "轻小说",
+      "分卷"
+    ],
+    "comment": "很喜欢萨尔瓦多在这一卷里对于DND神系和信仰的诠释: 与其说是一种信仰, 不如说是一种生活方式(“我只信仰自己的内心”), 是一种当自己偏离自己认定的正途时的纠正的力量. “是卓尔精灵借着罗丝女神之名释放自己的本性恶还是因为信奉罗丝女神而堕入邪恶? 也许所有种族信奉的诸阵营众神本是同一存在的不同面貌.”",
+    "date": "2023-09-03",
+    "date_raw": "2023-9-3",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=12#item_165897"
+  }
+}

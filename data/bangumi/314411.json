@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 314411,
+  "subject": {
+    "name": "乙女ゲーのモブですらないんだが",
+    "name_cn": "",
+    "type": "book",
+    "info": "2020-08-20 / 玉露 / TOブックス",
+    "url": "https://bangumi.tv/subject/314411",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/fb/4e/314411_7Q5ae.jpg",
+      "local_path": "thumbnails/314411.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2020",
+      "WEB",
+      "轻小说"
+    ],
+    "comment": "三观相当正的上级国民们的无所事事的被爱着的日常这种题材的作品居然能够被我完整读完，这一点就足以让我打出7点了——话虽这么说一看女装家教都只打了6，那还是为了一致性纠一下偏吧。很有趣的一点是这小说估计是写好大纲之后再动笔的，草蛇灰线贯穿整本书。结局多少也有点“在平凡日常中积累的事物都会果报”的意思，感觉不错。题外话是为什么我会提到女装家教呢，因为在结局之前给所有配角配对的行为太野村大妈了（笑",
+    "date": "2024-09-10",
+    "date_raw": "2024-9-10",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=2#item_314411"
+  }
+}

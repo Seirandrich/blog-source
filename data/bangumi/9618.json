@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 9618,
+  "subject": {
+    "name": "星界の戦旗II",
+    "name_cn": "星界的战旗II",
+    "type": "anime",
+    "info": "10话 /  2001年7月11日 / 長岡康史 / 森岡浩之（ハヤカワ文庫刊） / 渡部圭祐",
+    "url": "https://bangumi.tv/subject/9618",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/fd/34/9618_WeGkL.jpg",
+      "local_path": "thumbnails/9618.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "轻小说改",
+      "川澄綾子",
+      "2001",
+      "TV"
+    ],
+    "comment": "文戏, 真空球形鸡政治戏为主, 但是本质boy meets girl. 最后男主在撤军之后洞穴里求生, 怀疑作者多少受了点所罗门群岛上最后的太君的故事的影响. 以及在相会的时候是不是特别喜欢切机位给倒影. 另一个值得吐槽的点是各种动画片的生造语言听起来都非常诘屈聱牙而且有点像日语换单词的感觉. 我寻思画个魔法阵都能请技术指导能不能语言生造这块上点心.",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=12#item_9618"
+  }
+}

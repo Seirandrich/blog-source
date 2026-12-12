@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 79229,
+  "subject": {
+    "name": "魔弾の王と戦姫",
+    "name_cn": "魔弹之王与战姫",
+    "type": "anime",
+    "info": "13话 /  2014年10月4日 / 佐藤竜雄 / 川口士（MF文庫J「魔弾の王と戦姫」 / 株式会社KADOKAWA メディアファクトリー刊） / 椛島洋介",
+    "url": "https://bangumi.tv/subject/79229",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/8f/00/79229_FyOph.jpg",
+      "local_path": "thumbnails/79229.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "轻小说改",
+      "户松遥",
+      "2014",
+      "横山克",
+      "TV"
+    ],
+    "comment": "拼胶用的背景片之一.\r\n\r\n强势白毛女主很符合我性癖, 后面几集剧情走向诡异不过这也就是厕纸文学的常见操作. \r\n\r\n其实是意外听了ost之后去补原作的, 横山克杀疯了.",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=11#item_79229"
+  }
+}

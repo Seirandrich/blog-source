@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 324708,
+  "subject": {
+    "name": "主人公じゃない！",
+    "name_cn": "主人公竟然不是我！",
+    "type": "book",
+    "info": "2020-12-04 / ウスバー / KADOKAWA",
+    "url": "https://bangumi.tv/subject/324708",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/e8/f9/324708_006Sb.jpg",
+      "local_path": "thumbnails/324708.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "2020",
+      "KADOKAWA",
+      "轻小说",
+      "WEB"
+    ],
+    "comment": "比起更偏误R解P系G的新作而言还是玩弄各种A里C技T和叙诡的这一部更得我心啊. 不是纯度极高的游戏废人想必肯定是写不出这种东西的. 太有趣了, 不亚于猫耳猫程度的有趣. 害我三个晚上睡眠不好的罪魁祸首就在这里了.//看了眼narou看到上次更新是2023.4.7还以为现在是2023年, 更无知转生的时候也别忘了前作啊可恶. 看这进度还是丢进读过里吧.",
+    "date": "2024-04-26",
+    "date_raw": "2024-4-26",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=5#item_324708"
+  }
+}

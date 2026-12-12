@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 146598,
+  "subject": {
+    "name": "十三機兵防衛圏",
+    "name_cn": "十三机兵防卫圈",
+    "type": "game",
+    "info": "2019年11月28日 / PS4、Nintendo Switch / AVG (戏剧冒险游戏, ドラマチックアドベンチャー） / ヴァニラウェア",
+    "url": "https://bangumi.tv/subject/146598",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/8a/54/146598_0sSje.jpg",
+      "local_path": "thumbnails/146598.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "PS4",
+      "ADV",
+      "2019",
+      "Vanillaware",
+      "SLG"
+    ],
+    "comment": "讲讲缺点.\r\n\r\n廉价的工业电子配乐和有些地方土到没边的剧情(五百里线, 五百里线和五百里线). 就这么致敬MIB? 也太low了点. 还有那像是便宜特摄片出来的召唤萝卜音乐算什么啊?",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=4#item_146598"
+  }
+}

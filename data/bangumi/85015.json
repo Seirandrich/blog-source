@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 85015,
+  "subject": {
+    "name": "ルート225",
+    "name_cn": "Route 225迷失世界",
+    "type": "book",
+    "info": "2008-04-23 / 講談社、長鴻出版社 / 284",
+    "url": "https://bangumi.tv/subject/85015",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/4e/0f/85015_jp.jpg",
+      "local_path": "thumbnails/85015.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "raw",
+      "漫画",
+      "2008"
+    ],
+    "comment": "看得我好乏...也许有缘看看别的载体的作品吧",
+    "date": "2024-06-08",
+    "date_raw": "2024-6-8",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=4#item_85015"
+  }
+}

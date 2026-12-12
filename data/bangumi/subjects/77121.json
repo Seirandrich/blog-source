@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "entity_type": "subject",
+  "entity_id": 77121,
+  "name": "WORLD END ECONOMiCA Episode.1",
+  "name_cn": "月界金融末世录 第一章",
+  "info": "人類が月への移民に成功し、十余年が経過した世界。 \r\n月で生まれ月で育った少年・ハルは、己の夢の実現に向けた資金を手に入れるため、百年前から変わらず人の思惑が渦巻く場所、株式市場に挑む！ \r\n",
+  "infobox": [
+    {
+      "key": "中文名",
+      "value": "月界金融末世录 第一章"
+    },
+    {
+      "key": "别名",
+      "value": [
+        {
+          "v": "世界经济崩溃 第一章"
+        }
+      ]
+    },
+    {
+      "key": "平台",
+      "value": [
+        {
+          "v": "Nintendo Switch"
+        },
+        {
+          "v": "PS4"
+        },
+        {
+          "v": "PC"
+        }
+      ]
+    },
+    {
+      "key": "游戏类型",
+      "value": "ADV"
+    },
+    {
+      "key": "游玩人数",
+      "value": "单人"
+    },
+    {
+      "key": "发行日期",
+      "value": "2011-08-13"
+    },
+    {
+      "key": "开发",
+      "value": "Spicy Tails"
+    },
+    {
+      "key": "剧本",
+      "value": "支倉凍砂"
+    },
+    {
+      "key": "链接",
+      "value": [
+        {
+          "k": "ErogameScape",
+          "v": "https://erogamescape.org/~ap2/ero/toukei_kaiseki/game.php?game=15960"
+        },
+        {
+          "k": "Steam",
+          "v": "https://store.steampowered.com/app/269250/"
+        }
+      ]
+    },
+    {
+      "key": "原画",
+      "value": "上月一式"
+    },
+    {
+      "key": "音乐",
+      "value": "松本文紀(szak)、ふゆ(-PF AUDIO-)"
+    }
+  ],
+  "cover": {
+    "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/fd/1c/77121_3hhw7.jpg",
+    "local_path": "../thumbnails/subject-77121.jpg"
+  },
+  "source": {
+    "method": "bangumi_api_v0",
+    "url": "https://api.bgm.tv/v0/subjects/77121",
+    "catalog_ids": []
+  },
+  "subject_type": "game"
+}

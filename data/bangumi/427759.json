@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 427759,
+  "subject": {
+    "name": "機動戦士Ｖガンダムより　千住明　交響組曲第二番\"THOUSAND NESTS\"",
+    "name_cn": "来自机动战士V高达 千住明 第二交响组曲 “Thousand Nests”",
+    "type": "music",
+    "info": "1994-3-5",
+    "url": "https://bangumi.tv/subject/427759",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/9d/a8/427759_St7W9.jpg",
+      "local_path": "thumbnails/427759.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "1994",
+      "高达",
+      "千住明"
+    ],
+    "comment": "已购. 很耐听的symphonic suits. 配乐风格和V本篇的印象非常搭(不如说V在我心中的高地位很大一部分因素来自配乐). 封面设计角木肇给我看乐了, 卡老师属实堇业先锋. 感觉一些方面很马勒和肖, 譬如配器和一些主题.",
+    "date": "2023-04-04",
+    "date_raw": "2023-4-4",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/music/list/seiran/collect#item_427759"
+  }
+}

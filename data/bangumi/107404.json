@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 107404,
+  "subject": {
+    "name": "蒼き鋼のアルペジオ (09)",
+    "name_cn": "",
+    "type": "book",
+    "info": "2014-06-30 / Ark Performance / 少年画報社 / 188",
+    "url": "https://bangumi.tv/subject/107404",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/7b/d3/107404_jp.jpg",
+      "local_path": "thumbnails/107404.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2014",
+      "漫画",
+      "分卷",
+      "raw"
+    ],
+    "comment": "10年前发售的二手漫画还附带首发特典, 骏河屋伟大无需多言//p.7左下角伊欧娜表情可爱, 以及这万年二位代理的衣服整笑我了//pp.81-82 “ネーミングセンス以外完璧すぎる”不会真有人给小孩用战舰的名字起名吧你说是吧苍龙兰利明日香小姐? 霧乃和青木也太直白了点//p.86 伊欧娜模仿秀可爱//pp.136から402の常服うおおおとp.154 制服着いたタカオ 这一段废旧列车场景也画的很有味道//pp.161-162 やっと現れたわ、あのイオナの一人ぼっち奥さんらしい素振り。//p.169 高雄鞋箱草",
+    "date": "2024-01-31",
+    "date_raw": "2024-1-31",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=7#item_107404"
+  }
+}

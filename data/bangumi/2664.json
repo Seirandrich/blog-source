@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 2664,
+  "subject": {
+    "name": "機動戦士ガンダム 第08MS小隊",
+    "name_cn": "机动战士高达 第08MS小队",
+    "type": "anime",
+    "info": "11话 /  1996年1月25日 / 神田武幸(1-5)、飯田馬之介(6-11) / 矢立肇、富野由悠季 / 川元利浩",
+    "url": "https://bangumi.tv/subject/2664",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/da/aa/2664_S3lsS.jpg",
+      "local_path": "thumbnails/2664.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "1996",
+      "田中公平",
+      "SUNRISE",
+      "萝卜",
+      "原创",
+      "高达",
+      "OVA"
+    ],
+    "comment": "有些事情要付出代价/不惜一切代价的胜利/谁的胸膛我也不想践踏/我想和你待在一起/只想和你待在一起/但天上的星星正唤我上路.",
+    "date": "2022-10-03",
+    "date_raw": "2022-10-3",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=9#item_2664"
+  }
+}

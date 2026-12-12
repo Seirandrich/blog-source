@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 323888,
+  "subject": {
+    "name": "中国幻想選",
+    "name_cn": "中国幻想选",
+    "type": "book",
+    "info": "2021-06-16 / 鮫島圓 / 双葉社",
+    "url": "https://bangumi.tv/subject/323888",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c6/16/323888_FYguY.jpg",
+      "local_path": "thumbnails/323888.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2020",
+      "漫画",
+      "轻小说改",
+      "raw"
+    ],
+    "comment": "不管是书生配狐妖还是女鬼放产假都是老祖宗的智慧啊——此事在太平广记/阅微草堂笔记/聊斋志异/etc.上亦有记载.←不过好像也没引聊斋, 改个药僧出来也确实有碍观瞻了, 笑. 竜王の娘篇就跟作者在后记说的一样, 直球boy meets girl不错. 他引的好几本书我都没听说过, 不禁好奇这些都有日译本吗, 没有的话就不得不称赞作者的中国通程度了. 优质文化输出be like.//母大虫篇: 你画人像辣妹//看完眉间尺篇之后又去翻了一遍故事新编里的铸剑.",
+    "date": "2024-06-05",
+    "date_raw": "2024-6-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=4#item_323888"
+  }
+}

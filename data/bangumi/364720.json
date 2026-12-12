@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "subject_id": 364720,
+  "subject": {
+    "name": "廻逢のケモノ",
+    "name_cn": "回逢的人外神",
+    "type": "book",
+    "info": "2021-09-30 / 日吉ハナ / ジーオーティー / 266",
+    "url": "https://bangumi.tv/subject/364720",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/f2/b2/364720_0dOTo.jpg",
+      "local_path": "thumbnails/364720.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "2021",
+      "漫画"
+    ],
+    "comment": "故きを温ね新しき知る",
+    "date": "2023-12-14",
+    "date_raw": "2023-12-14",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=10#item_364720"
+  }
+}

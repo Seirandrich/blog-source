@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 3170,
+  "subject": {
+    "name": "マクロス ゼロ",
+    "name_cn": "超时空要塞 ZERO",
+    "type": "anime",
+    "info": "5话 /  2002年12月21日 / 河森正治 / 河森正治 / 齋藤卓也",
+    "url": "https://bangumi.tv/subject/3170",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/73/e5/3170_n69W4.jpg",
+      "local_path": "thumbnails/3170.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2002",
+      "OVA",
+      "河森正治",
+      "萝卜",
+      "原创",
+      "板野一郎"
+    ],
+    "comment": "呃, 剧情很尴尬很好莱坞的系列前传. \r\n\r\n但是空战是真的太惊艳了, 很难相信这是02年的作品.",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=12#item_3170"
+  }
+}

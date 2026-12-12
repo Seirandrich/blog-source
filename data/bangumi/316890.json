@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 316890,
+  "subject": {
+    "name": "記憶陵辱",
+    "name_cn": "",
+    "type": "book",
+    "info": "8话 /  2020-09-04 / アシオミマサト / ティーアイネット",
+    "url": "https://bangumi.tv/subject/316890",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/d1/67/316890_2et1R.jpg",
+      "local_path": "thumbnails/316890.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "2020",
+      "NSFW",
+      "漫画"
+    ],
+    "comment": "温故. 在暗面下以代替法律的私刑审判将有恩者报恩, 有怨者报怨, 以牙还牙以眼还眼, 想必复仇的系谱不仅可以追溯到基督山伯爵, 更应上溯到汉莫拉比法典.",
+    "date": "2024-08-09",
+    "date_raw": "2024-8-9",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=3#item_316890"
+  }
+}

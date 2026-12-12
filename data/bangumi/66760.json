@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 66760,
+  "subject": {
+    "name": "乙女理論とその周辺 -École de Paris-",
+    "name_cn": "少女理论及其周边 -巴黎学院篇-",
+    "type": "game",
+    "info": "2013年7月26日 / PC、PS Vita / 恋爱ADV / Navel",
+    "url": "https://bangumi.tv/subject/66760",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/17/75/66760_Zz9v3.jpg",
+      "local_path": "thumbnails/66760.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2013",
+      "PC",
+      "ADV"
+    ],
+    "comment": "",
+    "date": "2024-01-12",
+    "date_raw": "2024-1-12",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect#item_66760"
+  }
+}

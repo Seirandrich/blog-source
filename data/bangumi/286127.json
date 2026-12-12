@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 286127,
+  "subject": {
+    "name": "劇場版 Gのレコンギスタ Ⅴ 死線を越えて",
+    "name_cn": "剧场版 高达Reconguista in G Ⅴ 越过死线",
+    "type": "anime",
+    "info": "1话 /  2022年8月5日 / 矢立肇、富野由悠季 / 吉田健一",
+    "url": "https://bangumi.tv/subject/286127",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c0/87/286127_g8n8n.jpg",
+      "local_path": "thumbnails/286127.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 10,
+    "tags": [
+      "SUNRISE",
+      "剧场版",
+      "富野由悠季",
+      "高达",
+      "2022",
+      "萝卜",
+      "原创"
+    ],
+    "comment": "43年富野系高达创作经历全部凝缩于此了. 绝大多数想写的都伴着《夜明けよ、来い》大気圏突入的Gセルフ而烟消云散了, 在ベルリ的レコンギスタ前语言是无力的. 我愿把整个故事概括为レギルド世紀所需要的一次巡礼. 锈蚀的齿轮重新开始转动, 世界将拥抱群星, 一如失落的往日年华. 就让我出于私心把分给满吧. 剧场版比之TV值得称道的是ベルリ的人际关系处理——家族になろう! 以及光头不愧是对青梅最温柔的人(",
+    "date": "2023-04-20",
+    "date_raw": "2023-4-20",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=4#item_286127"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 294850,
+  "subject": {
+    "name": "やみつきフェロモン",
+    "name_cn": "性爱上瘾费洛蒙中毒",
+    "type": "book",
+    "info": "8话 /  2019-11-25 / ヘリを / ジーオーティー",
+    "url": "https://bangumi.tv/subject/294850",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/bc/0d/294850_ueEXN.jpg",
+      "local_path": "thumbnails/294850.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "ヘリを",
+      "NSFW",
+      "2019",
+      "漫画"
+    ],
+    "comment": "",
+    "date": "2022-11-12",
+    "date_raw": "2022-11-12",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=16#item_294850"
+  }
+}

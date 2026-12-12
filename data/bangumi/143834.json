@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 143834,
+  "subject": {
+    "name": "オトメ＊ドメイン",
+    "name_cn": "少女＊领域",
+    "type": "game",
+    "info": "2016年6月24日 / PC / ADV / ぱれっとクオリア",
+    "url": "https://bangumi.tv/subject/143834",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/51/88/143834_Z4lFd.jpg",
+      "local_path": "thumbnails/143834.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "PC",
+      "ADV",
+      "2016"
+    ],
+    "comment": "",
+    "date": "2024-01-12",
+    "date_raw": "2024-1-12",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=2#item_143834"
+  }
+}

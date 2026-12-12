@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "subject_id": 225022,
+  "subject": {
+    "name": "宇宙戦艦ティラミス",
+    "name_cn": "宇宙战舰提拉米斯",
+    "type": "anime",
+    "info": "13话 /  2018年4月2日 / 博史池畠 / 宮川サトシ、伊藤亰（新潮社「くらげバンチ」連載） / 横山愛",
+    "url": "https://bangumi.tv/subject/225022",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/94/21/225022_UWYZz.jpg",
+      "local_path": "thumbnails/225022.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "GONZO",
+      "漫画改",
+      "TV",
+      "2018",
+      "石川界人",
+      "樱井孝宏",
+      "博史池畠",
+      "萝卜"
+    ],
+    "comment": "不觉得这很酷吗? 作为一个萝卜厨我觉得这太酷了, 很符合我对现代萝卜片的想象, 三俗整蛊并混着各式各样的名场面. btw粉毛巨乳远藤绫, 很难不考)",
+    "date": "2022-09-04",
+    "date_raw": "2022-9-4",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=9#item_225022"
+  }
+}

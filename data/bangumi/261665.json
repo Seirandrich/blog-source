@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 261665,
+  "subject": {
+    "name": "やがて恋するヴィヴィ・レイン (7)",
+    "name_cn": "",
+    "type": "book",
+    "info": "2018-09-19 / 犬村小六 / 小学館 / 371",
+    "url": "https://bangumi.tv/subject/261665",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/79/9e/261665_tYxHJ.jpg",
+      "local_path": "thumbnails/261665.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2018",
+      "轻小说",
+      "ガガガ文庫",
+      "分卷"
+    ],
+    "comment": "廉价的格里菲斯青少版replica罢了, 虽然那位卖屁股的男同本尊我也非常讨厌就是.//自我感动又是自我感动, 无比热衷精神论, 这亦是一种民族性哈哈. 犹记311给震区捐...千纸鹤的往事.//哈哈, 少子化. 记得bookmeter上有人锐评《赡养上帝》太现实主义.//简直就像格里菲斯对格斯说我爱你一样, 开什么玩笑要吐了//灵活米线, 我给国内prolet开了不可接触者公民权, 行; 别人轨道轰炸开了无限制, 不行. 如果这是一个人在星海共同体提出的两条议案那没问题, 但是好像是真心话. 鬼子的虚伪淋漓尽致了.//结局太好猜到让人不愿多置一辞的地步...",
+    "date": "2024-01-12",
+    "date_raw": "2024-1-12",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=8#item_261665"
+  }
+}

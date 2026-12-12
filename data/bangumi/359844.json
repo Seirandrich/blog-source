@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 359844,
+  "subject": {
+    "name": "蒼き鋼のアルペジオ (22)",
+    "name_cn": "",
+    "type": "book",
+    "info": "2021-12-27 / ArkPerformance / 少年画報社 / 164",
+    "url": "https://bangumi.tv/subject/359844",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/99/ec/359844_Ps4m1.jpg",
+      "local_path": "thumbnails/359844.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2022",
+      "漫画",
+      "分卷",
+      "raw"
+    ],
+    "comment": "你尽力掺一些21年版本的模因的样子实在是気の毒そう. 商业长篇的原罪了.//an extra#4 合体合出SDF-1 幽默",
+    "date": "2024-02-04",
+    "date_raw": "2024-2-4",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=7#item_359844"
+  }
+}

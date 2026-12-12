@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 98286,
+  "subject": {
+    "name": "六畳間の侵略者!?",
+    "name_cn": "三坪房间的侵略者!?",
+    "type": "anime",
+    "info": "12话 /  2014年7月11日 / 大沼心 / 健速 (HJ文庫／ホビージャパン) / 古川英樹",
+    "url": "https://bangumi.tv/subject/98286",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/73/b1/98286_Fbe65.jpg",
+      "local_path": "thumbnails/98286.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2014",
+      "轻小说改",
+      "TV",
+      "SILVERLINK."
+    ],
+    "comment": "",
+    "date": "2025-03-16",
+    "date_raw": "2025-3-16",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=2#item_98286"
+  }
+}

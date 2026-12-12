@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 500386,
+  "subject": {
+    "name": "메인 히로인들이 나를 죽이려 한다",
+    "name_cn": "女主角们想试着杀死我",
+    "type": "book",
+    "info": "455话 /  김마모",
+    "url": "https://bangumi.tv/subject/500386",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/aa/9c/500386_88mDw.jpg",
+      "local_path": "thumbnails/500386.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 5,
+    "tags": [
+      "轻小说",
+      "高丽",
+      "2021",
+      "WEB"
+    ],
+    "comment": "pf: wotr御衡者道途结局之后选择保留队友记忆be like; 或者说超级加倍版《我的死亡flag如滔滔江水》. 也许最令人不满的一点是居然是系统流? 逼格好低. 虽然这一作的系统也不同于常规的系统, 更像是给个弑神的楔子. 所以也没那么令人恼火. //前期卖点靠点子，后期靠女主包饺子。令人恼火的熟悉感啊。//也看了不少棒厕了，感觉对于那些有一定实力的作者而言，系统和穿越者的设定大概是为了快进掉平淡的过渡剧情（比如主人公的情报获取，作为Oracle性质的存在）以不影响付费订阅量吧...但是这本真的只能说元神第一定律，沾点meta的必然沾点烂。用这种东西试图和追更者建立情感连接，掩盖Web作者的黔驴技穷，只能说是相当Web的操作了...",
+    "date": "2025-04-05",
+    "date_raw": "2025-4-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect#item_500386"
+  }
+}

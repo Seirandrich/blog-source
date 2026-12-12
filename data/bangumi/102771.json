@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "subject_id": 102771,
+  "subject": {
+    "name": "惑星9の休日",
+    "name_cn": "行星9的假日",
+    "type": "book",
+    "info": "8话 /  2013-08-12 / 町田洋 / 祥伝社 / 175",
+    "url": "https://bangumi.tv/subject/102771",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/0b/4a/102771_uUB4b.jpg",
+      "local_path": "thumbnails/102771.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2013",
+      "漫画"
+    ],
+    "comment": "雰囲気を感じできるの短編ライトSF要素を持つ漫画集。人々出逢いの物語を叙するために漫画を作られた。絵は落書きらしいだ。",
+    "date": "2023-12-17",
+    "date_raw": "2023-12-17",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=10#item_102771"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 23438,
+  "subject": {
+    "name": "雷轟",
+    "name_cn": "雷轰",
+    "type": "book",
+    "info": "2006-03-31 / エンターブレイン / 279",
+    "url": "https://bangumi.tv/subject/23438",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/15/d8/23438_LSziS.jpg",
+      "local_path": "thumbnails/23438.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "押井守",
+      "轻小说",
+      "2006",
+      "エンターブレイン"
+    ],
+    "comment": "日本战狼意淫与鸭式反战败, \"战胜国意味着对战后国际秩序责任的承担, 而作为战败国的日本已经放弃了思考其中的意义\".//突然意识到念经念得好在业界是多么难能可贵的一件事(谢谢你犬村小六), 本质上是对日本国家所谓\"正常化\"的诉求——当然也自然地处在安保斗争的延长线上. 70s的中登还是太没见地, 还得是50s的老登来!",
+    "date": "2024-01-12",
+    "date_raw": "2024-1-12",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=8#item_23438"
+  }
+}

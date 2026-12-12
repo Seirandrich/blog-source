@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bangumi reference entity v1",
+  "description": "Explicit keys or catalog references, not subject collections. Catalog IDs may be empty; directory comments live in Markdown.",
+  "type": "object",
+  "required": ["schema_version", "entity_type", "entity_id", "name", "name_cn", "info", "infobox", "cover", "source"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "entity_type": { "type": "string", "enum": ["subject", "character", "person"] },
+    "entity_id": { "type": "integer", "minimum": 1, "maximum": 9007199254740991 },
+    "subject_type": { "type": "string", "enum": ["book", "anime", "music", "game", "real"], "description": "Required only for subject reference records; forbidden on characters/persons by the cross-field validator." },
+    "name": { "type": "string", "minLength": 1 },
+    "name_cn": { "type": "string" },
+    "info": { "type": "string" },
+    "infobox": { "type": "array", "items": { "type": "object" } },
+    "cover": {
+      "type": "object", "required": ["source_url", "local_path"], "additionalProperties": false,
+      "properties": {
+        "source_url": { "type": ["string", "null"], "format": "uri" },
+        "local_path": { "type": ["string", "null"], "pattern": "^\\.\\./thumbnails/(subject|character|person)-[1-9][0-9]*\\.(jpg|jpeg|png|webp|gif|avif)$" }
+      }
+    },
+    "source": {
+      "type": "object", "required": ["method", "url", "catalog_ids"], "additionalProperties": false,
+      "properties": {
+        "method": { "type": "string", "const": "bangumi_api_v0" },
+        "url": { "type": "string", "format": "uri" },
+        "catalog_ids": { "type": "array", "uniqueItems": true, "items": { "type": "integer", "minimum": 1 } }
+      }
+    }
+  }
+}

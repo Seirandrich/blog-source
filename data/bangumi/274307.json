@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 274307,
+  "subject": {
+    "name": "日本へようこそエルフさん。",
+    "name_cn": "欢迎来到日本，精灵小姐。",
+    "type": "book",
+    "info": "2019-05-27 / 青乃下 / ホビージャパン",
+    "url": "https://bangumi.tv/subject/274307",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/3f/a0/274307_I8A12.jpg",
+      "local_path": "thumbnails/274307.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "2018",
+      "轻小说改",
+      "青乃下",
+      "漫画",
+      "raw"
+    ],
+    "comment": "为什么我没有elf小女友, 这个世界一定是哪里出了点问题//原作者得给漫画作者青乃下老师磕10个头不止, 从我接触这部作品以来我就不觉得我该去看原作, 否则在时间线里面就会多出一个愤怒的5-分作品. 罢了, 再出新作我继续掏钱. callese y tome mi dinero.//异世界部分越看越无聊, 有很强的直接跳过的冲动...//Vol.7 pp.126-128 最不患寡的一集//Vol.8 半精灵开卡免疫精神控制魔法效应是吧//Vol.9 鞠姐一鱼两吃",
+    "date": "2024-02-19",
+    "date_raw": "2024-2-19",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=7#item_274307"
+  }
+}

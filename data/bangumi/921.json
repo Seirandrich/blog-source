@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 921,
+  "subject": {
+    "name": "LAST EXILE",
+    "name_cn": "最终流放",
+    "type": "anime",
+    "info": "26话 /  2003年4月7日 / 千明孝一 / GONZO / 堀内修、ムラオミノル、田中雄一",
+    "url": "https://bangumi.tv/subject/921",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/43/0c/921_QHfnb.jpg",
+      "local_path": "thumbnails/921.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "2003",
+      "村田莲尔",
+      "蒸汽朋克",
+      "斎藤千和",
+      "原创",
+      "GONZO",
+      "TV"
+    ],
+    "comment": "蒸汽朋克+多炮塔神教+晶体管科技+青梅竹马+管弦乐配乐+好故事+正确的三观, 能看到这样的作品实属是难得. “反映了最广大的日本劳动人民对于和平发展, 改造自然, 探索世界的朴素向往.”",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=12#item_921"
+  }
+}

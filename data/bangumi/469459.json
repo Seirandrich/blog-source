@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 469459,
+  "subject": {
+    "name": "やる気なし英雄譚",
+    "name_cn": "无气力英雄谭",
+    "type": "book",
+    "info": "2014-06-24 / 津田彷徨 / KADOKAWA",
+    "url": "https://bangumi.tv/subject/469459",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/4d/3f/469459_NP82d.jpg",
+      "local_path": "thumbnails/469459.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 5,
+    "tags": [
+      "轻小说",
+      "2014",
+      "Web",
+      "角川"
+    ],
+    "comment": "第一巻を読んだ。「主人公はゆっくり役」という内容の戦記。古臭い設定があり、例えば乱暴なお姫様と主人公の昔の勝ち気な相手。もっとも、主人公はチートすぎ。これは無理だ。",
+    "date": "2023-12-09",
+    "date_raw": "2023-12-9",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=10#item_469459"
+  }
+}

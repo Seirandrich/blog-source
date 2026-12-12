@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 177692,
+  "subject": {
+    "name": "WORLD END ECONOMiCA III",
+    "name_cn": "",
+    "type": "book",
+    "info": "2015-07-10 / 支倉凍砂 / KADOKAWA/アスキー・メディアワークス / 808",
+    "url": "https://bangumi.tv/subject/177692",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c2/5f/177692_jp.jpg",
+      "local_path": "thumbnails/177692.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "轻小说",
+      "分卷",
+      "2015",
+      "電撃文庫"
+    ],
+    "comment": "欠有形的大手了//“牛顿市的一座大楼可以买下整个纽约”, 酝酿了三部的泡沫不破我不能认可//読む体験はまだ軽すぎ、残念。//眠られない大晦日の夜の残夢にヘロインを夢を見た。格付けを少し上がろう。//笑点解析: 格付け一词尤常用于指代债券信用评级.//我缺的胡佛屋这块谁给我补上啊//硅谷银行清算并感, 这下知道有形大手的好了?←指由官僚判断偿还对象的重要性, 而亚洲储户存款被选择性勾销.//只能说剧情很好猜, 支仓冻砂没想藏包袱大概. 给读者足够多的信息以推论剧情发展大概也是经设计的阅读体验的一部分.//究极内线, 亦是一种世界系——ファイナンスマーケットという錬金術のお陰で. この展開は原作のジャンルを思った…//“我从来没活着, 可能只是动着”@环氧乙烷//主角的童年在第一卷终结, 月面的童年—安资斯坦(反)乌托邦—也该被画上句号了. 结构工整.",
+    "date": "2024-01-01",
+    "date_raw": "2024-1-1",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=9#item_177692"
+  }
+}

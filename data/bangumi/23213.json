@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "subject_id": 23213,
+  "subject": {
+    "name": "真ゲッターロボ 世界最後の日",
+    "name_cn": "真盖塔 世界最后之日",
+    "type": "anime",
+    "info": "13话 /  1998年8月25日 / 今川泰宏(1-3)、川越淳(4-13) / 永井豪、石川賢 / 羽山賢二",
+    "url": "https://bangumi.tv/subject/23213",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/54/9c/23213_zZuh0.jpg",
+      "local_path": "thumbnails/23213.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "OVA",
+      "萝卜",
+      "永井豪",
+      "1998",
+      "BrainsBase",
+      "今川泰宏",
+      "川越淳",
+      "漫画改"
+    ],
+    "comment": "一开始: 什么抽象b级片; 现在: 熱くなれ夢みる彼方へ, Change——Getter——One——这才是男子汉该看的动画!//虽然有不少地方没看明白(我承认我不该边拼胶边看), 但是结局很浪漫, 而且曲子我很喜欢. 有机会二刷.//以后超级系机器人还是优先在机战里面去认识吧.",
+    "date": "2023-01-24",
+    "date_raw": "2023-1-24",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=6#item_23213"
+  }
+}

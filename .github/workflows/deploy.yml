@@ -1,0 +1,50 @@
+name: Build and deploy blog
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: blog-pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Install pinned tools
+        run: make setup
+
+      - name: Install locked dependencies
+        run: make deps
+
+      - name: Validate local Bangumi data
+        run: make bangumi-check
+
+      - name: Test deployment without network access
+        run: make deploy-test
+
+      - name: Build and check draft examples
+        run: make smoke
+
+      - name: Build and check published site
+        run: make build
+
+      - name: Publish to Seirandrich.github.io
+        if: github.repository == 'Seirandrich/blog-source' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          PAGES_DEPLOY_KEY: ${{ secrets.PAGES_DEPLOY_KEY }}
+        run: bash tools/env.sh run python -B tools/deploy.py

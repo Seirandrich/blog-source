@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 254,
+  "subject": {
+    "name": "サムライチャンプルー",
+    "name_cn": "混沌武士",
+    "type": "anime",
+    "info": "26话 /  2004年5月19日 / 渡辺信一郎 / Manglobe / 中澤一登",
+    "url": "https://bangumi.tv/subject/254",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c5/2f/254_PLvyV.jpg",
+      "local_path": "thumbnails/254.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 10,
+    "tags": [
+      "渡边信一郎",
+      "TV",
+      "2004",
+      "原创",
+      "Manglobe"
+    ],
+    "comment": "好强的镜头感, 好欢脱元气的川澄绫子. 全片给人近似以看王小波的快感. “夫天地者万物之逆旅”, 渡边属于是公路片玩明白了. 结局让人浑身舒爽, 仿佛长夜已尽, 大梦先觉的酣畅. CB算是怨已尽仇已了, 以命偿命的港式脑回路; 混沌武士属于是一期一会, 并对下次相会“等待并充满希望”的东亚美学.",
+    "date": "2022-09-17",
+    "date_raw": "2022-9-17",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=9#item_254"
+  }
+}

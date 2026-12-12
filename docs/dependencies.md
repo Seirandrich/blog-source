@@ -2,6 +2,8 @@
 
 直接依赖使用精确版本，传递依赖由 `package-lock.json` 固定。安装锁定版本使用 `make deps`；主动调整 `package.json` 后使用 `bash tools/env.sh run npm install` 更新锁文件。
 
+迁移工具直接使用 `sharp`、`yaml` 与 `satteri`，因此显式声明它们；Markdown 编译显式使用 `@astrojs/markdown-satteri`，不依赖 Astro 偶然安装的传递依赖。KaTeX 0.19.1 用于构建时的公式排版，发布文件仅包含生成的公式 HTML、CSS 与字体，不加载 KaTeX 的浏览器运行脚本。
+
 ## css-what 的临时版本覆盖
 
 2026-12-12 的初次审计报告中，Astro 7.5.1 → SVGO 4.1.0 → css-select 6.0.0 / css-what 7.0.0 形成了 4 项 moderate 提示。根因是 css-what 的三个公告：

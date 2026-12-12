@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 114117,
+  "subject": {
+    "name": "気分はもう戦争",
+    "name_cn": "",
+    "type": "book",
+    "info": "1982-01-24 / 大友克洋 / 双葉社 / 334",
+    "url": "https://bangumi.tv/subject/114117",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/aa/14/114117_jp.jpg",
+      "local_path": "thumbnails/114117.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "漫画",
+      "1982",
+      "raw"
+    ],
+    "comment": "荒诞小故事回抑或说是黑色动作喜剧, 刻画了末法之世的几个侧面——漩涡中的疯癫与外溢的紧张.//翼よ、あの灯はどこだろう神回//对中国军队的人海战术刻板印象也太重了草//太平洋岛礁上最后一个日本人回国用蹩脚的英文拉起了皮条, 何其讽刺",
+    "date": "2024-07-14",
+    "date_raw": "2024-7-14",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=3#item_114117"
+  }
+}

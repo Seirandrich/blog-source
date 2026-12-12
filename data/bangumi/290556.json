@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "subject_id": 290556,
+  "subject": {
+    "name": "なめらかな世界と、その敵",
+    "name_cn": "平滑世界及其敌人",
+    "type": "book",
+    "info": "2019-08-20 / 伴名練 / 早川書房 / 320",
+    "url": "https://bangumi.tv/subject/290556",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/aa/b3/290556_D22D1.jpg",
+      "local_path": "thumbnails/290556.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "2019",
+      "轻小说"
+    ],
+    "comment": "好久没有看过SF了！//#1：日常化的异域感，相当日式的情节设计//#2：什么莱姆式文学实验...我说历史上怎么会真有女装进贵族女校的人（笑//#3：yet another忒修斯之船，令人会心一笑的小叙诡。去翻了文中提到的伊根的那篇短篇，感觉日本人水平还是差了点。//#4：死谏//#5：强化学习冷战湿件故事，这才是2020s的时代科幻。暂定本书最好短篇。//#6：很轻，就像更有激情的古桥（指《炸弹》。",
+    "date": "2024-10-11",
+    "date_raw": "2024-10-11",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=2#item_290556"
+  }
+}

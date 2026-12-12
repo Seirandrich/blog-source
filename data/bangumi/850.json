@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 850,
+  "subject": {
+    "name": "イリヤの空、UFOの夏",
+    "name_cn": "伊里野的天空，UFO之夏",
+    "type": "book",
+    "info": "2001-10-10 / 秋山瑞人 / メディアワークス",
+    "url": "https://bangumi.tv/subject/850",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/1e/fa/850_7U0J9.jpg",
+      "local_path": "thumbnails/850.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 10,
+    "tags": [
+      "轻小说",
+      "2001",
+      "電撃文庫"
+    ],
+    "comment": "El libro perfecto//日常の日々のなかで巨大な異常を切る。そして来るものは終末のカウントダウンと思春期症候群としんせい(意味深)な14歳の夏。夕焼け下の草地で黒くてこの世界の外らしい飛行機とマイム・マイムを一期一会に踊ろう。//哪里还有自由的意志?/请回答我, 你在同谁一起迎接和煦的黎明?/和你在一起多好, 没有你就多糟/坚忍的肩膀上头颅迎着的是鞭子/我的太阳, 你看着我/我的手紧握成拳/如果还有火药, 给我火",
+    "date": "2023-12-17",
+    "date_raw": "2023-12-17",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=9#item_850"
+  }
+}

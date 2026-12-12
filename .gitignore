@@ -12,6 +12,7 @@ dist/
 .work/
 
 # Local credentials and OS metadata
+.local/bangumi/
 .env
 .env.*
 !.env.example

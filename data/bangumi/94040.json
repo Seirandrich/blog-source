@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 94040,
+  "subject": {
+    "name": "無彩限のファントム・ワールド",
+    "name_cn": "无彩限的怪灵世界",
+    "type": "anime",
+    "info": "14话 /  2016年1月6日 / 石原立也 / 秦野宗一郎（KAエスマ文庫／京都アニメーション） / 池田和美",
+    "url": "https://bangumi.tv/subject/94040",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/20/7e/94040_kOkAg.jpg",
+      "local_path": "thumbnails/94040.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "早见沙织",
+      "内田真礼",
+      "上坂堇",
+      "京都动画",
+      "轻小说改",
+      "2016",
+      "TV"
+    ],
+    "comment": "中规中矩轻改, 女主很符合我性癖加一分.",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=12#item_94040"
+  }
+}

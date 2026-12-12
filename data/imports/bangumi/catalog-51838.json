@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "kind": "bangumi_index_markdown",
+  "index_id": 51838,
+  "source_url": "https://bangumi.tv/index/51838",
+  "imported_at": "2026-12-13T00:32:18+08:00",
+  "status": "candidate",
+  "source_total": 9,
+  "record_count": 8,
+  "content_complete": false,
+  "unreturned_item_count": 1,
+  "ordered_subject_ids": [
+    515,
+    980,
+    286127,
+    850,
+    320536,
+    329114,
+    465893,
+    409344
+  ],
+  "ordered_items": [
+    {
+      "kind": "subject",
+      "id": 515
+    },
+    {
+      "kind": "subject",
+      "id": 980
+    },
+    {
+      "kind": "subject",
+      "id": 286127
+    },
+    {
+      "kind": "subject",
+      "id": 850
+    },
+    {
+      "kind": "subject",
+      "id": 320536
+    },
+    {
+      "kind": "subject",
+      "id": 329114
+    },
+    {
+      "kind": "subject",
+      "id": 465893
+    },
+    {
+      "kind": "subject",
+      "id": 409344
+    }
+  ],
+  "extra_entries_source": null,
+  "pending_entities": [],
+  "pending_entity_thumbnails": [],
+  "uncollected_subject_ids": [
+    409344
+  ],
+  "source_updated_at": "2024-01-05T22:14:15+08:00",
+  "candidate_sha256": "16ed34c34bc7c48f4c310e614e2bf282d0c383e08405359bf4c7330033059ac9",
+  "destination": "content/posts/bangumi-index-51838/index.md"
+}

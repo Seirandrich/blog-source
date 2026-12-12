@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 404804,
+  "subject": {
+    "name": "天国大魔境",
+    "name_cn": "天国大魔境",
+    "type": "anime",
+    "info": "13话 /  2023年4月1日 / 森大貴 / 石黒正数（講談社「アフタヌーン」連載） / うつした (南方研究所)",
+    "url": "https://bangumi.tv/subject/404804",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/ba/c9/404804_1sTp8.jpg",
+      "local_path": "thumbnails/404804.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "Production.I.G",
+      "2023",
+      "漫画改",
+      "TV",
+      "石黒正数"
+    ],
+    "comment": "dystopia&post-apocalypse//千本木彩花这角选的真好, 很契合我对人物的印象. //战线拖太长, 最后几集在我硬盘里一直放了俩月才抽出来看. 学院篇的角色差不多都忘光了. 作为半个原作剧情都忘光了的原作党感觉还是挺满意的, 反正原作也就主打一个时间叙诡, 该填的坑大概都在动画里填了. 漫画太久没看不知道现在世界观完善到了啥样. 这么大制作第二季大概还是有望的吧.//所谓雷普真不是什么问题, 无非是女主角重新建立自我(身份, 性别)认同的一环罢了. 手段确实不大合这个版本的观众欢迎……//倒是很感谢Sweetsub做的双语字幕, 后面基本上在当听力用(笑)",
+    "date": "2023-08-22",
+    "date_raw": "2023-8-22",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=3#item_404804"
+  }
+}

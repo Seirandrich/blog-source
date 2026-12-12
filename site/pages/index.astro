@@ -1,11 +1,13 @@
 ---
 import Base from '../layouts/Base.astro';
-import Article from '../components/Article.astro';
+import PostSummary from '../components/PostSummary.astro';
 import { visiblePosts } from '../lib/posts';
 
-const posts = await visiblePosts();
+const posts = (await visiblePosts()).filter((entry) => !entry.data.unlisted)
+  .sort((a, b) => Number(b.data.pinned) - Number(a.data.pinned));
 ---
-<Base>
+<Base wide>
+  <div class="list-heading"><span>{posts.length} 篇</span></div>
   {posts.length === 0 && <p class="empty">文章整理中。</p>}
-  {posts.map((entry) => <Article entry={entry} permalink />)}
+  {posts.map((entry, index) => <PostSummary entry={entry} featured={index === 0} />)}
 </Base>

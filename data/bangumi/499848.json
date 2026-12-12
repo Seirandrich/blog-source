@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 499848,
+  "subject": {
+    "name": "배드 본 블러드",
+    "name_cn": "",
+    "type": "book",
+    "info": "353话 /  백수귀족 / REDICE STUDIO",
+    "url": "https://bangumi.tv/subject/499848",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c8/4d/499848_z7dgB.jpg",
+      "local_path": "thumbnails/499848.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "轻小说",
+      "WEB",
+      "高丽",
+      "2023"
+    ],
+    "comment": "强监视社会的太空罗马, 还有禁卫军继承法. 巢都下层的孤儿一路爬至权力核心的爽快戏码(大概). 还有一个阿谢拉德式的导师//融合幻想的女巫的坩埚，但是主角是只想放下剑过日子的格斯。可惜本身还是个给手游做宣传的小说，结局的草率也是不得不品的一部分吧。",
+    "date": "2025-08-10",
+    "date_raw": "2025-8-10",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect#item_499848"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 3431,
+  "subject": {
+    "name": "バカとテストと召喚獣",
+    "name_cn": "笨蛋，测验，召唤兽",
+    "type": "book",
+    "info": "2007-01-29 / 井上堅二 / エンターブレイン(発行)／グループパブリッシング(発売)→KADOKAWA、尖端出版",
+    "url": "https://bangumi.tv/subject/3431",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/84/c2/3431_5Mxg5.jpg",
+      "local_path": "thumbnails/3431.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2007",
+      "轻小说",
+      "ファミ通文庫"
+    ],
+    "comment": "",
+    "date": "2024-06-06",
+    "date_raw": "2024-6-6",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=4#item_3431"
+  }
+}

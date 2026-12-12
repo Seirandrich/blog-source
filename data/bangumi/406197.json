@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 406197,
+  "subject": {
+    "name": "かげじつ！",
+    "name_cn": "影实！",
+    "type": "anime",
+    "info": "17话 /  2022年10月26日 / 芦名みのる / 逢沢大介(「陰の実力者になりたくて！」／KADOKAWA刊) / たけはらみのる（Q版人物设定）",
+    "url": "https://bangumi.tv/subject/406197",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/1d/ed/406197_UPZHS.jpg",
+      "local_path": "thumbnails/406197.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 5,
+    "tags": [
+      "WEB",
+      "2022",
+      "轻小说改",
+      "STUDIOPUYUKAI"
+    ],
+    "comment": "适合蹲便时使用//ep11神回",
+    "date": "2023-02-16",
+    "date_raw": "2023-2-16",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=5#item_406197"
+  }
+}

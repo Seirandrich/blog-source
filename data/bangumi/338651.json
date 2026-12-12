@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 338651,
+  "subject": {
+    "name": "機動戦士ガンダム 閃光のハサウェイ オリジナル・サウンドトラック",
+    "name_cn": "",
+    "type": "music",
+    "info": "2021-06-11 / mpi、Laco、Benjamin",
+    "url": "https://bangumi.tv/subject/338651",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/fb/97/338651_AyvzY.jpg",
+      "local_path": "thumbnails/338651.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2021",
+      "泽野弘之",
+      "OST",
+      "高达"
+    ],
+    "comment": "真可以, 一改我对泽子的坏印象. 看评论区说他开始融入更多流行乐元素是在一角驴之后, 因为想写出“让观众听起来很帅的曲子”. 这张专里的单曲[|]的电子乐主题(哈萨维)和大提琴主题(凯奈斯)交融的确实好.",
+    "date": "2023-02-09",
+    "date_raw": "2023-2-9",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/music/list/seiran/collect#item_338651"
+  }
+}

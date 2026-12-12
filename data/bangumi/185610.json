@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 185610,
+  "subject": {
+    "name": "欲負け妻の淫乱本性",
+    "name_cn": "",
+    "type": "book",
+    "info": "6话 /  2016-06-03 / シロノマヒロ / クロエ出版",
+    "url": "https://bangumi.tv/subject/185610",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/e0/ce/185610_jp.jpg",
+      "local_path": "thumbnails/185610.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2016",
+      "NSFW",
+      "漫画"
+    ],
+    "comment": "温故, 母猪系作品还是丢掉脑子为好",
+    "date": "2023-04-20",
+    "date_raw": "2023-4-20",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=13#item_185610"
+  }
+}

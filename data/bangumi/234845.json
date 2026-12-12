@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 234845,
+  "subject": {
+    "name": "トロけるご褒美",
+    "name_cn": "",
+    "type": "book",
+    "info": "11话 /  2018-01-25 / 神毛物由宇 / 富士美出版 / 192",
+    "url": "https://bangumi.tv/subject/234845",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/20/04/234845_FxXL0.jpg",
+      "local_path": "thumbnails/234845.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "2018",
+      "神毛物由宇",
+      "NSFW",
+      "漫画"
+    ],
+    "comment": "内含大和赤骥",
+    "date": "2023-02-12",
+    "date_raw": "2023-2-12",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=15#item_234845"
+  }
+}

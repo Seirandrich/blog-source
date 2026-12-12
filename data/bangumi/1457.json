@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 1457,
+  "subject": {
+    "name": "BALDR SKY Dive1 \"LostMemory\"",
+    "name_cn": "",
+    "type": "game",
+    "info": "2009-03-27 / PC / ACT+ADV / 戯画 TEAM BALDRHEAD",
+    "url": "https://bangumi.tv/subject/1457",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/01/d8/1457_5RVKR.jpg",
+      "local_path": "thumbnails/1457.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "戯画",
+      "PC",
+      "ACT",
+      "ADV",
+      "NSFW",
+      "2009"
+    ],
+    "comment": "蕾线破关/Normal/24h. 不管是sf部分还是act部分都称不上卓绝, 但这些结构普通的要素与无匹的美少女连携后就构成了顶尖的虚拟恋爱体验, 是我浅薄gal阅历中的rk1.  日常细节的生活感和架空世界塑造的很合理, 譬如TPV的咬之类的场景赛博感很强. 通过回档记忆来实现ghost的休憩和人际关系的再构筑的想法很棒. 赛博女鬼和长相陪伴的姬骑士谁是真女主我不好说. 多周目有缘再见.",
+    "date": "2023-01-31",
+    "date_raw": "2023-1-31",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=3#item_1457"
+  }
+}

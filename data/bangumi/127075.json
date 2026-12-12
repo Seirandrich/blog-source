@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 127075,
+  "subject": {
+    "name": "いでおろーぐ!",
+    "name_cn": "反恋主义同盟！",
+    "type": "book",
+    "info": "2015-03-10 / 椎田十三 / KADOKAWA/アスキー・メディアワークス",
+    "url": "https://bangumi.tv/subject/127075",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/4c/93/127075_CCTcc.jpg",
+      "local_path": "thumbnails/127075.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "轻小说",
+      "2015",
+      "電撃文庫"
+    ],
+    "comment": "正在播放：頭脳警察-彼女は革命家/丰矿的王佐，吉列的豆蒸/最近能看下去的长篇都多少带点荒诞色调，不论是nkts还是忍杀/第三卷写的也太好，好久没有看厕纸看得这么ドキメキ过了。位于政治光谱两端的我们…（笑/第六卷是完结之前唐突插入的一卷短篇集，笑了，这下更像忍杀了。该说它跟忍杀最接近的一点在于明明都是讲着荒诞无稽的故事但却又比谁都要真情实感吗/与其说是腰斩不如说也许是作者自己都不知道应当怎么办。大性翼赞会应当是不定形的：你挥出的拳头怎能伤害空气，正如社会中的人怎能真正反抗符号暴力呢（领家从第一卷开始就在呼唤犬儒）？作者却选择设置一个有形的危机场景，从而其可以被更加激烈的武装反抗所对等回应。这也许是本书创作论上矛盾的一点：正是因为阴谋论是真的才能避免一卷完结，但阴谋部分应当如何处理超出了作者的能力，于是只好以“只有天知道”的方式留下了轻小说らしい的结尾。",
+    "date": "2024-10-16",
+    "date_raw": "2024-10-16",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=2#item_127075"
+  }
+}

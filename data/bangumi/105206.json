@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 105206,
+  "subject": {
+    "name": "ダンジョン飯",
+    "name_cn": "迷宫饭",
+    "type": "book",
+    "info": "97话 /  2015-01-15 / 九井諒子 / KADOKAWA",
+    "url": "https://bangumi.tv/subject/105206",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/3b/19/105206_7e2mV.jpg",
+      "local_path": "thumbnails/105206.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "九井諒子",
+      "2014",
+      "漫画",
+      "raw"
+    ],
+    "comment": "人文生态学巨著之福建人闯地城//叙事手段和槽点爆点设计都很商业长篇, 和几个短篇集在技术上存在不算小的差异, 但大概有人能一起吐槽作品的时候就会懒得写单卷槽点了//感觉最后几卷都被实体书封底的封绘怪物剧透完了, 不过大概也大差不差. 虽然完全不是LotRlike或者JRPGlike的模版, 但不得不说阿姨确实受CRPG影响相对深. 有些场景和剧情走向的逻辑设计既视感确实有点强. 从シスル的房子等等到同恶魔签下契约的缘由(恶魔也是经典的“愿望以最坏的方式实现”的模子), 致敬传奇老母亲阿瑞露.//若问是否优秀那确实是相当优秀, 但譬如叙事上的情感节奏之类的东西总觉得差着一口气. 什么时候能让我打出10分的长篇商业漫画才会出现呢? 9分大概也只有一部海盗高达ghost, 也许还是看的少了吧.",
+    "date": "2024-06-03",
+    "date_raw": "2024-6-3",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=4#item_105206"
+  }
+}

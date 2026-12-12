@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 43558,
+  "subject": {
+    "name": "ジョジョの奇妙な冒険",
+    "name_cn": "JOJO的奇妙冒险",
+    "type": "anime",
+    "info": "26话 /  2012年10月5日 / 津田尚克 / 荒木飛呂彦（集英社ジャンプ コミックス刊） / 清水貴子",
+    "url": "https://bangumi.tv/subject/43558",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/23/5d/43558_ECoSc.jpg",
+      "local_path": "thumbnails/43558.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2012",
+      "漫画改",
+      "荒木飞吕彦",
+      "杉田智和",
+      "TV",
+      "david_production"
+    ],
+    "comment": "高一暑假看的, 只能说是适合特定年龄段的作品.\r\n\r\n甚至是被某轻改动画引流来看的, 草.\r\n\r\nbtw, 年轻的老东西是我全系列最喜欢的角色.",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=11#item_43558"
+  }
+}

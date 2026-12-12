@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 431460,
+  "subject": {
+    "name": "メカニカル バディ ユニバース 1.0",
+    "name_cn": "机器人宇宙 1.0",
+    "type": "book",
+    "info": "2023-12-25 / 加藤拓弐 / スクウェア・エニックス",
+    "url": "https://bangumi.tv/subject/431460",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/05/11/431460_9mX0e.jpg",
+      "local_path": "thumbnails/431460.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2023",
+      "加藤拓弐",
+      "漫画",
+      "raw"
+    ],
+    "comment": "说实话画风更干净正式的长篇大概因为要有起承转合讲完整故事的原因反而不如rkgk的短篇集惊艳, 毕竟是点子型作品嘛. //大小姐终于还是把主角和老母招至门下, 以及愉快犯怪谈部分我还是一如既往地不喜欢.",
+    "date": "2024-02-07",
+    "date_raw": "2024-2-7",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=7#item_431460"
+  }
+}

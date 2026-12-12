@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 404952,
+  "subject": {
+    "name": "憧れのおっぱいは義姉の味",
+    "name_cn": "",
+    "type": "book",
+    "info": "2022-10-06 / 遠峰犬玉 / ティーアイネット",
+    "url": "https://bangumi.tv/subject/404952",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/8c/78/404952_9yarY.jpg",
+      "local_path": "thumbnails/404952.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "2022",
+      "NSFW",
+      "漫画"
+    ],
+    "comment": "半只脚已经跨入了神的领域的milf本, 相见恨晚.",
+    "date": "2023-05-08",
+    "date_raw": "2023-5-8",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=13#item_404952"
+  }
+}

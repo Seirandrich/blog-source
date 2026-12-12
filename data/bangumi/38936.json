@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 38936,
+  "subject": {
+    "name": "ラーゼフォンOVA 間奏曲「彼女と彼女自身と」",
+    "name_cn": "翼神传说 间奏曲「她与她自己」",
+    "type": "anime",
+    "info": "1话 /  2003年8月7日 / 京田知己 / BONES、出渕裕 / 菅野宏紀",
+    "url": "https://bangumi.tv/subject/38936",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/20/0e/38936_5u3YZ.jpg",
+      "local_path": "thumbnails/38936.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "BONES",
+      "OVA",
+      "2003",
+      "原创",
+      "京田知己",
+      "萝卜"
+    ],
+    "comment": "桑岛法子小姐辛苦了……",
+    "date": "2022-12-15",
+    "date_raw": "2022-12-15",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=7#item_38936"
+  }
+}

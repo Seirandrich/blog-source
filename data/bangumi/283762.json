@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 283762,
+  "subject": {
+    "name": "モンスターハンターワールド：アイスボーン",
+    "name_cn": "怪物猎人世界：冰原",
+    "type": "game",
+    "info": "2019年9月6日 / PC、PS4、Xbox One / ACT",
+    "url": "https://bangumi.tv/subject/283762",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/b0/f0/283762_9N952.jpg",
+      "local_path": "thumbnails/283762.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "Capcom",
+      "2019",
+      "ACT",
+      "PS4"
+    ],
+    "comment": "",
+    "date": "2024-01-02",
+    "date_raw": "2024-1-2",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=2#item_283762"
+  }
+}

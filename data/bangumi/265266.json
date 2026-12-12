@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "subject_id": 265266,
+  "subject": {
+    "name": "ご飯にしますか？お風呂にしますか？それとも付喪神にしますか？",
+    "name_cn": "要吃饭呢？要洗澡呢？还是要付丧神呢？",
+    "type": "book",
+    "info": "2019-03-09 / おちR / KADOKAWA",
+    "url": "https://bangumi.tv/subject/265266",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/4e/53/265266_zNaA7.jpg",
+      "local_path": "thumbnails/265266.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "漫画",
+      "2018"
+    ],
+    "comment": "好色的大姐姐, 牛子抬头",
+    "date": "2023-02-04",
+    "date_raw": "2023-2-4",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=15#item_265266"
+  }
+}

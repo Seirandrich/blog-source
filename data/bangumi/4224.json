@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "subject_id": 4224,
+  "subject": {
+    "name": "GUNDAM 30th ANNIVERSARY GUNDAM SONGS 145＜初回生産限定盤＞",
+    "name_cn": "",
+    "type": "music",
+    "info": "2010-02-24 / 池田鴻、堀光一路、戸田恵子、やしきたかじん、井上大輔、Taja、横田はるな、柿島伸次、米倉千尋、椎名恵、松原みき、Jacob Wheeler、MIQ (MIO)、和田るみ子、鮎川麻弥、森口博子、GACKT、コミネリサ、川上次郎、新井正人、ひろえ純、平田祥一郎、川添智久、RD (RD-Sounds)、小峰公子、KARAK、ACEILUX(アキラ)、市原由美、岩崎元是、鵜島仁文、彩恵津子、井上武英、天野由梨、大山修司、TWO-MIX、大石ルミ、ROMANTIC MODE、Warren Weibee、re-kiss (奥土居美可)、中瀬聡美、西城秀樹、谷村新司、RAY-GUNS、奥井亜紀、Gabriela Robin (菅野よう子)、ホワイトドールの祭りの会一同、レット隊、Maryanne Murrary、大塚宗一郎、Donna Burke、T.M.Revolution、See-Saw、Vivian Or Kazuma、玉置成実、石井竜也、中島美嘉、田中理恵、FictionJunction YUUKA、東野純直、CHINO (Still... you turn me on)、有坂美香、高橋瞳、Rie fu、CHEMISTRY、桑島法子、根岸さとり、ステファニー (藤井ゆきよ)、石川智晶、Tommy heavenly6 (川瀬智子)、本多知恵子、林原めぐみ、水谷優子、清水咲斗子 (SATOKO)、結城梨沙、西村智博 (郭智博)、立木文彦、神代知衣、佐々木望、辻本祥子、PUFFY、little by little、nobodyknows+、Les.R",
+    "url": "https://bangumi.tv/subject/4224",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/69/0d/4224_Gbci9.jpg",
+      "local_path": "thumbnails/4224.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 10,
+    "tags": [
+      "2010"
+    ],
+    "comment": "的确是业界良心",
+    "date": "2022-10-13",
+    "date_raw": "2022-10-13",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/music/list/seiran/collect?page=2#item_4224"
+  }
+}

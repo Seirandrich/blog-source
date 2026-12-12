@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 26859,
+  "subject": {
+    "name": "翼の帰る処",
+    "name_cn": "翼之归处",
+    "type": "book",
+    "info": "2008-10-31 / 妹尾ゆふこ / 幻冬舎",
+    "url": "https://bangumi.tv/subject/26859",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/8b/9f/26859_1H71s.jpg",
+      "local_path": "thumbnails/26859.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "2008",
+      "轻小说",
+      "幻冬舎"
+    ],
+    "comment": "这部在我心中能和烙印纹章并称架空西幻厕纸双璧了, 彼重时代感与个人内心的塑造而此重情感体验. 细腻的场景描写与毫不掩饰的大段独白间交错的不仅是天球交汇式的世界危机与冷战热斗间的尔虞我诈, 更是随着时间演化而彼此趋近的坚强但稚气未脱的少女心与亦师亦臣之心. “吾王讨厌历史, 因为历史中从未出现过女性的名字. 那么在下希望能写就一部留下女性之名的历史”——以本文无波少浪的行文想必没有更浪漫的告白了吧.",
+    "date": "2023-04-03",
+    "date_raw": "2023-4-3",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=14#item_26859"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 66279,
+  "subject": {
+    "name": "Assassin's Creed IV: Black Flag",
+    "name_cn": "刺客信条4：黑旗",
+    "type": "game",
+    "info": "2013年10月29日 / PS3、Xbox 360、Wii U等 / ACT / Ubisoft Montreal (Ubisoft Entertainment)",
+    "url": "https://bangumi.tv/subject/66279",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c9/8a/66279_e29pk.jpg",
+      "local_path": "thumbnails/66279.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "Ubisoft",
+      "PC",
+      "2013",
+      "ARPG"
+    ],
+    "comment": "",
+    "date": "2026-11-08",
+    "date_raw": "2026-11-8",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect#item_66279"
+  }
+}

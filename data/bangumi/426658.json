@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 426658,
+  "subject": {
+    "name": "性欲つよつよ",
+    "name_cn": "性欲胸涌澎湃",
+    "type": "book",
+    "info": "7话 /  2023-04-13 / エノキドォ / ジーオーティー / 226",
+    "url": "https://bangumi.tv/subject/426658",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/d7/98/426658_iikJ6.jpg",
+      "local_path": "thumbnails/426658.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "漫画",
+      "NSFW",
+      "2023"
+    ],
+    "comment": "虽然都是汉化过的短篇但是enokido老师笔下的jk丰腴肉体确实叫人扯旗, 再看一遍也好. 年いち逢瀬上下两篇塑造的小恶魔系女主角唤起了我的陈年老性癖. 老师笔下的角色B普遍大于85, 这是好的.",
+    "date": "2023-04-14",
+    "date_raw": "2023-4-14",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=14#item_426658"
+  }
+}

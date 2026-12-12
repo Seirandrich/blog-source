@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 18311,
+  "subject": {
+    "name": "COWBOY BEBOP CD BOX",
+    "name_cn": "星际牛仔CDBOX",
+    "type": "music",
+    "info": "2002-06-21 / シートベルツ、山根麻衣(山根麻以)、Valentin Coupeau、Gabriela Robin(菅野よう子)、Sydney Thiam、Tulivu-Donna Cumberbatch、Pierre Bensusan、Steve Conte、大冢宗一郎、多田葵、Emily Bindiger、Raj Ramayya、江原正士",
+    "url": "https://bangumi.tv/subject/18311",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/94/f0/18311_dTfFK.jpg",
+      "local_path": "thumbnails/18311.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "2002",
+      "OST",
+      "菅野よう子"
+    ],
+    "comment": "其实不是很全, 有些曲子还得去三张ost里找所以-1",
+    "date": "2023-01-14",
+    "date_raw": "2023-1-14",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/music/list/seiran/collect#item_18311"
+  }
+}

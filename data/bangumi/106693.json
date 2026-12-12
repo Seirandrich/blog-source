@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 106693,
+  "subject": {
+    "name": "がっこうぐらし！",
+    "name_cn": "学园孤岛",
+    "type": "anime",
+    "info": "12话 /  2015年7月9日 / 安藤正臣 / 海法紀光（ニトロプラス）×千葉サドル（芳文社「まんがタイムきららフォワード」連載） / 飯塚晴子",
+    "url": "https://bangumi.tv/subject/106693",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/e9/a7/106693_68MDM.jpg",
+      "local_path": "thumbnails/106693.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "芳文社",
+      "2015",
+      "TV",
+      "漫画改",
+      "Lerche"
+    ],
+    "comment": "",
+    "date": "2025-03-16",
+    "date_raw": "2025-3-16",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=2#item_106693"
+  }
+}

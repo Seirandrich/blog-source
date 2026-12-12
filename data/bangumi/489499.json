@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 489499,
+  "subject": {
+    "name": "名探偵コナン 隻眼の残像",
+    "name_cn": "名侦探柯南 独眼的残像",
+    "type": "anime",
+    "info": "1话 /  2025年4月18日 / 重原克也 / 青山剛昌（小学館「週刊少年サンデー」連載中） / 須藤昌朋",
+    "url": "https://bangumi.tv/subject/489499",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/7a/46/489499_fw036.jpg",
+      "local_path": "thumbnails/489499.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "日本",
+      "剧场版",
+      "2025",
+      "TMS",
+      "原创"
+    ],
+    "comment": "营业。透着一股日本臭啊。还把我阿姆罗声优换了，惹啊。可惜了天文台的研究生，数据没了怕是要延毕咯！",
+    "date": "2025-06-29",
+    "date_raw": "2025-6-29",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect#item_489499"
+  }
+}

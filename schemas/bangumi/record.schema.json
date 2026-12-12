@@ -1,0 +1,171 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bangumi public completed collection record v1",
+  "description": "UTF-8 JSON is authoritative. A record belongs to one subject and one blog owner. Only current completed public collections are accepted in this public repository.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "subject_id": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "subject": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name_cn": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "book",
+            "anime",
+            "music",
+            "game",
+            "real"
+          ]
+        },
+        "info": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "cover": {
+          "type": "object",
+          "properties": {
+            "source_url": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "uri"
+            },
+            "local_path": {
+              "description": "Relative to the JSON file (the database root), for example thumbnails/56706.jpg. Null means unavailable and must not be treated as a downloaded image.",
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1,
+              "pattern": "^thumbnails/[1-9][0-9]*\\.(jpg|jpeg|png|webp|gif|avif)$"
+            }
+          },
+          "required": [
+            "source_url",
+            "local_path"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "name",
+        "name_cn",
+        "type",
+        "info",
+        "url",
+        "cover"
+      ],
+      "additionalProperties": false
+    },
+    "collection": {
+      "type": "object",
+      "properties": {
+        "username": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9_-]+$"
+        },
+        "status": {
+          "type": "string",
+          "const": "done"
+        },
+        "rating": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 10
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "comment": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "date_raw": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{1,2}-[0-9]{1,2}$"
+        },
+        "date_precision": {
+          "type": "string",
+          "const": "day"
+        },
+        "private": {
+          "type": "boolean",
+          "const": false
+        }
+      },
+      "required": [
+        "username",
+        "status",
+        "rating",
+        "tags",
+        "comment",
+        "date",
+        "date_raw",
+        "date_precision",
+        "private"
+      ],
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "method": {
+          "type": "string",
+          "enum": [
+            "public_collection_html",
+            "api_with_collection_html_date"
+          ]
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "required": [
+        "method",
+        "url"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "subject_id",
+    "subject",
+    "collection",
+    "source"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 56091,
+  "subject": {
+    "name": "翠星のガルガンティア",
+    "name_cn": "翠星之加尔刚蒂亚",
+    "type": "anime",
+    "info": "13话 /  2013年4月7日 / 村田和也 / オケアノス / 田代雅子",
+    "url": "https://bangumi.tv/subject/56091",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/9d/2b/56091_29nQz.jpg",
+      "local_path": "thumbnails/56091.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 3,
+    "tags": [
+      "虚渊玄",
+      "金元寿子",
+      "2013",
+      "萝卜",
+      "TV",
+      "Production.I.G"
+    ],
+    "comment": "逼着观众跟男主一起犯战后创伤症和跟异形和解, 最后女主风筝打高达给我看笑了. \r\n只能说难怪这个片在Google上的tag只有爱情, 科幻/机战一个也没标. 我的评价是女性向. \r\n明明有一万种带来先进生产力的方式, 反派非要神棍, 顺带继续丑化神圣的卡拉. 结局什么都没有改变, 该机魂大悦继续机魂大悦, 该吞天之功照样吞天之功. 真感觉不如看点美国梦, 起码人家真的想上太空.",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=12#item_56091"
+  }
+}

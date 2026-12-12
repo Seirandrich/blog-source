@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 24508,
+  "subject": {
+    "name": "這いよれ! ニャル子さん",
+    "name_cn": "潜行吧！奈亚子",
+    "type": "anime",
+    "info": "12话 /  2012年4月9日 / 長澤剛 / 逢空万太（GA文庫/ソフトバンククリエイティブ刊） / 滝山真哲",
+    "url": "https://bangumi.tv/subject/24508",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/f8/c0/24508_GalOa.jpg",
+      "local_path": "thumbnails/24508.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2012",
+      "TV",
+      "轻小说改"
+    ],
+    "comment": "因为看到十周年贺图所以回来重温, 好歹也算我的克系启蒙作(确信). 感觉现在的厕纸写感情线甚至都写不过十多年前的无厘头作品, 叠buff反套路跟游戏叠画质有什么区别呢(朋友语). btw好多梗第一遍看的时候完全get不到, 现在算是能会心一笑的程度了.",
+    "date": "2022-08-26",
+    "date_raw": "2022-8-26",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=10#item_24508"
+  }
+}

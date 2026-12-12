@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 74804,
+  "subject": {
+    "name": "蒼き鋼のアルペジオ (07)",
+    "name_cn": "",
+    "type": "book",
+    "info": "2013-05-30 / Ark Performance / 少年画報社 / 176",
+    "url": "https://bangumi.tv/subject/74804",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/cf/a7/74804_jp.jpg",
+      "local_path": "thumbnails/74804.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2013",
+      "漫画",
+      "分卷",
+      "raw"
+    ],
+    "comment": "p.44 イオナは「ツンデレ重巡」と言った。あんたは人類の似寄りすぎじゃない？//伊欧娜日常噘嘴无表情好可爱啊, 垮起个心智模型批脸.jpg 实体书不能截图好残念...//pp.68-69 标记寡妇瞬间//p.86 什么波动炮//p.106 什么b转折//pp.130-135 好帅的对波, 简直他妈的摩西开红海",
+    "date": "2024-01-30",
+    "date_raw": "2024-1-30",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=7#item_74804"
+  }
+}

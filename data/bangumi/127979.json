@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 127979,
+  "subject": {
+    "name": "モンスター娘のいる日常",
+    "name_cn": "魔物娘的同居日常",
+    "type": "anime",
+    "info": "12话 /  2015年7月7日 / 吉原達矢 / オカヤド「モンスター娘のいる日常」（徳間書店「月刊COMICリュウ」連載） / 砂川貴哉",
+    "url": "https://bangumi.tv/subject/127979",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/fd/f5/127979_BSR5R.jpg",
+      "local_path": "thumbnails/127979.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2015",
+      "漫画改",
+      "TV"
+    ],
+    "comment": "下饭片, 挺色情的.",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=11#item_127979"
+  }
+}

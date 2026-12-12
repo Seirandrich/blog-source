@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 4188,
+  "subject": {
+    "name": "天使のたまご",
+    "name_cn": "天使之卵",
+    "type": "anime",
+    "info": "1话 /  1985年12月22日 / 押井守 / 天野喜孝",
+    "url": "https://bangumi.tv/subject/4188",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c7/6d/4188_zjnjt.jpg",
+      "local_path": "thumbnails/4188.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "押井守",
+      "天野喜孝",
+      "OVA",
+      "1985",
+      "STUDIO_DEEN",
+      "原创"
+    ],
+    "comment": "这种不愉快感与无趣感让我想起了半年前去听Verdi的安魂曲, 那次差不多昏睡了一个半小时. 不管载体为何者, 宗教元素所堆砌出的宏大构造多半只会让我感到疲乏. 无可否认场景与构图确实足够震撼, 但是晦涩而不明就里的70分钟也确实给我以不知所谓之感. 至少我不需要一个完全以宗教为载体的叙事, 空中杀手就看得我很开心嘛. 照例骂一句文艺批真该死. 我无套裤汉真看不得这个.",
+    "date": "2023-02-06",
+    "date_raw": "2023-2-6",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=5#item_4188"
+  }
+}

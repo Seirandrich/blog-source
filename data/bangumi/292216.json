@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 292216,
+  "subject": {
+    "name": "ストライク・ザ・ブラッド 消えた聖槍篇",
+    "name_cn": "噬血狂袭 消失的圣枪篇",
+    "type": "anime",
+    "info": "1话 /  2020年1月29日 / 山本秀世 / 三雲岳斗（電撃文庫刊） / 佐野恵一、古川英樹",
+    "url": "https://bangumi.tv/subject/292216",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/bc/18/292216_ua291.jpg",
+      "local_path": "thumbnails/292216.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "三雲岳斗",
+      "OVA",
+      "轻小说改",
+      "2020",
+      "种田梨沙",
+      "SILVERLINK.",
+      "细谷佳正"
+    ],
+    "comment": "补标",
+    "date": "2022-11-16",
+    "date_raw": "2022-11-16",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=8#item_292216"
+  }
+}

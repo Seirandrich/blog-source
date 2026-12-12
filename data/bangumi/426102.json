@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 426102,
+  "subject": {
+    "name": "にくしょくショートケーキ",
+    "name_cn": "肉食系草莓蛋糕",
+    "type": "book",
+    "info": "8话 /  2023-03-30 / 肉棒魔羅ノ進 / ワニマガジン社 / 160",
+    "url": "https://bangumi.tv/subject/426102",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/82/11/426102_eu6zY.jpg",
+      "local_path": "thumbnails/426102.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "NSFW",
+      "2023",
+      "漫画"
+    ],
+    "comment": "楼下说的……我觉得danimaru, hinahara emi还有kunihara kenshiro这仨都挺能打的啊//有中文无修源了",
+    "date": "2023-12-16",
+    "date_raw": "2023-12-16",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=10#item_426102"
+  }
+}

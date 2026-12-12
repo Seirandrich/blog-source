@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 3504,
+  "subject": {
+    "name": "Red Dead Redemption",
+    "name_cn": "荒野大镖客：救赎",
+    "type": "game",
+    "info": "2010年5月18日 / PS3、Xbox 360、PS4等 / AAVG / Rockstar San Diego (Rockstar Games)",
+    "url": "https://bangumi.tv/subject/3504",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/73/23/3504_j5X35.jpg",
+      "local_path": "thumbnails/3504.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "Rockstar",
+      "ARPG",
+      "2010",
+      "PC"
+    ],
+    "comment": "其实差不多是一个月之前打完的，但是评价一直拖到现在才写。我无法理解ps3游戏卖两百块的策略，遂rutracker之。非常完美的整体艺术，提供了剪影化的场景设计与剪影化的人物形象，而且非常值得赞扬的是2010年的rockstar没有试图用播片和慢走解释一切，把操作权留给了玩家。边疆秩序的退场与私人暴力的被垄断构成了西部神话的落幕与最后的反题。影响我给这游戏打10/10的唯一原因是它的武器系统做的很烂，差异化非常低。我不指望它能做的跟halo一样好，我不是魔鬼，但不同武器完全不能提供不同的射击手感与战斗节奏，栓动步枪高倍率瞄具打完之后都没有巨大的准星偏移或者强制重新瞄准，霰弹枪没有阻滞感和后坐力感。dead eye抹平了所有武器的差异，到头来还是子弹最多的半自动步枪最好用。枪手的性格与枪的性格自然同构，但你让我怎么cos Col. Mortimer?",
+    "date": "2026-11-12",
+    "date_raw": "2026-11-12",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect#item_3504"
+  }
+}

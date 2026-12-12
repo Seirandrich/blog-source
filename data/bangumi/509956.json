@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 509956,
+  "subject": {
+    "name": "転生領主の迷惑性技 ~エロスの概念がない世界で現代の知識を使ってみたら~",
+    "name_cn": "转生领主的迷惑性技",
+    "type": "book",
+    "info": "385话 /  2025-02-20 / ルピナス・ルーナーガイスト / 竹書房",
+    "url": "https://bangumi.tv/subject/509956",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/1d/c0/509956_Du66V.jpg",
+      "local_path": "thumbnails/509956.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "2019",
+      "NSFW",
+      "轻小说",
+      "WEB"
+    ],
+    "comment": "何等优秀的官能作品! 和法兰西书院的量产品完全不是一个概念. 以性的社会规训→无羞耻心的世界为切入点的色情漫画也是汗牛充栋, 但这一部真是既有趣又好用. 可惜漫画画工欠了点. 要是能让我最喜欢的纯爱后宫唯一指定画师立花オミナ来操刀就好了.",
+    "date": "2024-09-10",
+    "date_raw": "2024-9-10",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=2#item_509956"
+  }
+}

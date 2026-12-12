@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "subject_id": 183666,
+  "subject": {
+    "name": "Ys VIII -Lacrimosa of DANA- Original Soundtrack mini",
+    "name_cn": "",
+    "type": "music",
+    "info": "2016-07-21",
+    "url": "https://bangumi.tv/subject/183666",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/d5/32/183666_xAnyN.jpg",
+      "local_path": "thumbnails/183666.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "OST",
+      "2016"
+    ],
+    "comment": "冲着封绘买的……到现在还是很喜欢Next Step Towards the Unknown",
+    "date": "2023-12-31",
+    "date_raw": "2023-12-31",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/music/list/seiran/collect#item_183666"
+  }
+}

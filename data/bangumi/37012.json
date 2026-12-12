@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "subject_id": 37012,
+  "subject": {
+    "name": "機甲猟兵メロウリンク",
+    "name_cn": "机甲猎兵迈罗林克",
+    "type": "anime",
+    "info": "12话 /  1988年11月21日 / 神田武幸 / 高橋良輔 / 谷口守泰",
+    "url": "https://bangumi.tv/subject/37012",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/e2/d9/37012_l8dOr.jpg",
+      "local_path": "thumbnails/37012.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "OVA",
+      "SUNRISE",
+      "高桥良辅",
+      "1988",
+      "萝卜",
+      "渡边信一郎",
+      "今西隆志",
+      "原创"
+    ],
+    "comment": "有一种不属于这个时代的类似读《三个火枪手》时带来的快感, 肉身拆萝卜也有一种特殊的浪漫.//Merolink:“我将记住对这个组织的怨恨.”(笑)//配乐很好听, 尤其是爵士赶路曲和男主处刑曲; 女主形象在细节上塑造的不错.//比最后又臭又长的神棍骑兵本篇好看.//大冢明夫欢乐多.",
+    "date": "2022-11-01",
+    "date_raw": "2022-11-1",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=8#item_37012"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 296739,
+  "subject": {
+    "name": "ヴィンランド・サガ SEASON 2",
+    "name_cn": "冰海战记 第二季",
+    "type": "anime",
+    "info": "24话 /  2023年1月9日 / 籔田修平 / 幸村誠「ヴィンランド・サガ」（講談社『アフタヌーン』連載） / 阿比留隆彦",
+    "url": "https://bangumi.tv/subject/296739",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/a4/16/296739_6U6Hg.jpg",
+      "local_path": "thumbnails/296739.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 5,
+    "tags": [
+      "漫画改",
+      "2023",
+      "MAPPA",
+      "TV"
+    ],
+    "comment": "主旨无比先进, 演出叫人恶心; 屁股设计冲突, 观看就像服刑. 体育系二次元男人设勇闯九世纪, 合着你把21世纪校园动画的演出都捎带着打包带上了是吧. 幸村诚想表达的(对“男子气质”的再塑造)和动画所展示的中间隔着一道叫做“视觉效果”的天堑.//中期之后制作水平肉眼可见地正常, 但该便秘还是便秘.",
+    "date": "2023-07-16",
+    "date_raw": "2023-7-16",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=3#item_296739"
+  }
+}

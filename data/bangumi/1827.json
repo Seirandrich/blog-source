@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "subject_id": 1827,
+  "subject": {
+    "name": "時をかける少女",
+    "name_cn": "穿越时空的少女",
+    "type": "book",
+    "info": "3话 /  1967年3月20日 / 筒井康隆 / 丁丁虫 / 鶴書房盛光社 / 238",
+    "url": "https://bangumi.tv/subject/1827",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/ff/ac/1827_h3G8f.jpg",
+      "local_path": "thumbnails/1827.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 4,
+    "tags": [
+      "1965",
+      "轻小说"
+    ],
+    "comment": "虽然time leap确实有很强的洗稿嫌疑...但是哪怕考虑到时代原因这完成度也太低了, 只能说是某种少女漫B级片混在一起的不知所谓的东西.",
+    "date": "2023-12-23",
+    "date_raw": "2023-12-23",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=9#item_1827"
+  }
+}

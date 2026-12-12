@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 38436,
+  "subject": {
+    "name": "機動戦士ガンダムⅡ 哀・戦士編",
+    "name_cn": "机动战士高达 剧场版Ⅱ 哀·战士",
+    "type": "anime",
+    "info": "1话 /  1981年7月11日 / フロアーディレクター：関田修 / 矢立肇、富野喜幸[富野由悠季] / 安彦良和",
+    "url": "https://bangumi.tv/subject/38436",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/4d/fa/38436_9g4G1.jpg",
+      "local_path": "thumbnails/38436.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "剧场版",
+      "SUNRISE",
+      "富野由悠季",
+      "1981",
+      "原创",
+      "萝卜",
+      "高达"
+    ],
+    "comment": "确实多少有点大和号的影子, 但还是劲霸典. 时代的烙印确实重.",
+    "date": "2022-10-07",
+    "date_raw": "2022-10-7",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=9#item_38436"
+  }
+}

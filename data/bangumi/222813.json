@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 222813,
+  "subject": {
+    "name": "女の子が完全なる恋愛にときめかない3つの理由",
+    "name_cn": "女孩不會對完美戀愛怦然心動的三個理由",
+    "type": "book",
+    "info": "2016-07-09 / 土橋真二郎 / KADOKAWA、台灣角川 / 280",
+    "url": "https://bangumi.tv/subject/222813",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/09/40/222813_277wO.jpg",
+      "local_path": "thumbnails/222813.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "2016",
+      "轻小说",
+      "電撃文庫",
+      "土橋真二郎"
+    ],
+    "comment": "像被串在一起的短篇集. 也是相当的奇作. 如果不是行文如此小品戏谑而但凡试图调动一点读者情绪的话, 也许我就会打10/10了.//#3：警惕中间人攻击！//#4：“busco calor en esa imagen de video”. 相当有意思(也许该说象征性)的一章, 但谈论景观社会中的现代楚门们并不是本书的主题.//#5 ：整蛊聚类. 大模型时代再来读关于人工智能通过获得躯体以获得“理解”力的内容, 该说作者是前瞻性强吗……//#6 ：并非贝叶斯",
+    "date": "2024-11-27",
+    "date_raw": "2024-11-27",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect#item_222813"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 308373,
+  "subject": {
+    "name": "らぶみー♡",
+    "name_cn": "珍爱着我",
+    "type": "book",
+    "info": "8话 /  2020-08-29 / きょくちょ / 文苑堂 / 171",
+    "url": "https://bangumi.tv/subject/308373",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/2c/16/308373_rZtKX.jpg",
+      "local_path": "thumbnails/308373.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "きょくちょ",
+      "NSFW",
+      "2020",
+      "文苑堂",
+      "漫画"
+    ],
+    "comment": "",
+    "date": "2023-01-14",
+    "date_raw": "2023-1-14",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=15#item_308373"
+  }
+}

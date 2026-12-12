@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 515,
+  "subject": {
+    "name": "機動戦艦ナデシコ",
+    "name_cn": "机动战舰抚子号",
+    "type": "anime",
+    "info": "26话 /  1996年10月1日 / 佐藤竜雄 / 後藤圭二",
+    "url": "https://bangumi.tv/subject/515",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/2b/8a/515_WDLV4.jpg",
+      "local_path": "thumbnails/515.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 10,
+    "tags": [
+      "XEBEC",
+      "TV",
+      "1996",
+      "萝卜",
+      "原创"
+    ],
+    "comment": "“夢を忘れた子供達”人は言う, “全てを忘れた大人達”僕は言う//抚子不看, 御宅遗憾//“机器人动画大概都是快乐结局吧”//荒诞sf恋爱轻喜剧, 新世代《堂吉诃德》//桑岛法子的恋爱脑役可爱疯了, 完美的《二刺螈》女孩//这算世界系的吧! 算的吧!",
+    "date": "2023-02-03",
+    "date_raw": "2023-2-3",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=5#item_515"
+  }
+}

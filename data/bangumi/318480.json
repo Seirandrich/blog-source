@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 318480,
+  "subject": {
+    "name": "蒼き鋼のアルペジオ (20)",
+    "name_cn": "",
+    "type": "book",
+    "info": "2020-10-30 / ArkPerformance / 少年画報社 / 196",
+    "url": "https://bangumi.tv/subject/318480",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/5f/65/318480_P372J.jpg",
+      "local_path": "thumbnails/318480.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2020",
+      "漫画",
+      "分卷",
+      "raw"
+    ],
+    "comment": "depth.119 最后画的也太有张力, レパルスの恩返し是直接打一发海基弹道导弹是吧, 想起那篇《雌鹿的报恩》了. 这俩東洋艦隊的活宝女仆也确实形象鲜明, 标签演绎的确实好.//之前就觉得是一个出伊甸纪式的故事, depth.121最后 果然要如此了吗?",
+    "date": "2024-02-04",
+    "date_raw": "2024-2-4",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=7#item_318480"
+  }
+}

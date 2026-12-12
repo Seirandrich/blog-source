@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 200887,
+  "subject": {
+    "name": "劇場版 生徒会役員共",
+    "name_cn": "剧场版 妄想学生会",
+    "type": "anime",
+    "info": "2话 /  2017年7月21日 / 金澤洪充 / 氏家ト全（講談社「週刊少年マガジン」連載） / 古田誠",
+    "url": "https://bangumi.tv/subject/200887",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/b2/dc/200887_lRczc.jpg",
+      "local_path": "thumbnails/200887.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2017",
+      "GoHands",
+      "漫画改",
+      "剧场版"
+    ],
+    "comment": "",
+    "date": "2024-03-19",
+    "date_raw": "2024-3-19",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=3#item_200887"
+  }
+}

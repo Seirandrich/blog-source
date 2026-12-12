@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 124765,
+  "subject": {
+    "name": "DARK SOULS II: SCHOLAR OF THE FIRST SIN",
+    "name_cn": "黑暗之魂2：原罪学者",
+    "type": "game",
+    "info": "2015-04-07 / Xbox One、Xbox 360、PS4等 / ARPG",
+    "url": "https://bangumi.tv/subject/124765",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/53/3d/124765_h4a3o.jpg",
+      "local_path": "thumbnails/124765.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "FROMSOFTWARE",
+      "PS4",
+      "2015",
+      "ARPG"
+    ],
+    "comment": "没有玩过黑暗之魂2的人只能度过一段相对失败的人生了, 虽然我很想这么说, 但他真的好堆怪. 地图设计意味不明的地方不少, 主要体现在只有关卡性而缺乏对剧情和设定的指涉. 还有一堆更意味不明的卡一周目流程的怀念香木环节. \r\n\r\n但不管怎么样, 密港拿到嘎子剑之后仍然是一部好作品, 魂系列不能没有魂2, 正如ff7不能没有耶路撒冷. 不管是对于剧情的补全还是后续作品新元素的雏形都能在魂2里体验到.",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=4#item_124765"
+  }
+}

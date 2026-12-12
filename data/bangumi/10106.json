@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 10106,
+  "subject": {
+    "name": "のーぶる☆わーくす",
+    "name_cn": "Noble Works",
+    "type": "game",
+    "info": "2010-12-24 / PC / AVG / ゆずソフト",
+    "url": "https://bangumi.tv/subject/10106",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/74/10/10106_L6f7p.jpg",
+      "local_path": "thumbnails/10106.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "柚子社",
+      "2010",
+      "NSFW",
+      "PC",
+      "ADV"
+    ],
+    "comment": "灯里线clear",
+    "date": "2023-02-13",
+    "date_raw": "2023-2-13",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=3#item_10106"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 49111,
+  "subject": {
+    "name": "ドレスな僕がやんごとなき方々の家庭教師様な件",
+    "name_cn": "女装皇家教师",
+    "type": "book",
+    "info": "2012-02-29 / 野村美月 / エンターブレイン",
+    "url": "https://bangumi.tv/subject/49111",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/19/b8/49111_oowGe.jpg",
+      "local_path": "thumbnails/49111.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "野村美月",
+      "轻小说",
+      "2012",
+      "ファミ通文庫"
+    ],
+    "comment": "放空大脑看完第一卷看后记的时候才发现作者是野村美月...一种完全有违“青春期屁事”刻板印象的作品, 能看这吊人的作品看得这么享受实在是让我吃惊.//这Vol6-7的绘本风世界系贵物写的什么玩意儿, “恋情危机的消解=世界危机的消解”的主题没什么指摘的毕竟这就是世界系, 但是“为重要的人着想的心情比理性更重要”的主题有必要让男主从头说车轱辘话说到尾吗? 大妈想凑字数当我没说.//纵观全篇感觉唯一给够了人物弧光的对象就是圣萝, 男主从头到尾一筋, 其他配角更是符号, 就像泥头车:主角可以攒够钱从江铃换成一汽, 但这并不影响读者看到江铃和一汽就知道且仅知道下一刻就是“他要创人了”.// Vol8一整卷的后日谈把铜主角从9岁等到了17岁, 只能说不是不行吧……但是我怎么感觉野村大妈想的是“只要我用一整卷放闪我的目标读者就会忘记他们先前所有的微辞”呢?",
+    "date": "2023-11-10",
+    "date_raw": "2023-11-10",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=11#item_49111"
+  }
+}

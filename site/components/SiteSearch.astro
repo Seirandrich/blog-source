@@ -1,0 +1,72 @@
+<form class="site-search" role="search" aria-label="站内搜索" action="https://www.google.com/search" method="get" target="_blank">
+  <label class="visually-hidden" for="site-search-query">站内搜索</label>
+  <input type="hidden" name="as_sitesearch" value="seirandrich.github.io" />
+  <input id="site-search-query" type="search" name="q" placeholder="站内搜索" required autocomplete="off" enterkeyhint="search" />
+  <button type="submit" aria-label="搜索">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" />
+      <path d="m15.5 15.5 5 5" />
+    </svg>
+  </button>
+</form>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('.site-search');
+  const input = form?.querySelector<HTMLInputElement>('[name="q"]');
+
+  if (form && input) {
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const query = input.value.trim();
+      if (!query) {
+        input.value = '';
+        input.reportValidity();
+        return;
+      }
+      const url = new URL(form.action);
+      url.searchParams.set('q', `site:seirandrich.github.io ${query}`);
+      window.open(url.href, '_blank', 'noopener,noreferrer');
+    });
+  }
+</script>
+
+<style>
+  .site-search {
+    display: flex;
+    align-items: center;
+    margin-top: 0.75rem;
+    border: 1px solid var(--line);
+    background: rgb(26 42 51 / 0.18);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+  }
+  .site-search:focus-within { border-color: var(--accent); }
+  .site-search input[type='search'] {
+    flex: 1;
+    min-width: 0;
+    min-height: 2.75rem;
+    padding: 0.55rem 1rem;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  .site-search input::placeholder { color: var(--muted); opacity: 1; }
+  .site-search input:focus-visible { outline: none; }
+  .site-search button {
+    display: grid;
+    place-items: center;
+    align-self: stretch;
+    min-width: 2.75rem;
+    padding: 0 0.85rem;
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+  }
+  .site-search button:hover { color: var(--ivory); background: var(--surface); }
+  .site-search button:focus-visible { outline-offset: -3px; }
+</style>

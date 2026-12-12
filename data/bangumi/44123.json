@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 44123,
+  "subject": {
+    "name": "月に寄りそう乙女の作法",
+    "name_cn": "近月少女的礼仪",
+    "type": "game",
+    "info": "2012年10月26日 (PC) / PC、PSV / 恋愛ADV / Navel",
+    "url": "https://bangumi.tv/subject/44123",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/73/87/44123_k8Rmk.jpg",
+      "local_path": "thumbnails/44123.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2012",
+      "PC",
+      "ADV"
+    ],
+    "comment": "",
+    "date": "2024-01-12",
+    "date_raw": "2024-1-12",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=2#item_44123"
+  }
+}

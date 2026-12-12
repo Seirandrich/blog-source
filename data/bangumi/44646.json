@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 44646,
+  "subject": {
+    "name": "機動戦士クロスボーン・ガンダム スカルハート",
+    "name_cn": "机动战士海盗高达 骷髅之心",
+    "type": "book",
+    "info": "6话 /  2005-01-26 / 長谷川裕一 / 角川書店 / 194",
+    "url": "https://bangumi.tv/subject/44646",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/88/e3/44646_o6l14.jpg",
+      "local_path": "thumbnails/44646.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "长谷川裕一",
+      "2005",
+      "萝卜",
+      "高达",
+      "漫画"
+    ],
+    "comment": "B高达笑死, “头以下的部分都是装饰, 上面的大人物是不会懂的!” ←看了v高达之后: 头也是装饰!//猴子卫星那段的黑色幽默也切实地戳到了我的笑点. 甚至还有西布克狗男女和朱总大活跃.",
+    "date": "2022-11-07",
+    "date_raw": "2022-11-7",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=16#item_44646"
+  }
+}

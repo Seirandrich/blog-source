@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 34515,
+  "subject": {
+    "name": "星界の断章 誕生",
+    "name_cn": "星界的断章 诞生",
+    "type": "anime",
+    "info": "1话 /  2000年4月7日 / 鍋島修 / 森岡浩之 / 渡部圭祐",
+    "url": "https://bangumi.tv/subject/34515",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/17/75/34515_qBs9L.jpg",
+      "local_path": "thumbnails/34515.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "川澄綾子",
+      "轻小说改",
+      "2000",
+      "OVA"
+    ],
+    "comment": "补了个女主亲爹妈的罗曼史",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=12#item_34515"
+  }
+}

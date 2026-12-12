@@ -1,0 +1,68 @@
+<div class="today-date" aria-label="今日日期">
+  <time id="site-today" class="visually-hidden" title="北京时间"></time>
+  <span id="site-eora" class="eora-date" hidden></span>
+</div>
+
+<script>
+  import { describeEoraDate, formatEoraDate, getEoraDate } from '../lib/eora-calendar';
+
+  const today = document.querySelector<HTMLTimeElement>('#site-today');
+  const eora = document.querySelector<HTMLElement>('#site-eora');
+  const formatter = new Intl.DateTimeFormat('zh-CN', {
+    timeZone: 'Asia/Shanghai',
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric',
+  });
+  let timer: number | undefined;
+
+  function updateDate() {
+    window.clearTimeout(timer);
+    if (!today || !eora) return;
+    const now = new Date();
+    const parts = formatter.formatToParts(now);
+    const part = (type: Intl.DateTimeFormatPartTypes) => parts.find(item => item.type === type)!.value;
+    const date = `${part('year')}-${part('month').padStart(2, '0')}-${part('day').padStart(2, '0')}`;
+    if (today.dateTime !== date) {
+      today.dateTime = date;
+      today.textContent = formatter.format(now);
+    }
+
+    // Eora may change dates while the Gregorian date stays the same.
+    const eoraDate = getEoraDate(now);
+    eora.textContent = formatEoraDate(eoraDate);
+    eora.title = `${describeEoraDate(eoraDate)} · 北京时间 ${formatter.format(now)}`;
+    eora.hidden = false;
+
+    const nextMidnight = Date.parse(`${date}T00:00:00+08:00`) + 86_400_000;
+    const delay = Math.min(nextMidnight - now.getTime(), eoraDate.nextChange - now.getTime(), 60_000);
+    timer = window.setTimeout(updateDate, Math.max(1, delay));
+  }
+
+  updateDate();
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) updateDate();
+  });
+</script>
+
+<style>
+  .today-date {
+    min-height: 4.75rem;
+    display: grid;
+    align-items: center;
+    padding: 1rem 0;
+    font-family: 'EB Garamond', 'Iowan Old Style', Georgia, serif;
+    font-size: clamp(1.45rem, 2.3vw, 1.9rem);
+    font-weight: 400;
+    line-height: 1.3;
+    letter-spacing: 0.025em;
+    text-align: right;
+    font-variant-numeric: lining-nums proportional-nums;
+  }
+  .eora-date {
+    color: var(--ivory);
+  }
+  @media (max-width: 760px) {
+    .today-date { font-size: clamp(1.15rem, 4.3vw, 1.65rem); min-height: 4.25rem; }
+  }
+</style>

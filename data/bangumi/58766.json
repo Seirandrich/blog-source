@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "subject_id": 58766,
+  "subject": {
+    "name": "Dragonlance Chronicles",
+    "name_cn": "龙枪编年史",
+    "type": "book",
+    "info": "1984-11 / Tracy Hickman、Margaret Weis / Random House",
+    "url": "https://bangumi.tv/subject/58766",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/67/0c/58766_A77n5.jpg",
+      "local_path": "thumbnails/58766.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "1984",
+      "轻小说"
+    ],
+    "comment": "给龙枪编年史的8/10其实并不算公正, 毕竟我连《TRPG玩家在异世界打造最强角色》这本厕纸都给了8. 但龙枪着重描写的对象在于人物弧光, 比之于更灰色的现实主义架空文学(特指《猎魔人》)而言, 这种最为经典的AD&D模组只能不留情面地被说成活在LotR阴影下的过于游戏化的旅程(与角色塑造), 以玩家视角经历一段波澜壮阔的奥德赛, 再迎来一个五军之战式的结局. 作者有在脚注中提过, 主角的形象来自星际迷航的库克舰长; 人物之间的纠葛确实更新世界一点. 你这女巫的坩锅料不够猛啊. 题外话是得益于大量的作者脚注学到了不少创作技巧. 以及不得不提到的一点是其中一个作者的摩门教信念确实深重影响了全书的结构, 不过在一个神真的会显神迹的世界观里还是信神为好...",
+    "date": "2023-08-29",
+    "date_raw": "2023-8-29",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=12#item_58766"
+  }
+}

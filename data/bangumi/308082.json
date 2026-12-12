@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 308082,
+  "subject": {
+    "name": "翼の帰る処  番外編 ―君に捧ぐ、花の冠―",
+    "name_cn": "",
+    "type": "book",
+    "info": "2018-01-25 / 妹尾 ゆふ子 / 幻冬舎コミックス / 285",
+    "url": "https://bangumi.tv/subject/308082",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/f8/ac/308082_knnk9.jpg",
+      "local_path": "thumbnails/308082.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "轻小说",
+      "2018",
+      "分卷",
+      "幻冬舎"
+    ],
+    "comment": "大贵族当街杀小贵族被判闭门思过三天, 我看哭了. 可惜插画只有拍照版本, 没法欣赏18年的现代画风了. 回头去zlib搜搜看.",
+    "date": "2023-04-03",
+    "date_raw": "2023-4-3",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=14#item_308082"
+  }
+}

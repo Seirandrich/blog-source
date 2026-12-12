@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 219415,
+  "subject": {
+    "name": "蒼鋼の冒涜者＜ブルースチール・ブラスフェマ＞",
+    "name_cn": "苍钢的冒渎者",
+    "type": "book",
+    "info": "2015-04-30 / 榊一郎 / ホビージャパン",
+    "url": "https://bangumi.tv/subject/219415",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/5c/65/219415_90606.jpg",
+      "local_path": "thumbnails/219415.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "榊一郎",
+      "2015",
+      "HJ文庫",
+      "轻小说"
+    ],
+    "comment": "女一的人物弧光不错，但是在10年之后来看这东西被腰斩了真是不可思议...",
+    "date": "2024-11-10",
+    "date_raw": "2024-11-10",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=2#item_219415"
+  }
+}

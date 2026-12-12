@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 364812,
+  "subject": {
+    "name": "主人公にはなれない僕らの妥協から始める恋人生活",
+    "name_cn": "无法成为主角的我们从妥协开始的恋人生活",
+    "type": "book",
+    "info": "2021-06-25 / 鴨野うどん / オーバーラップ",
+    "url": "https://bangumi.tv/subject/364812",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c3/71/364812_xkkt9.jpg",
+      "local_path": "thumbnails/364812.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "轻小说",
+      "2021",
+      "オーバーラップ文庫"
+    ],
+    "comment": "一股大人臭的某种互舔伤口系故事，看得我モヤモヤ。只能感谢编辑部把这书打ち切る了，以能让我今晚拥有一个正常的睡眠。还有作者你究竟对时尚和潮流有多执着，写有汉字的文化衫难道不是很正常的东西吗！",
+    "date": "2024-10-11",
+    "date_raw": "2024-10-11",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=2#item_364812"
+  }
+}

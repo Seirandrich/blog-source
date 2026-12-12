@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 404088,
+  "subject": {
+    "name": "マイガール・マイボーイ",
+    "name_cn": "我的女孩・我的男孩",
+    "type": "book",
+    "info": "6话 /  2022-10-31 / イゲドアハ / ワニマガジン社 / 164",
+    "url": "https://bangumi.tv/subject/404088",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/f1/57/404088_CYv8A.jpg",
+      "local_path": "thumbnails/404088.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2022",
+      "NSFW",
+      "漫画"
+    ],
+    "comment": "纯到掉眼泪了, 怎么这么纯啊. 笔触有点像几花.",
+    "date": "2023-10-24",
+    "date_raw": "2023-10-24",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=11#item_404088"
+  }
+}

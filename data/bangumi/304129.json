@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 304129,
+  "subject": {
+    "name": "したくてしたくて",
+    "name_cn": "",
+    "type": "book",
+    "info": "10话 /  2020-06-17 / いーむす・アキ / ワニマガジン社 / 192",
+    "url": "https://bangumi.tv/subject/304129",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/e0/fa/304129_CZHWX.jpg",
+      "local_path": "thumbnails/304129.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "漫画",
+      "いーむす・アキ",
+      "2020",
+      "NSFW"
+    ],
+    "comment": "温故而知新, アニノイヌマニ是我认识老师的第一篇. 完美诠释了何为细节上的色情感.",
+    "date": "2023-04-15",
+    "date_raw": "2023-4-15",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=14#item_304129"
+  }
+}

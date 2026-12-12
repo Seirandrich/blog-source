@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 24858,
+  "subject": {
+    "name": "征王の迷宮塔",
+    "name_cn": "征王之迷宫塔",
+    "type": "book",
+    "info": "2011-04-20 / 瀬尾つかさ / 一迅社",
+    "url": "https://bangumi.tv/subject/24858",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/ba/a0/24858_v1606.jpg",
+      "local_path": "thumbnails/24858.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 4,
+    "tags": [
+      "轻小说",
+      "2011",
+      "一迅社文庫"
+    ],
+    "comment": "收了一个不知道多久之前的尾, 老翻译也确实是不讲究...",
+    "date": "2024-04-17",
+    "date_raw": "2024-4-17",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=5#item_24858"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 443223,
+  "subject": {
+    "name": "俺と妹の血、つながってませんでした",
+    "name_cn": "我跟妹妹，其实没有血缘关系",
+    "type": "book",
+    "info": "2023-02-17 / 村田天 / KADOKAWA",
+    "url": "https://bangumi.tv/subject/443223",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/00/0d/443223_4Pj5F.jpg",
+      "local_path": "thumbnails/443223.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 5,
+    "tags": [
+      "2022",
+      "轻小说",
+      "ファンタジア文庫"
+    ],
+    "comment": "没有特色就是最大的特色",
+    "date": "2023-12-23",
+    "date_raw": "2023-12-23",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=9#item_443223"
+  }
+}

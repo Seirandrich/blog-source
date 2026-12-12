@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 485095,
+  "subject": {
+    "name": "龍盤七朝 ケルベロス 壱",
+    "name_cn": "",
+    "type": "book",
+    "info": "2009-12- 16 / 古橋秀之 / アスキー・メディアワークス / 322",
+    "url": "https://bangumi.tv/subject/485095",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/e8/05/485095_Yn3fC.jpg",
+      "local_path": "thumbnails/485095.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "2009",
+      "古橋秀之",
+      "轻小说",
+      "raw",
+      "メディアワークス文庫"
+    ],
+    "comment": "古桥的中华fantasy語彙力还是太高了读起来是真的费劲……如果说上次那本IX是试图模仿金庸的话这本就真的只是借用一个舞台背景了. 打戏写的也确实爽, 如果不是中国人看起来也许会更着迷一点, 但是看上去很酷的martial arts设定对于国人而言还是太落后了些(真要有人能写出HEMA类似的东西异域感就直接把我拿捏了, 外来的swordmaster会打架啊). 还是等日语再熟一点再去看秋山的sharedworld作吧.//《蘭珈の天下》一章把情绪调动起来了结果就要一卷太监了, 古桥你还是人吗?//我建议一卷太监入刑. 你要是结局把主角都写死了那一卷完还能原谅, 有烟无伤(虽然其实有伤吧但起码没死)之后怎么就太监了啊草.",
+    "date": "2024-04-20",
+    "date_raw": "2024-4-20",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=5#item_485095"
+  }
+}

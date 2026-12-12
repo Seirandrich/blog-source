@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 245169,
+  "subject": {
+    "name": "不徳のギルド",
+    "name_cn": "不道德公会",
+    "type": "book",
+    "info": "2018-03-22 / 河添太一 / スクウェア・エニックス",
+    "url": "https://bangumi.tv/subject/245169",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c3/be/245169_8W8V1.jpg",
+      "local_path": "thumbnails/245169.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "2017",
+      "漫画",
+      "raw"
+    ],
+    "comment": "虽然感觉现在剧情的处理还是稍嫌严肃, 但作者想要传递的“有趣”与“色情”确实被充分地感受到了. 可以看出作者有认真尝试铺陈世界观, 考虑到漫画类型这是十分可圈可点的.//在世界的中心呼唤三俗深夜动画, Make 二次元 great again. 这才是我们这个时代需要的作品啊!",
+    "date": "2024-07-02",
+    "date_raw": "2024-7-2",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=4#item_245169"
+  }
+}

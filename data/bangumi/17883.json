@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 17883,
+  "subject": {
+    "name": "僕は友達が少ない",
+    "name_cn": "我的朋友很少",
+    "type": "anime",
+    "info": "12话 /  2011年10月6日 / 斎藤久 / 平坂読（MF文庫J／メディアファクトリー刊） / 渡邊義弘",
+    "url": "https://bangumi.tv/subject/17883",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/80/d1/17883_58mrm.jpg",
+      "local_path": "thumbnails/17883.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2011",
+      "轻小说改",
+      "TV",
+      "AIC"
+    ],
+    "comment": "",
+    "date": "2024-06-01",
+    "date_raw": "2024-6-1",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=3#item_17883"
+  }
+}

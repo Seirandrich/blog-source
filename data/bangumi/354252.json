@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 354252,
+  "subject": {
+    "name": "アネハメ 俺の初恋が実姉なわけがない",
+    "name_cn": "姐姐交合 我的初恋不可能是亲姐姐",
+    "type": "anime",
+    "info": "2话 /  2021年12月3日 / 「アネハメ 俺の初恋が実姉なわけがない」（著者：懺悔 挿絵：へいろー） / 七月十一日郎",
+    "url": "https://bangumi.tv/subject/354252",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/07/2f/354252_9x2gL.jpg",
+      "local_path": "thumbnails/354252.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "OVA",
+      "2021",
+      "轻小说改",
+      "NSFW",
+      "メリー・ジェーン"
+    ],
+    "comment": "sex相声还行...这sex如喝水姐控剧本我都怀疑是柚木N",
+    "date": "2023-02-09",
+    "date_raw": "2023-2-9",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=5#item_354252"
+  }
+}

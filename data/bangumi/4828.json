@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 4828,
+  "subject": {
+    "name": "マブラヴ オルタネイティヴ",
+    "name_cn": "Muv-Luv Alternative",
+    "type": "game",
+    "info": "2006-02-24、2006-09-22、2011-10-27等 / PC、Xbox 360、PS3等 / ADV あいとゆうきのおとぎばなし / âge",
+    "url": "https://bangumi.tv/subject/4828",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/de/3f/4828_81B8A.jpg",
+      "local_path": "thumbnails/4828.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "âge",
+      "2006",
+      "萝卜",
+      "NSFW",
+      "ADV"
+    ],
+    "comment": "机设和命名深得我心, 虽然我看这个准全灭结局没啥感觉甚至还想笑...冥夜领便当之前设了个三分钟的定时炸弹, 结果我挂着游戏autoplay过了好久人还没死, 直接给我整笑了. 但本身作为loop系的作品绝对称不上差.\r\n\r\nbtw, 这个青梅恶堕能不能算是给外星人作品定了个范式啊.",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=4#item_4828"
+  }
+}

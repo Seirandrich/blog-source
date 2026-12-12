@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 273877,
+  "subject": {
+    "name": "彼方のアストラ",
+    "name_cn": "彼方的阿斯特拉",
+    "type": "anime",
+    "info": "12话 /  2019年7月3日 / 安藤正臣 / 篠原健太（集英社ジャンプ コミックス刊） / 黒澤桂子",
+    "url": "https://bangumi.tv/subject/273877",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/2e/1e/273877_zYw5N.jpg",
+      "local_path": "thumbnails/273877.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 5,
+    "tags": [
+      "漫画改",
+      "2019",
+      "横山克",
+      "TV",
+      "細谷佳正"
+    ],
+    "comment": "如果写政治仅限于“反战败”和“反对一切战争”的二极管脑, 那还不如不写为好.",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=12#item_273877"
+  }
+}

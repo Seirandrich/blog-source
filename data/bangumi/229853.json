@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 229853,
+  "subject": {
+    "name": "機動戦士ガンダム サンダーボルト ORIGINAL SOUNDTRACK 2",
+    "name_cn": "",
+    "type": "music",
+    "info": "2017-11-15 / 市川愛、オーニソロジー、The Yellow Tricycle、小田朋美、坂本愛江、吉田沙良",
+    "url": "https://bangumi.tv/subject/229853",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/b6/d9/229853_9DaD2.jpg",
+      "local_path": "thumbnails/229853.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "菊地成孔",
+      "OST",
+      "2017"
+    ],
+    "comment": "jazz+山呗的尝试很有趣, 和尚的几首都太吵了.",
+    "date": "2023-01-28",
+    "date_raw": "2023-1-28",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/music/list/seiran/collect#item_229853"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 37141,
+  "subject": {
+    "name": "Baldur's Gate 3",
+    "name_cn": "博德之门3",
+    "type": "game",
+    "info": "2023年8月3日 / PC、PS5、macOS等 / CRPG / Larian Studios",
+    "url": "https://bangumi.tv/subject/37141",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/21/f3/37141_es6k6.jpg",
+      "local_path": "thumbnails/37141.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "2023",
+      "LarianStudios",
+      "CRPG",
+      "PC"
+    ],
+    "comment": "140h平衡一周目+20h联机, 瑕不掩瑜的10/10. 自接触《猎魔人》系列五六年以来第一个如此沉浸的奇幻世界观. 其卓越之处正在于拉瑞安在一个超现实的史诗叙事的正邪相抗的主线的天穹下滋润了现实主义的沃土, 譬如贯穿整个游戏的难民问题和第三章的矛盾的集中爆发, 受制于邪教的某位主角, 暴力机关在非常时期的越界. 尽管一些角色塑造和冲突设计不乏西幻样板戏之嫌, 但(很大程度上来自于配音的)角色的鲜活程度足以让人在游玩时完全忽视这一点. 再一点是相较3r而言5e的规则好上手太多; 这也得益于拉瑞安的开放式设计, 自由度拉满. 有了BG3的经验也许会再去试试上手PF. 配乐, 场景设计, 物品描述之类的暂且略下不表, 总之就是非常优秀! 第三章最后的赶工嫌疑也盖不住的优秀! 对他使用divine smite吧!//玩了pf回来扣一分, 5e策略深度太浅.",
+    "date": "2023-09-29",
+    "date_raw": "2023-9-29",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=2#item_37141"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 74803,
+  "subject": {
+    "name": "蒼き鋼のアルペジオ (06)",
+    "name_cn": "",
+    "type": "book",
+    "info": "2012-10-30 / Ark Performance / 少年画報社 / 173",
+    "url": "https://bangumi.tv/subject/74803",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/56/37/74803_jp.jpg",
+      "local_path": "thumbnails/74803.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2012",
+      "漫画",
+      "分卷",
+      "raw"
+    ],
+    "comment": "p.29 整一个小寡妇看遗像分镜, 实在绷不住了. 很有感觉!//高雄画的确实可爱, 亲女儿无疑//情けないやつだInglaterraの諸君",
+    "date": "2024-01-30",
+    "date_raw": "2024-1-30",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=7#item_74803"
+  }
+}

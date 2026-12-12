@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 320239,
+  "subject": {
+    "name": "血与心",
+    "name_cn": "",
+    "type": "anime",
+    "info": "12话 /  2022年11月2日 / 魔恩·杨璐 / 李昀 / 张筱北、孟凡昌、沈世初",
+    "url": "https://bangumi.tv/subject/320239",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/1d/23/320239_8737f.jpg",
+      "local_path": "thumbnails/320239.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 3,
+    "tags": [
+      "WEB",
+      "崇卓动画",
+      "2022",
+      "国产",
+      "漫画改"
+    ],
+    "comment": "比领风者之流好不少, 有平远参与制作应该质量能够得到保证. 话说这剧组也真够穷的...//中文部分的声优演出盖不住的尴尬...不过我不看国漫大概没什么参考价值//最关键的主角身份认同的转变感觉是完全没有拍出来, 令人失望. 看了ep8感觉少看一集. 我感觉还是官话说多了, 台本更土一点也许会好不少吧.//建议编剧看看太阳之牙//每一话的含金量不如最后两分钟的旁白//难拍的主题还是少拍点, 还是别糟",
+    "date": "2023-01-12",
+    "date_raw": "2023-1-12",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=6#item_320239"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 484023,
+  "subject": {
+    "name": "うじには物語がある",
+    "name_cn": "有故事的宇治",
+    "type": "anime",
+    "info": "1话 /  2024年3月9日 / 山村卓也 / 成松健吾",
+    "url": "https://bangumi.tv/subject/484023",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/db/88/484023_a131j.jpg",
+      "local_path": "thumbnails/484023.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2024",
+      "京都动画",
+      "原创",
+      "WEB"
+    ],
+    "comment": "很好旅游宣传与跟拍视点与帽子美少女，使我鸟居訇然中开",
+    "date": "2024-03-09",
+    "date_raw": "2024-3-9",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=3#item_484023"
+  }
+}

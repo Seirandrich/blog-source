@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 329114,
+  "subject": {
+    "name": "陰の実力者になりたくて！",
+    "name_cn": "想要成为影之实力者！",
+    "type": "anime",
+    "info": "20话 /  2022年10月5日 / 中西和也 / 逢沢大介（「陰の実力者になりたくて!」／KADOKAWA刊） / 飯野まこと",
+    "url": "https://bangumi.tv/subject/329114",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/39/96/329114_mB55b.jpg",
+      "local_path": "thumbnails/329114.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2022",
+      "轻小说改",
+      "Nexus",
+      "中西和也",
+      "TV"
+    ],
+    "comment": "水准意外的高, 可以看出动画制作组确实是有想法的. 包括但不限于节奏处理, 相较原作的内容调整, 整蛊力度. 当然女人也确实画的好看, elf很多, 还有切黑香菜, 这是好的. 这种优秀的厕纸改值得多出几季. 中西和也未来可期啊.",
+    "date": "2023-02-18",
+    "date_raw": "2023-2-18",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=5#item_329114"
+  }
+}

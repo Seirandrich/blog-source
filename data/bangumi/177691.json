@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 177691,
+  "subject": {
+    "name": "WORLD END ECONOMiCA II",
+    "name_cn": "",
+    "type": "book",
+    "info": "2015-03-10 / 支倉凍砂 / KADOKAWA/アスキー・メディアワークス / 664",
+    "url": "https://bangumi.tv/subject/177691",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/8a/70/177691_jp.jpg",
+      "local_path": "thumbnails/177691.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "轻小说",
+      "分卷",
+      "2015",
+      "電撃文庫"
+    ],
+    "comment": "必要之土——terra necessaria, 一方面是terra对于寸土寸金的月面自贸区和后文情节推动的必要性, 一方面是我最讨厌的土得不行的靠羁绊东山再起环节但是对于剧情发展的必要性, 天才双关啊//他妈的简直天主教文学, 真行//啥年代了谁家教宗还绝罚人啊?//太伟大了哈耶克!//后记破梗, 不好评价了",
+    "date": "2023-12-31",
+    "date_raw": "2023-12-31",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=9#item_177691"
+  }
+}

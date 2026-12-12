@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 282,
+  "subject": {
+    "name": "狼と香辛料",
+    "name_cn": "狼与香辛料",
+    "type": "anime",
+    "info": "13话 /  2008年1月8日 / 高橋丈夫 / 支倉凍砂（メディアワークス・電撃文庫刊） / 黒田和也",
+    "url": "https://bangumi.tv/subject/282",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/6a/9a/282_yTm70.jpg",
+      "local_path": "thumbnails/282.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "轻小说改",
+      "小清水亚美",
+      "2008",
+      "TV"
+    ],
+    "comment": "童年女神和童年回忆. 赫萝你带我走吧.",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=11#item_282"
+  }
+}

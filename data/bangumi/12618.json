@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 12618,
+  "subject": {
+    "name": "劇場版 マクロスF 恋離飛翼 〜サヨナラノツバサ〜",
+    "name_cn": "剧场版 超时空要塞F 恋离飞翼",
+    "type": "anime",
+    "info": "1话 /  2011年2月26日 / 河森正治 / 河森正治、スタジオぬえ / 江端里沙、高橋裕一",
+    "url": "https://bangumi.tv/subject/12618",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/9d/c1/12618_2JnGb.jpg",
+      "local_path": "thumbnails/12618.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "剧场版",
+      "菅野洋子",
+      "2011",
+      "原创",
+      "萝卜"
+    ],
+    "comment": "节奏屎，剧情也怪，不及本篇半根姬霸毛(跟delta剧场版一样啊, 我怀疑导演不指望没看过本篇的人看懂总集篇剧情).\r\n\r\n唯一的好处是能够看到銀河の妖精的各种发型，还有平行世界里天降青梅的无敌设定。 这男主噶别人辫子，落一个泽拉图一样的结局不过分吧。神圣的卡拉又被腐化力（悲",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=12#item_12618"
+  }
+}

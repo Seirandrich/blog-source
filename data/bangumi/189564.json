@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 189564,
+  "subject": {
+    "name": "異世界とわたし、どっちが好きなの?",
+    "name_cn": "异世界和我，你喜欢哪一个？",
+    "type": "book",
+    "info": "2016-06-24 / 暁雪 / KADOKAWA",
+    "url": "https://bangumi.tv/subject/189564",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/b0/66/189564_uVPdh.jpg",
+      "local_path": "thumbnails/189564.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2016",
+      "轻小说",
+      "MF文庫J"
+    ],
+    "comment": "谢谢, 很适合睡前放空大脑. 现在脑子里只有共享兴趣的美少女了.",
+    "date": "2023-10-03",
+    "date_raw": "2023-10-3",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=12#item_189564"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 81969,
+  "subject": {
+    "name": "小さな魔女と空飛ぶ狐",
+    "name_cn": "小魔女与飞天狐",
+    "type": "book",
+    "info": "2010-09-10 / 南井 大介 / アスキーメディアワークス / 335",
+    "url": "https://bangumi.tv/subject/81969",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c2/b9/81969_jp.jpg",
+      "local_path": "thumbnails/81969.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "轻小说",
+      "大槍葦人",
+      "2010",
+      "電撃文庫"
+    ],
+    "comment": "中东内战和多方干涉军跳过代理人环节直接下场打架的背景, 日本人都是精德就不必再说了, 但我是实在受不了第三帝国风cosplay. 插画居然是大枪, 惊了. 空战描写在狗斗和任务目标层面很王牌空战, 虽然作者确实很喜欢堆名词但观感也还行...感觉是军宅自娱自乐性质产物. 其实我觉得女主角这种天才少女科学家设定最好换成架空魔法系世界观观感就会好很多了. 以及这部恶意黑nash多少有点让人看不下去...",
+    "date": "2023-04-15",
+    "date_raw": "2023-4-15",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=14#item_81969"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 16557,
+  "subject": {
+    "name": "装甲騎兵ボトムズ レッドショルダードキュメント 野望のルーツ",
+    "name_cn": "装甲骑兵 红肩队档案：野心的根源",
+    "type": "anime",
+    "info": "1话 /  1988年3月19日 / 高橋良輔 / 高橋良輔 / 塩山紀生",
+    "url": "https://bangumi.tv/subject/16557",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/12/55/16557_VZY24.jpg",
+      "local_path": "thumbnails/16557.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "OVA",
+      "高桥良辅",
+      "SUNRISE",
+      "萝卜",
+      "1988",
+      "原创"
+    ],
+    "comment": "红肩队和激励哥的秘辛. 每次看到这种更写实的高桥式nt描写时总会让我想起看高达时刻意遗忘的东西, 即日本人对于这种秘密/精英部队病态的崇拜和追求.",
+    "date": "2022-12-02",
+    "date_raw": "2022-12-2",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=7#item_16557"
+  }
+}

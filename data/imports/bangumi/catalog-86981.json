@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "kind": "bangumi_index_markdown",
+  "index_id": 86981,
+  "source_url": "https://bangumi.tv/index/86981",
+  "imported_at": "2026-12-12T23:17:13+08:00",
+  "status": "created",
+  "record_count": 6,
+  "ordered_subject_ids": [
+    237,
+    508,
+    2179,
+    146130,
+    284762,
+    611320
+  ],
+  "uncollected_subject_ids": [],
+  "source_updated_at": "2025-12-30T23:36:28+08:00",
+  "candidate_sha256": "205cb67346aee3c631b4488bfe301b32016f83bb785aa59a65db57595187b80a",
+  "destination": "content/posts/bangumi-index-86981/index.md"
+}

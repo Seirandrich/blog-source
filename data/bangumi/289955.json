@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 289955,
+  "subject": {
+    "name": "アクマでJK!",
+    "name_cn": "小恶魔JK！",
+    "type": "book",
+    "info": "8话 /  2019-10-28 / 神毛物由宇 / 茜新社 / 183",
+    "url": "https://bangumi.tv/subject/289955",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/75/75/289955_5qYBt.jpg",
+      "local_path": "thumbnails/289955.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "2019",
+      "神毛物由宇",
+      "NSFW",
+      "漫画"
+    ],
+    "comment": "业界假催眠始祖收录在这部里",
+    "date": "2023-02-12",
+    "date_raw": "2023-2-12",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=15#item_289955"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 1836,
+  "subject": {
+    "name": "スカイ・クロラ The Sky Crawlers",
+    "name_cn": "空中杀手",
+    "type": "anime",
+    "info": "1话 /  2008年8月2日 / 押井守 / 森博嗣 / 西尾鉄也",
+    "url": "https://bangumi.tv/subject/1836",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/f2/6d/1836_5fH2v.jpg",
+      "local_path": "thumbnails/1836.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "押井守",
+      "剧场版",
+      "川井宪次",
+      "2008",
+      "Production.I.G",
+      "轻小说改"
+    ],
+    "comment": "二周目, 8\\to 9. //添了些许希望的倒影的《大炮之街》与令人窒息的《王立宇宙军》, 虽然这样对比并不妥帖.// 一旦开始主观地将自己的生活投射于作品之上时, 就难以单纯地谈论其内容. 大概会多刷几遍吧.//名台词就不做摘录了, 毕竟独白式的说理只会让人倦怠. 但“不要用你们的怜悯侮辱他”.//再次感到了川井宪次(和project ace)的强大.",
+    "date": "2023-02-08",
+    "date_raw": "2023-2-8",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=5#item_1836"
+  }
+}

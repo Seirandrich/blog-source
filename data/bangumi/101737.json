@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 101737,
+  "subject": {
+    "name": "リング・オブ・ガンダム",
+    "name_cn": "高达之环",
+    "type": "anime",
+    "info": "1话 /  2009年8月21日 / 矢立肇、富野由悠季",
+    "url": "https://bangumi.tv/subject/101737",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/7e/f5/101737_i23jo.jpg",
+      "local_path": "thumbnails/101737.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "SUNRISE",
+      "2009",
+      "萝卜",
+      "富野由悠季",
+      "高达",
+      "原创",
+      "菅野洋子"
+    ],
+    "comment": "三癞子3d初显锋芒, 质感比igloo漂亮.",
+    "date": "2023-01-14",
+    "date_raw": "2023-1-14",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=6#item_101737"
+  }
+}

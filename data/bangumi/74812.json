@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 74812,
+  "subject": {
+    "name": "僕らはみんな河合荘",
+    "name_cn": "我们大家的河合庄",
+    "type": "book",
+    "info": "92话 /  2011-05-30 / 宮原るり / 少年画報社、長鴻出版社",
+    "url": "https://bangumi.tv/subject/74812",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/0f/1e/74812_F2Mf1.jpg",
+      "local_path": "thumbnails/74812.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2011",
+      "漫画",
+      "raw"
+    ],
+    "comment": "“龙、精灵与可爱的女孩还是留给幻想为好”——可能做的最好的一点是女主角外的所有年轻女性的“无聊的大人”程度都让人厌烦，更衬不愿遵守社交规则的文系美少女的儚さ。封面真厉害/纯jb阅读理解，俚语方言女性用语一半靠猜/各种意义都是十年前的王道ラブコメ，包括受不了的点在内。擅长塑造氛围而不擅推进剧情与感情，反手用无脑手段毁氛围，幽默←不算这两卷全程姨母笑，下ネタ立大功/女主外最喜欢シロ，蝈蝻至死是少年(乐/卷1被超率直男主击坠，抹布西/卷2形容高中出道“发现可爱是作り物”，不愧女作者，锐/卷4第三话下棋，好可爱的小さな我儘/卷6怨念见单行本条目/卷8开窍了…哦咩爹托/卷9关键帧在日常和下ネタ间振荡，姑且算是一个好的平衡/卷11番外3硬把全息影像用光固化附上现实的沉重，给试情马x2强塞镜头恶心坏了。女作者劣根再添岛国排异传统，异质分子抹平棱角回归社会就叫成长?",
+    "date": "2024-02-24",
+    "date_raw": "2024-2-24",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=6#item_74812"
+  }
+}

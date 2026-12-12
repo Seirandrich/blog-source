@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 102140,
+  "subject": {
+    "name": "対魔導学園35試験小隊",
+    "name_cn": "对魔导学园35试验小队",
+    "type": "anime",
+    "info": "12话 /  2015年10月7日 / 河村智之 / 柳実冬貴（「対魔導学園35試験小隊」（株式会社KADOKAWA ファンタジア文庫刊）） / 川村幸祐",
+    "url": "https://bangumi.tv/subject/102140",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/3c/c7/102140_HmD0O.jpg",
+      "local_path": "thumbnails/102140.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 5,
+    "tags": [
+      "轻小说改",
+      "2015",
+      "TV",
+      "SILVERLINK",
+      "细谷佳正",
+      "上田丽奈"
+    ],
+    "comment": "细谷佳正这个奥尔加声线(还有对白的奥尔加味道)真明显啊……名字叫mari的帽子妹别扭的性格也很像mariko(p4g), 代了. 以及叫凤的果然都是好女人?",
+    "date": "2022-11-29",
+    "date_raw": "2022-11-29",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=7#item_102140"
+  }
+}

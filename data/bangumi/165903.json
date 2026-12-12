@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "subject_id": 165903,
+  "subject": {
+    "name": "The Icewind Dale Trilogy",
+    "name_cn": "冰风谷三部曲",
+    "type": "book",
+    "info": "80话 /  1988 / R. A. Salvatore / Hasbro/Wizards of the Coast / 1056",
+    "url": "https://bangumi.tv/subject/165903",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/88/19/165903_us.jpg",
+      "local_path": "thumbnails/165903.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "1988",
+      "轻小说"
+    ],
+    "comment": "崔在每一章前的自述文本是让这本书同LotR区分开的一个重要因素: 始终提供了一个崔的视角, 哪怕正文部分全部是以第三人称叙事. 毋庸这个故事是属于秘银五侠的, 是属于十镇的弃民的, 但归根结底还是崔——一个永远无处歇脚的卓尔——的传奇.",
+    "date": "2023-09-09",
+    "date_raw": "2023-9-9",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=12#item_165903"
+  }
+}

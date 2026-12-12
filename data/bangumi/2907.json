@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 2907,
+  "subject": {
+    "name": "銀河英雄伝説",
+    "name_cn": "银河英雄传说",
+    "type": "anime",
+    "info": "110话 /  1988年1月8日 / 田中芳樹 / 本木久年(1期)、清水恵蔵(1期、3期～4期)、久米一成(2期)",
+    "url": "https://bangumi.tv/subject/2907",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c7/55/2907_8xX82.jpg",
+      "local_path": "thumbnails/2907.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "田中芳树",
+      "1989",
+      "轻小说改",
+      "TV"
+    ],
+    "comment": "童年回忆啊, 怕是我的交响乐启蒙之一. 初中那会看完之后去买了简中实体书, 现在搜了搜发现价格涨飞了, 爽到.\r\n\r\n英雄史观就英雄史观吧, 粗糙的战术战略和政治描写哄哄小孩子还是很不错的. 加点情怀分好了. 还有日本人最喜欢的遇事不决阴谋论, 这和小国寡民被迫产生的超人崇拜是分不开的吧.",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=11#item_2907"
+  }
+}

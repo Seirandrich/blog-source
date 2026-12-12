@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 3421,
+  "subject": {
+    "name": "ファイブスター物語",
+    "name_cn": "五星物语 剧场版",
+    "type": "anime",
+    "info": "1话 /  1989年3月11日 / やまざきかずお / 永野護（角川書店） / 結城信輝",
+    "url": "https://bangumi.tv/subject/3421",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/e8/46/3421_MVE3u.jpg",
+      "local_path": "thumbnails/3421.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 5,
+    "tags": [
+      "剧场版",
+      "SUNRISE",
+      "永野护",
+      "1989",
+      "萝卜",
+      "漫画改"
+    ],
+    "comment": "补了点设定之后去看了下这个前传性质的剧场版. 脸和剧情都有点抽象/乙女, 被吹的地位很高的金萝卜也就最后露了下脸, 造型也有点抽象(至少不符合我的审美, 看起来有些莫名其妙). 感觉不如百式...帅. 至于本篇剧情感觉就是套萝卜皮的北欧神话, 实在有些提不起劲...",
+    "date": "2022-10-24",
+    "date_raw": "2022-10-24",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=8#item_3421"
+  }
+}

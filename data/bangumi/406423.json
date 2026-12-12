@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 406423,
+  "subject": {
+    "name": "スリーピース THE ANIMATION",
+    "name_cn": "",
+    "type": "anime",
+    "info": "1话 /  2023年1月27日 / ななお（GOT刊）「3Piece」",
+    "url": "https://bangumi.tv/subject/406423",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c8/46/406423_jI1n2.jpg",
+      "local_path": "thumbnails/406423.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2023",
+      "漫画改",
+      "NSFW",
+      "ピンクパイナップル"
+    ],
+    "comment": "☦️昇☆天☦️//不如前两卷诱人",
+    "date": "2023-01-26",
+    "date_raw": "2023-1-26",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=6#item_406423"
+  }
+}

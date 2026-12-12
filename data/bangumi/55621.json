@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 55621,
+  "subject": {
+    "name": "千の剣の舞う空に",
+    "name_cn": "千剑飞舞的天空",
+    "type": "book",
+    "info": "2008-01-30 / 岡本 タクヤ / エンターブレイン / 252",
+    "url": "https://bangumi.tv/subject/55621",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/f4/8e/55621_jp.jpg",
+      "local_path": "thumbnails/55621.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 3,
+    "tags": [
+      "轻小说",
+      "2008",
+      "ファミ通文庫"
+    ],
+    "comment": "MMO废人与校园霸凌之有病X有病=有病^2的低能题材强强联手",
+    "date": "2024-01-05",
+    "date_raw": "2024-1-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=8#item_55621"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 147847,
+  "subject": {
+    "name": "異世界の迷宮都市で治癒魔法使いやってます",
+    "name_cn": "来到异世界迷宫都市的我成了治愈魔法师",
+    "type": "book",
+    "info": "2014-10-30 / 幼馴じみ / 双葉社",
+    "url": "https://bangumi.tv/subject/147847",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/32/9d/147847_CqjT1.jpg",
+      "local_path": "thumbnails/147847.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "轻小说",
+      "2014",
+      "モンスター文庫"
+    ],
+    "comment": "挿絵役のおりょうさんの他のエロ本は私のエロ本啓蒙の1つだ。",
+    "date": "2023-12-16",
+    "date_raw": "2023-12-16",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=10#item_147847"
+  }
+}

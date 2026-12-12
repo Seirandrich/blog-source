@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 221637,
+  "subject": {
+    "name": "劇場版マクロスΔ 激情のワルキューレ",
+    "name_cn": "剧场版 超时空要塞Δ 激情的Walküre",
+    "type": "anime",
+    "info": "1话 /  2018年2月9日 / 河森正治 / 河森正治・スタジオぬえ / まじろ、進藤優",
+    "url": "https://bangumi.tv/subject/221637",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/2f/0b/221637_91619.jpg",
+      "local_path": "thumbnails/221637.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "剧场版",
+      "2018",
+      "河森正治",
+      "原创",
+      "萝卜"
+    ],
+    "comment": "总之和解了, 有的看就好了.",
+    "date": "2022-10-02",
+    "date_raw": "2022-10-2",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=9#item_221637"
+  }
+}

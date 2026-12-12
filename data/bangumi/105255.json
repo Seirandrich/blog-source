@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 105255,
+  "subject": {
+    "name": "シドニアの騎士 第九惑星戦役",
+    "name_cn": "希德尼娅的骑士 第九惑星战役",
+    "type": "anime",
+    "info": "12话 /  2015年4月10日",
+    "url": "https://bangumi.tv/subject/105255",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/e8/a6/105255_Ldl25.jpg",
+      "local_path": "thumbnails/105255.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "弐瓶勉",
+      "2015",
+      "漫画改",
+      "萝卜",
+      "TV",
+      "PolygonPictures"
+    ],
+    "comment": "金手指啊...唤醒的失(机)落(魂)科(大)技(悦)太金手指了, 实在是残念...\r\n\r\n要是处理方法更不突兀一点就有10/10了...难得的太空歌剧还是俗了, 落泪.\r\n\r\n顺带一提我是イザナ党, 谁不爱可爱小扶她呢?",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=11#item_105255"
+  }
+}

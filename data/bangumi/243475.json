@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 243475,
+  "subject": {
+    "name": "抜きゲーみたいな島に住んでる貧乳はどうすりゃいいですか？",
+    "name_cn": "",
+    "type": "game",
+    "info": "2018-07-27 / PC / ビッチなんかに絶対負けたりしないスタイリッシュ逃亡&バトルADV / Qruppo",
+    "url": "https://bangumi.tv/subject/243475",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/95/90/243475_n4jp9.jpg",
+      "local_path": "thumbnails/243475.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "2018",
+      "PC",
+      "ADV",
+      "NSFW",
+      "raw",
+      "Qruppo"
+    ],
+    "comment": "游戏本身是个纯trolling的东西, トータリズム相关内容都猛踩几脚, 喜欢. 可惜日文水平有限谐音双关啥的想必是没听全的//ギャルビッチ线一股开窍早的女孩陪喜欢的木头瞎胡闹的味道, 好评//自然抹消社交距离的感觉, 嘶//本线主旨落到了对hive mind的指摘和差异性的宣告上, 很安定的“不会错的”答卷.//虽然剧情王道,叙事上毫不掩藏而且现在的厕纸写女主角tag都不敢加这么多, 但是奈々瀬我真的好喜欢你啊——我宣布本线是恋爱喜剧新标杆, 写不到这水准的厕纸都该送回沼气池堆肥.//先缓一阵子再打真结局或者接着玩2吧.//忘记称赞音监了, 钢琴和爵都写的很合我口味. 作为bgm也不至于写的太好以至于喧宾夺主(虽然不知道这句话是在夸赞还是在羞辱, 笑, 毕竟不是人人都是洋子阿姨). 便宜黄油能有这水准的音响效果我是非常满足了.",
+    "date": "2024-03-06",
+    "date_raw": "2024-3-6",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect#item_243475"
+  }
+}

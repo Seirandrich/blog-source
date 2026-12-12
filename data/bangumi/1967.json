@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 1967,
+  "subject": {
+    "name": "ヒロイック・エイジ",
+    "name_cn": "英雄时代",
+    "type": "anime",
+    "info": "26话 /  2007年4月1日 / 鈴木利正 / XEBEC / 平井久司",
+    "url": "https://bangumi.tv/subject/1967",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/a8/2d/1967_EE8zY.jpg",
+      "local_path": "thumbnails/1967.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "XEBEC",
+      "冲方丁",
+      "萝卜",
+      "TV",
+      "平井久司",
+      "2007",
+      "原创"
+    ],
+    "comment": "丁真男孩 meets girl, 第一部冲方丁/平井久司. 萝卜版奥林匹斯家长里短, 三句话不离契约试炼. 配乐片头片尾得点很高. ep26最后开门初看觉画蛇添足, 后想到e7的fly me to the moon结局. 但这部润了的是星海霸主, 啥后事也不交代就追寻爱情去了. 娜拉走后和小男友快乐探索brave new world, 既不堕落也不回来, 剩下的人怎么办? 恐怕只有天知道.",
+    "date": "2023-05-07",
+    "date_raw": "2023-5-7",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=3#item_1967"
+  }
+}

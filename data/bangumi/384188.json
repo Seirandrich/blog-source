@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 384188,
+  "subject": {
+    "name": "いちゃらぶ肉食ガール",
+    "name_cn": "",
+    "type": "book",
+    "info": "8话 /  2022-05-31 / 雛原えみ / ワニマガジン社 / 192",
+    "url": "https://bangumi.tv/subject/384188",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/4b/a2/384188_G9HEp.jpg",
+      "local_path": "thumbnails/384188.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "雛原えみ",
+      "2022",
+      "NSFW",
+      "漫画"
+    ],
+    "comment": "画风精致的女画师, 和danimaru/栗原ケンシロウ风格比较像. 记得夢現センチメンタル这个单话评论区下面还有人在扯女性主义, 感觉在廉价代替性性消费品里面讲这个脑子多少沾点儿.",
+    "date": "2023-04-16",
+    "date_raw": "2023-4-16",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=14#item_384188"
+  }
+}

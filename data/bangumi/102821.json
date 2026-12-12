@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 102821,
+  "subject": {
+    "name": "戦略拠点32098 楽園",
+    "name_cn": "",
+    "type": "book",
+    "info": "2001-11-30 / 長谷敏司 / 角川書店 / 192",
+    "url": "https://bangumi.tv/subject/102821",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/9a/f8/102821_jp.jpg",
+      "local_path": "thumbnails/102821.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2001",
+      "轻小说",
+      "角川スニーカー文庫",
+      "角川",
+      "raw"
+    ],
+    "comment": "第一部啃完的生肉, 姑且标记一下.//还是稍嫌稚嫩, 毕竟是出道作, 文字有很强的隔靴搔痒感. 不过感觉从beatless(的译本)来看也没什么进步就是了. 不能要求人人都是秋山瑞人.//群星是个框啥都往里装, 日式临终关怀小箱庭.//还是落到了被巨大的社会机器异化/收编成符号的人对于系统的反抗上...如果今年是2004年我会觉得长谷敏司出道作能有这种完成度还是有点实力, 但可惜已经2024年了.//当人从目的变成手段时...//结局的处理很渡边公路片, 再上调一分吧. 01年的回力鞋金赏至少还是远强于我近期看的另一部23?年电击文库大赏作的. 唉, 比烂.//“因为在原稿中投入了过多的爱情, 剪枝就变得困难”, 天呐这简直就是我.jpg",
+    "date": "2024-03-09",
+    "date_raw": "2024-3-9",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=6#item_102821"
+  }
+}

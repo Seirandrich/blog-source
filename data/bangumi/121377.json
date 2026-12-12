@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 121377,
+  "subject": {
+    "name": "それが声優！",
+    "name_cn": "那就是声优！",
+    "type": "anime",
+    "info": "14话 /  2015年7月7日 / 博史池畠 / はじめまして。（原作:あさのますみ(浅野真澄)×漫画:畑健二郎） / 佐々木政勝",
+    "url": "https://bangumi.tv/subject/121377",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c4/5a/121377_58QQ3.jpg",
+      "local_path": "thumbnails/121377.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2015",
+      "GONZO",
+      "漫画改",
+      "TV"
+    ],
+    "comment": "",
+    "date": "2024-02-28",
+    "date_raw": "2024-2-28",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=3#item_121377"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "subject_id": 165902,
+  "subject": {
+    "name": "The Dark Elf Trilogy",
+    "name_cn": "黑暗精灵三部曲",
+    "type": "book",
+    "info": "1990 / R. A. Salvatore / Wizards of the Coast / 816",
+    "url": "https://bangumi.tv/subject/165902",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c9/07/165902_us.jpg",
+      "local_path": "thumbnails/165902.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "1990",
+      "轻小说"
+    ],
+    "comment": "比起龙枪的廉价美剧风护戒小队而言, 还是崔斯特“以一人之力战他妈的整个世界”的奥德赛/逃避行更跌宕而扣人心弦. 至少在他决定向侏儒寻求友谊之前卓尔精灵就是他的整个世界. 于每一卷都在被追杀的小崔而言逃避绝非可耻之事, 第一卷的逃避是为了寻求自我, 第二卷的逃避是为了保护友人, 第三卷的逃避是为了遵从内心. 他的逃亡比之应战更显英雄气概.",
+    "date": "2023-09-03",
+    "date_raw": "2023-9-3",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=12#item_165902"
+  }
+}

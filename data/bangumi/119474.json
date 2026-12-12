@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 119474,
+  "subject": {
+    "name": "WORLD END ECONOMiCA I",
+    "name_cn": "",
+    "type": "book",
+    "info": "2014-12-10 / 支倉凍砂 / KADOKAWA/アスキー・メディアワークス / 808",
+    "url": "https://bangumi.tv/subject/119474",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/0c/5a/119474_jp.jpg",
+      "local_path": "thumbnails/119474.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "分卷",
+      "轻小说",
+      "2014",
+      "電撃文庫"
+    ],
+    "comment": "亦是一种美国梦. 且不说金锄头与否, 虽然现代金融市场无血无泪更毫无浪漫可言, 但少年的孤注一掷还是有血有肉相信眼泪的. 确实某种意义上很有教育意义(笑",
+    "date": "2023-12-29",
+    "date_raw": "2023-12-29",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=9#item_119474"
+  }
+}

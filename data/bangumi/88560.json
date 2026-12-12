@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 88560,
+  "subject": {
+    "name": "Star Wars: Knights of the Old Republic",
+    "name_cn": "星球大战：旧共和国武士",
+    "type": "game",
+    "info": "2003年7月16日 / Xbox、PC、iOS等 / RPG / BioWare",
+    "url": "https://bangumi.tv/subject/88560",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/58/82/88560_l8j86.jpg",
+      "local_path": "thumbnails/88560.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "PC",
+      "CRPG",
+      "bioware",
+      "2003"
+    ],
+    "comment": "虽然我是前西斯尊主达斯瑞文，但我仍然有高洁的灵魂。我曾遭遇三度背叛...（马拉克一次，巴斯蒂拉两次）kotor1真是一个巨大的提瓦特啊。//23h左右通关，越看越有一股mass effect味道，妈的生软。//再加上本身卢卡斯就是迪士尼价值观，就很古典白皮王道正统英雄史诗吧，救世主或暴君，不会真正给你一些道德难题。保留了pc当坏人的权利，但是当坏人那就一定是纯坏。可惜jolee bindo的故事只活在背景板里。bastila也很厉害，没有被sweetbaby inc和dei荼毒的欧美游戏工作室应该做出来的女角色belike。//游戏性上最大的不满是原生主机游戏移植居然不支持手柄，而且但凡他做成无限引擎45度等距镜头我一点意见没有，让我看03年的越肩和大量多边形还是有一点痛苦的。不过玩kotor1也只是为了玩kotor2...",
+    "date": "2026-09-24",
+    "date_raw": "2026-9-24",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect#item_88560"
+  }
+}

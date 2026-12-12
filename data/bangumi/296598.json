@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 296598,
+  "subject": {
+    "name": "奴隷志願なエルフさん ~お買い上げありがとうございます、ご主人様!~",
+    "name_cn": "",
+    "type": "book",
+    "info": "2020-01-20 / さかきいちろう / フランス書院 / 272",
+    "url": "https://bangumi.tv/subject/296598",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/cc/4e/296598_dci8i.jpg",
+      "local_path": "thumbnails/296598.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2020",
+      "美少女文庫",
+      "轻小说",
+      "NSFW"
+    ],
+    "comment": "《来日精灵》吧你这完全就是, 剧情属于是满篇官能标配一轮抢婚环节. 让《异世界迷宫》的小说插画师画插画而非是漫画作者画插画大概是本作最大的失误. 四季童子还是回去画你的full metal panic啦.",
+    "date": "2024-01-05",
+    "date_raw": "2024-1-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=8#item_296598"
+  }
+}

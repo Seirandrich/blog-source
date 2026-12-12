@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 225189,
+  "subject": {
+    "name": "蒼き鋼のアルペジオ (14)",
+    "name_cn": "",
+    "type": "book",
+    "info": "2017-06-30 / Ark Performance / 少年画報社 / 196",
+    "url": "https://bangumi.tv/subject/225189",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/10/84/225189_jp.jpg",
+      "local_path": "thumbnails/225189.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2017",
+      "漫画",
+      "分卷",
+      "raw"
+    ],
+    "comment": "这开头就是动画的“请上我吧”名场景, 但是动画14年这卷17年, 有充分理由怀疑作者受到了动画成功的影响. 名场景结束反手总旗舰一句“被抢先告白了啊”的怨妇台词, 再联想到11卷左右的人气投票高雄拉了第二名伊欧娜一倍票数, 12卷的名场景投票榛名更是遥遥领先. 更有理由认为学院篇是出于商业上的考量, 给高人气角色更多镜头. 唉长篇连载, 这种事情也是没办法的罢!//p.24被击沉俱乐部, 书衣上的乐子你来真的啊//p.39不会敬语草//p.87 我要向全世界播放这段充满希望的影像//depth.084 b学園祭真给他圆上了, 有实力//这一卷开始补画伊欧娜和群像回忆杀的时候两人距离明显被拉近, 17卷内彩页=婚纱照, 感觉足以确信ark performance被编辑部要求“不多画点感情戏就断你连载”. 当然我没什么意见但还是Эх, капитал.",
+    "date": "2024-02-02",
+    "date_raw": "2024-2-2",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=7#item_225189"
+  }
+}

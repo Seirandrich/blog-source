@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 511,
+  "subject": {
+    "name": "茄子 スーツケースの渡り鳥",
+    "name_cn": "茄子：带着旅行箱的候鸟",
+    "type": "anime",
+    "info": "1话 /  2007年10月24日 / 高坂希太郎 / 黒田硫黄（講談社刊「茄子」） / 高坂希太郎",
+    "url": "https://bangumi.tv/subject/511",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/a7/60/511_C5G46.jpg",
+      "local_path": "thumbnails/511.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "MADHouse",
+      "OVA",
+      "漫画改",
+      "2007"
+    ],
+    "comment": "全篇最大的问题大概在主角和山寺宏一追击前方领先集团的时候码表上的单位应该是kph而不是mph, yet another imperial units joke. 还有坂本真绫配的这个女志愿者都不知道骑行裤底下应该是真空吗(笑. 饮药自戕者, 醍醐灌顶者, 在极限状态的幻觉中仍本能似地踩踏的冲刺手, 宣称为了胜利而战的世俗的副将, 剧中众人对大哉问都有自己的回答. 我再多言反倒是不尊重了. //栃木宇都宫已加入有生之年圣地巡礼清单",
+    "date": "2025-03-16",
+    "date_raw": "2025-3-16",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect#item_511"
+  }
+}

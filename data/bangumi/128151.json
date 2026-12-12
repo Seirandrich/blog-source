@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 128151,
+  "subject": {
+    "name": "西武新宿戦線異状なし DRAGON RETRIEVER",
+    "name_cn": "西武新宿戦線無異状",
+    "type": "book",
+    "info": "1994-02-01 / 大野安之 / 日本出版社 / 264",
+    "url": "https://bangumi.tv/subject/128151",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/24/78/128151_wqvW3.jpg",
+      "local_path": "thumbnails/128151.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2002",
+      "漫画",
+      "押井守",
+      "raw"
+    ],
+    "comment": "“革命不存在”式的解构作品, 架空舞台的狂欢与一种冷战大幕下的朝鲜想象. 象征性的角色设计: 知识分子几乎不参与对话=对社会囿于空想, 仅作为技术提供者(主炮). p108《监狱的诞生》, 让人想起Giu la testa中扔下巴枯宁的镜头, 于经历了文化工业洗礼和市民阶层意识涌现的日本而言, 以福柯保卫现代生活(解放区外的敌台狂欢)远比前者合适; “监督”显然是押井守自己的投射, 油臭い中年反革命男, 在经历或目睹了左翼溃退后对这一切敬而远之, p120“如果在该流血时流血历史一定会被推动, 而我国就连正确的内战都做不到”. 整部漫画也氤氲着无法掩盖的中年臭, 书腰上所谓青春无非是17岁辍学偷渡解放区的主角在femme fatale政委身上转大人后的念念不忘. 结尾引用的Adam's Task则是一种“不见前年秋月朗, 定了三家条约”式的自我沉溺.",
+    "date": "2024-02-11",
+    "date_raw": "2024-2-11",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=7#item_128151"
+  }
+}

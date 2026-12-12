@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 16799,
+  "subject": {
+    "name": "花鳥風月 ～恋ニヲチタル花園ノ姫～",
+    "name_cn": "花鸟风月 ～坠入爱河的花园之姬～",
+    "type": "game",
+    "info": "2009-12-18 / PC / 乙女の花園華劇ADV / Silver Bullet",
+    "url": "https://bangumi.tv/subject/16799",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/9a/22/16799_44f4o.jpg",
+      "local_path": "thumbnails/16799.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2009",
+      "PC",
+      "ADV"
+    ],
+    "comment": "",
+    "date": "2024-01-12",
+    "date_raw": "2024-1-12",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=2#item_16799"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 96750,
+  "subject": {
+    "name": "METAL GEAR SOLID V: GROUND ZEROES",
+    "name_cn": "潜龙谍影5 原爆点",
+    "type": "game",
+    "info": "2014-03-20 / PC、PS4、PS3等 / ACT (战术谍报游戏)",
+    "url": "https://bangumi.tv/subject/96750",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/6b/5b/96750_0DDX5.jpg",
+      "local_path": "thumbnails/96750.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "小岛秀夫",
+      "Konami",
+      "PC",
+      "2014",
+      "ARPG"
+    ],
+    "comment": "第一感受是好匠气的sandbox。第一次接触口鸡马的游戏（某知名走路模拟器实在是提不起兴趣，总感觉比起游戏更接近某种社会现象），打了俩小时拿了个C。我疯狂地retry啊，loop系男主来了。巡逻线路，警戒反应，防御联动，警报等级...仿佛可以看到一行又一行的lua在脸上滚过...太匠人了小岛大哥。我认为他追求的是一种局部因果确定（状态机）但是全局上拟真而难以预测的效果，再加上大量手写例外。跟我刚结束的metro trilogy一比，后者的沙盒做的也太糙了（服务剧情这块）。4A战术潜行RPG山羊vsK社战术潜行RPG山羊，你们知道吗？好玩是好玩，但是感觉需要大块时间和心流。不知道幻痛能提供什么体验。总之我先把直升机机载音响播放曲目设成女武神的骑行。另外，请冷静，我知道这很难接受，但invisible从未出现在任何一作合金装备的游戏中.jpg",
+    "date": "2026-11-08",
+    "date_raw": "2026-11-8",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect#item_96750"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "subject_id": 37183,
+  "subject": {
+    "name": "太陽の牙ダグラム",
+    "name_cn": "太阳之牙达格拉姆",
+    "type": "anime",
+    "info": "75话 /  1981年10月23日 / 神田武幸 / 高橋良輔(1-31话) / 高橋良輔、星山博之 / 吉川惣司、塩山紀生",
+    "url": "https://bangumi.tv/subject/37183",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/d7/1b/37183_TT9yf.jpg",
+      "local_path": "thumbnails/37183.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "SUNRISE",
+      "萝卜",
+      "TV",
+      "高桥良辅",
+      "原创",
+      "1981",
+      "大河原邦男",
+      "星山博之"
+    ],
+    "comment": "除且每一集都要让达格拉姆战斗一次的“大人的要求”之外……//20221222-20251001, 可能是目前为止拖了最久看完的动画吧. “只有天知道”的主题在“历史的终结”前后已然滥觞, 大概也没有什么我值得多说的地方了.若不是每一集都需要让达格拉姆战斗一次的玩具厂商的任务的话, 节奏与填充物也许能表现得更好.但是罢了, 下次有机会看一部75集(含总集篇)的动画会是什么时候呢?",
+    "date": "2025-10-01",
+    "date_raw": "2025-10-1",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect#item_37183"
+  }
+}

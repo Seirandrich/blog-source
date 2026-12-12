@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 205076,
+  "subject": {
+    "name": "人狼への転生、魔王の副官",
+    "name_cn": "以人狼之姿转生、魔王的副官",
+    "type": "book",
+    "info": "374话 /  2015-11-14 / 漂月 / 泰文堂→スクウェア・エニックス",
+    "url": "https://bangumi.tv/subject/205076",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/34/5b/205076_hf99l.jpg",
+      "local_path": "thumbnails/205076.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "轻小说",
+      "WEB",
+      "2015"
+    ],
+    "comment": "应该在几年前看过漫画来着, 但是漫画好像被腰斩了……就算是我, 在看到主角以肉身挡下能量武器射击之后也觉得“やりすぎだろう”, 后半段是越看越无聊, 感觉就像进入了地图填色系列游戏的填线平推等国策树垃圾时间一样. 剧情发展也实在是有点难评.",
+    "date": "2024-12-24",
+    "date_raw": "2024-12-24",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect#item_205076"
+  }
+}

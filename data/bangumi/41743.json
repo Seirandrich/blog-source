@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 41743,
+  "subject": {
+    "name": "機動戦士ガンダム 第08MS小隊 ミラーズ・リポート",
+    "name_cn": "机动战士高达 第08MS小队 米娜的报告",
+    "type": "anime",
+    "info": "1话 /  1998年8月1日 / 加瀬充子 / 矢立肇、富野由悠季 / 川元利浩",
+    "url": "https://bangumi.tv/subject/41743",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/1f/a3/41743_07lww.jpg",
+      "local_path": "thumbnails/41743.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "SUNRISE",
+      "OVA",
+      "1998",
+      "原创",
+      "萝卜",
+      "高达"
+    ],
+    "comment": "成功满足了我的二刷欲望",
+    "date": "2022-10-04",
+    "date_raw": "2022-10-4",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=9#item_41743"
+  }
+}

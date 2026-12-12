@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 9622,
+  "subject": {
+    "name": "機動戦士Ζガンダム",
+    "name_cn": "机动战士Z高达",
+    "type": "anime",
+    "info": "50话 /  1985年3月2日 / 富野由悠季 / 安彦良和",
+    "url": "https://bangumi.tv/subject/9622",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/97/c8/9622_2P229.jpg",
+      "local_path": "thumbnails/9622.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "SUNRISE",
+      "富野由悠季",
+      "TV",
+      "1985",
+      "原创",
+      "萝卜",
+      "高达"
+    ],
+    "comment": "感觉足够富野. 作为真实系萝卜战争而言残酷有余而严肃不足(虽然NT就不那么真实了), 能感到试图传递“战争之外的另一种东西”, 殖民卫星内外同时炮火连天也并不会太感到割裂感带来的不快. 人物形象足够丰满/复杂/真实以至于令人厌恶的程度, “利益纠葛清晰. 大人物绝对理性, 小人物在大人物的桎梏中感性.” 写给广场协定的一代人的刚大木自有其醍醐味. Z高达很潮, 但很难说没受到初代マクロス的影响.",
+    "date": "2022-10-19",
+    "date_raw": "2022-10-19",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=8#item_9622"
+  }
+}

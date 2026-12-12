@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 34274,
+  "subject": {
+    "name": "烙印の紋章 05 そして竜は荒野に降り立つ",
+    "name_cn": "",
+    "type": "book",
+    "info": "2010-03 / 杉原 智則 / アスキーメディアワークス / 279",
+    "url": "https://bangumi.tv/subject/34274",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/ac/fb/34274_jp.jpg",
+      "local_path": "thumbnails/34274.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "杉原智則",
+      "轻小说",
+      "2010",
+      "分卷",
+      "電撃文庫"
+    ],
+    "comment": "幸村诚好好看好好学, 文兰战记二期得这么拍<-好像是mappa的问题",
+    "date": "2023-03-25",
+    "date_raw": "2023-3-25",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=15#item_34274"
+  }
+}

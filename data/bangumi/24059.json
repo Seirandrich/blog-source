@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 24059,
+  "subject": {
+    "name": "DARK SOULS",
+    "name_cn": "黑暗之魂",
+    "type": "game",
+    "info": "2011年9月22日 / Xbox 360、PS3、PC / ARPG / フロム・ソフトウェア",
+    "url": "https://bangumi.tv/subject/24059",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/ae/4a/24059_00e99.jpg",
+      "local_path": "thumbnails/24059.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "FROMSOFTWARE",
+      "PS4",
+      "2011",
+      "ARPG"
+    ],
+    "comment": "没有玩过魂1的人只能度过一段相对失败的人生了. \r\n\r\n这一部的战斗系统很残疾, 但是主要体验一个地图设计. 真正意义的箱庭和戴着脚镣的超高自由度, “你就是内罗德兰跑男嗷, 别给我逮着了, 到亚诺尔隆德准没你好果汁吃.”",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=4#item_24059"
+  }
+}

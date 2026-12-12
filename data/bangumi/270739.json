@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 270739,
+  "subject": {
+    "name": "「艦これ」いつかあの海で",
+    "name_cn": "舰队Collection 总有一天，在那片海",
+    "type": "anime",
+    "info": "8话 /  2022年11月3日 / 三浦和也 / C2機関 / 能海知佳",
+    "url": "https://bangumi.tv/subject/270739",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/d6/0d/270739_55LdC.jpg",
+      "local_path": "thumbnails/270739.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 3,
+    "tags": [
+      "游戏改",
+      "田中谦介",
+      "2022",
+      "三浦和也",
+      "Engi",
+      "TV"
+    ],
+    "comment": "鉴定为第一集欺诈, 我还以为是个昭和军人在极度压抑的气氛下在战争中走向疯癫, 步向毁灭一途的故事, 而赴死的角色全设计为女性更显残酷——但是有谁真的死了吗? 这下只能是彻底的粉丝向了, 但田中桑你内熬了10年的大骨汤还剩多少粉丝啊我真不好说. 烂的程度和北方战役旗鼓相当.",
+    "date": "2023-04-10",
+    "date_raw": "2023-4-10",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=4#item_270739"
+  }
+}

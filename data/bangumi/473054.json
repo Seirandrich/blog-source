@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "subject_id": 473054,
+  "subject": {
+    "name": "あゝ軍歌２　還らざる戦友〜散る桜残る桜も散る桜",
+    "name_cn": "",
+    "type": "music",
+    "info": "2015.08.12 / 鶴田浩二",
+    "url": "https://bangumi.tv/subject/473054",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/e7/76/473054_o88RK.jpg",
+      "local_path": "thumbnails/473054.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2015"
+    ],
+    "comment": "汨罗渊中波涛动/巫山峰旁乱云飞/昏昏浊世吾独立/义愤燃烧热血涌, 一铂昏!",
+    "date": "2023-12-31",
+    "date_raw": "2023-12-31",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/music/list/seiran/collect#item_473054"
+  }
+}

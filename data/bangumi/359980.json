@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 359980,
+  "subject": {
+    "name": "乙女ゲー世界はモブに厳しい世界です",
+    "name_cn": "恋爱游戏世界对路人角色很不友好",
+    "type": "anime",
+    "info": "12话 /  2022年4月3日 / 三浦和也、福元しんいち / 三嶋与夢 (GCノベルズ/マイクロマガジン社刊) / 鈴木政彦",
+    "url": "https://bangumi.tv/subject/359980",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/38/2b/359980_JRjE0.jpg",
+      "local_path": "thumbnails/359980.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 5,
+    "tags": [
+      "2022",
+      "Engi",
+      "TV",
+      "轻小说改"
+    ],
+    "comment": "补标, 翻到个轻改漫画情节完全是对标这部……不知道该说是啥都下得去手抄还是大家本来就用的一个模版合适. 对于本作我的评价是milf很色.",
+    "date": "2022-12-04",
+    "date_raw": "2022-12-4",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=7#item_359980"
+  }
+}

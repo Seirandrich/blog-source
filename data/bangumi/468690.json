@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 468690,
+  "subject": {
+    "name": "バックヤード ジャンク ユニバース",
+    "name_cn": "",
+    "type": "book",
+    "info": "2023-12-25 / 加藤拓弐 / スクウェア・エニックス / 338",
+    "url": "https://bangumi.tv/subject/468690",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c2/7e/468690_PqCkM.jpg",
+      "local_path": "thumbnails/468690.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "加藤拓弐",
+      "2023",
+      "漫画",
+      "raw"
+    ],
+    "comment": "大体上是以机器和机器人为主题的短篇集, 还是一如既往的有趣. 再出我肯定掏钱.//本来以为还是“温柔的世界”系点子漫, 这からくり忍者甲月一篇扑面而来的抱憾终生系代餐文学还是猝不及防啊.//サッカーズデスゲーム题材够我笑半天, 把喜欢的作者绑架去画稿想必是每个人都想过的事情罢!//古典的ロボット少女のラブコメ戳笑点了//variable docking一篇, 这简直就是在玩可变形机的我//たまによくあるやつ, 星の守り人, パイロット飯都非常喜欢, 太好了加藤拓弍",
+    "date": "2024-02-08",
+    "date_raw": "2024-2-8",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=7#item_468690"
+  }
+}

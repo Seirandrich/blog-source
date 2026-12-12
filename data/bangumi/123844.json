@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 123844,
+  "subject": {
+    "name": "レストー夫人",
+    "name_cn": "雷斯多夫人",
+    "type": "book",
+    "info": "4话 /  2014-05-19 / 三島芳治 / 集英社 / 174",
+    "url": "https://bangumi.tv/subject/123844",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/1a/4f/123844_jp.jpg",
+      "local_path": "thumbnails/123844.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "漫画",
+      "2014",
+      "raw"
+    ],
+    "comment": "谢谢你三岛老师, 让我在考完一科的次日晚上拖着极度劳顿困倦的大脑和肉体在我原本以为会因精神疲乏而无法感受到魅力的语言小block与不思議な女の子中感受到了不少介于想象和现实之间的让人会心一笑的小乐趣. 本当大变心遣感谢.",
+    "date": "2024-05-22",
+    "date_raw": "2024-5-22",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=4#item_123844"
+  }
+}

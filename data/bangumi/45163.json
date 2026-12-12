@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 45163,
+  "subject": {
+    "name": "機動戦士Vガンダム SCORE I",
+    "name_cn": "",
+    "type": "music",
+    "info": "1993-07-07 / 川添智久、INFIX",
+    "url": "https://bangumi.tv/subject/45163",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/95/08/45163_iI4Lg.jpg",
+      "local_path": "thumbnails/45163.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "千住明",
+      "1993",
+      "OST"
+    ],
+    "comment": "V算是所有高达里配乐作为配乐而言我最喜欢的一部了",
+    "date": "2023-01-27",
+    "date_raw": "2023-1-27",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/music/list/seiran/collect#item_45163"
+  }
+}

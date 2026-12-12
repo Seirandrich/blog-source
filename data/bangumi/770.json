@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 770,
+  "subject": {
+    "name": "天元突破グレンラガン",
+    "name_cn": "天元突破 红莲螺岩",
+    "type": "anime",
+    "info": "27话 /  2007年4月1日 / 今石洋之 / 錦織敦史",
+    "url": "https://bangumi.tv/subject/770",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/4e/a0/770_EvrMq.jpg",
+      "local_path": "thumbnails/770.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "GAINAX",
+      "今石洋之",
+      "TV",
+      "萝卜",
+      "原创",
+      "2007",
+      "岩崎琢"
+    ],
+    "comment": "“扳机社惯于用最潮的镜头拍最土的内核”←但是土neq烂. 虽然前面ep1-16确实有够无聊, 但当这无聊的16集立下的根深蒂固的人设全在ep17开始的超展开被一扫之时, 这部动画的价值在我心中就骤升十倍甚至九倍. 感觉对于受不了无脑热血桥段的观众而言直接从ep16总集篇或者剧场版1看起观感也许会好不少? 虽然这样做的话可能会有因体量不够而显得人物形象不够丰满之嫌(打碎时的快感不够高, 笑).",
+    "date": "2022-11-07",
+    "date_raw": "2022-11-7",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=8#item_770"
+  }
+}

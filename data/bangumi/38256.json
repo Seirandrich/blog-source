@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "subject_id": 38256,
+  "subject": {
+    "name": "マクロスプラス MOVIE EDITION",
+    "name_cn": "超时空要塞Plus 剧场版",
+    "type": "anime",
+    "info": "1话 /  1995年10月7日 / 渡辺信一郎 / スタジオぬえ、河森正治 / 摩砂雪",
+    "url": "https://bangumi.tv/subject/38256",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/36/9a/38256_j9J0z.jpg",
+      "local_path": "thumbnails/38256.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "剧场版",
+      "渡边信一郎",
+      "河森正治",
+      "菅野洋子",
+      "1995",
+      "原创",
+      "萝卜",
+      "TriangleStaff",
+      "板野一郎",
+      "信本敬子"
+    ],
+    "comment": "三角恋的剧情大框架无法限制住自由的渡边. 围绕脑机接口与AI展开的被探讨的主题足够丰富; 而无论配乐, 镜头, 机设还是空战质感都无可挑剔. 我没记错的话这应该是洋子阿姨的出道作. 她的旋律有魔力! 虽然最后没全灭总让我感觉多少有些意犹未尽b38",
+    "date": "2022-11-13",
+    "date_raw": "2022-11-13",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=8#item_38256"
+  }
+}

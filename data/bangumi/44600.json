@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 44600,
+  "subject": {
+    "name": "機動戦士クロスボーン・ガンダム 鋼鉄の7人",
+    "name_cn": "机动战士海盗高达 钢铁之七人",
+    "type": "book",
+    "info": "15话 /  2006-12-26 / 長谷川裕一 / 角川書店",
+    "url": "https://bangumi.tv/subject/44600",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/b3/e0/44600_4XcX9.jpg",
+      "local_path": "thumbnails/44600.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "长谷川裕一",
+      "2006",
+      "萝卜",
+      "高达",
+      "漫画"
+    ],
+    "comment": "虽然比起无印版而言感觉要少年漫了不少, 但是在充实的细节中托比亚的人设也立起来了. 各自心怀鬼胎而临时拼凑的队伍在有去无回的战场中的无力感和“Every man will do his duty”的感觉画的也很棒. F90I, F91和F97并肩作战的场景也很帅. 真好看啊, 海盗钢弹!",
+    "date": "2022-11-08",
+    "date_raw": "2022-11-8",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=16#item_44600"
+  }
+}

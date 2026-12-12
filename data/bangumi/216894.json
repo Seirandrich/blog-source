@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 216894,
+  "subject": {
+    "name": "Metro Exodus",
+    "name_cn": "地铁：离乡",
+    "type": "game",
+    "info": "2019年2月15日 / PS5、Xbox Series X/S、Linux等 / FPS / 4A Games",
+    "url": "https://bangumi.tv/subject/216894",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/ed/27/216894_7oOvg.jpg",
+      "local_path": "thumbnails/216894.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "FPS",
+      "PC",
+      "4Agames",
+      "2019"
+    ],
+    "comment": "更少的政治与道德说教和更大的体量，更完善的系统与半开放区域，一部完成度很高的后启示录工业品，而我不愿意去批评它逐单元的设定与节奏的老套——譬如公路片中当地女性成为伙伴了解当地社会的桥梁也是一个非常固定（虽然不一定好）的手段。值得注意的是本作的gunsmith系统——继承自古老的西部片枪手传统，也即枪手的性格与枪支的性格之间的自然同构——当然也继承自前作并不完善的配件系统，是我心中《离去》中没有争议的最棒的一个部分，较之枯涸的里海的斯拉夫式狂想，或是针叶林部分的独联体社会语言中的蝇王更胜。比之前作，叙事上最大的进步也许是改变结局的不再是赎罪与弥赛亚，而是善举和与当地人的联系。Sam's story DLC我相当喜欢。早安，最后的英雄posledniy geroy；早安，致与你一样的人们……哦，差点忘了夏季幕间车厢的Peremen——TSOI ZHIV!",
+    "date": "2026-11-07",
+    "date_raw": "2026-11-7",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect#item_216894"
+  }
+}

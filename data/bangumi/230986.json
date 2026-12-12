@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 230986,
+  "subject": {
+    "name": "黒崎麻由の瞳に映る美しい世界",
+    "name_cn": "黑崎麻由眼中的美丽世界",
+    "type": "book",
+    "info": "10话 /  2015-01-30 / 久遠侑 / KADOKAWA",
+    "url": "https://bangumi.tv/subject/230986",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/0d/95/230986_LTY00.jpg",
+      "local_path": "thumbnails/230986.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "轻小说",
+      "2015",
+      "ファミ通文庫"
+    ],
+    "comment": "人鬼情未了//第二卷后记：对于生在箱庭的高中生而言人际关系也许与世界无异",
+    "date": "2024-12-18",
+    "date_raw": "2024-12-18",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect#item_230986"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 84113,
+  "subject": {
+    "name": "神様がうそをつく。",
+    "name_cn": "神会说谎。",
+    "type": "book",
+    "info": "5话 /  2013-09-20 / 尾崎かおり / 講談社 / 216",
+    "url": "https://bangumi.tv/subject/84113",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/88/6a/84113_Nit8A.jpg",
+      "local_path": "thumbnails/84113.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2013",
+      "漫画",
+      "raw"
+    ],
+    "comment": "只要家庭结构还存在一天, “逃家”就会是一个在青春期作品中永恒不变的命题作文, 作为所蓄积冲突的blow-up. 最开始是想起了黑泽明的《在底层》, 所幸这一部的主角们是孩子, 而孩子总归是应当具有一定希望可言, 而理所应当地具有做梦的权利的. 和战国三和大神们一比, まじめに暮らす子供たちをやはりいい夢を見えることができてほしい。其实也算是某种氛围作了吧. 不过tag里的“少女漫画”确实有点意味不明……",
+    "date": "2024-06-06",
+    "date_raw": "2024-6-6",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=4#item_84113"
+  }
+}

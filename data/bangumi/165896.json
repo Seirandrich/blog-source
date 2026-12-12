@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 165896,
+  "subject": {
+    "name": "Exile",
+    "name_cn": "流亡",
+    "type": "book",
+    "info": "1990 / R. A. Salvatore / Wizards of the Coast / 384",
+    "url": "https://bangumi.tv/subject/165896",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/db/c0/165896_us.jpg",
+      "local_path": "thumbnails/165896.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "1990",
+      "轻小说",
+      "分卷"
+    ],
+    "comment": "necromancy在让英雄死第二遍的意义上真是出色的设计, 用刀剑相交来唤醒残躯中的些许魂灵该说无愧是奇幻武侠吗……感觉较惊艳的第一卷是稍显平庸, 但于主角而言算是从尔虞我诈的中立邪恶世界中踏出的构建信任的第一步. 某种意义上也算是将欲取之必先予之的无血开城式的逻辑. 感觉真是有点套皮东方文化的味道了.",
+    "date": "2023-09-02",
+    "date_raw": "2023-9-2",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=12#item_165896"
+  }
+}

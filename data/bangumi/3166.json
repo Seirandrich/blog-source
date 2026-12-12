@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "subject_id": 3166,
+  "subject": {
+    "name": "超時空要塞マクロス",
+    "name_cn": "超时空要塞",
+    "type": "anime",
+    "info": "36话 /  1982年10月3日 / スタジオぬえ；原作协力：ARTLAND",
+    "url": "https://bangumi.tv/subject/3166",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/5e/6d/3166_Z9Q8z.jpg",
+      "local_path": "thumbnails/3166.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "河森正治",
+      "TV",
+      "1982",
+      "龙之子",
+      "萝卜",
+      "原创",
+      "美树本晴彦",
+      "板野一郎"
+    ],
+    "comment": "初代属于是“我看你别劝, 我劝你别看”的动画. 包括烂梗在内的地方都很有“宅味”. 富有时代特色的大机器人CQC多少有点特摄风. 最后档期盈余多出来的9集肥皂剧臭戏属实是看的我卵痛, 想狠狠修正一条辉. 感觉按照原定档期正常ep27结束的话观感能比现在好不少. 最开始以为林明美擅长吊凯子, 看到最后才知道她真的只是什么都没想, 连肥皂剧标准心机女二都不如了. 顺便羽田健太郎在我心中封神.",
+    "date": "2022-11-12",
+    "date_raw": "2022-11-12",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=8#item_3166"
+  }
+}

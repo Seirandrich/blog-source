@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 516465,
+  "subject": {
+    "name": "악마공작 아즐란",
+    "name_cn": "恶魔公爵阿兹兰",
+    "type": "book",
+    "info": "2017-05-30 / 최지인 / 디앤씨미디어",
+    "url": "https://bangumi.tv/subject/516465",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/fd/11/516465_uooAB.jpg",
+      "local_path": "thumbnails/516465.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "2017",
+      "Web",
+      "高丽",
+      "轻小说"
+    ],
+    "comment": "说好的韩国轻小说黄金时代最重要的作家呢，为什么要在第5卷之后开始回归开新周目啊。考虑到一开始的伏笔，其实对meta要素的处理在我看过的棒厕里已经是头一档了。但是为什么要回归呢，太机械降神了吧。",
+    "date": "2025-10-09",
+    "date_raw": "2025-10-9",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect#item_516465"
+  }
+}

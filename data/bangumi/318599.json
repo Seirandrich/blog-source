@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 318599,
+  "subject": {
+    "name": "火狩りの王",
+    "name_cn": "狩火之王",
+    "type": "anime",
+    "info": "10话 /  2023年1月14日 / 西村純二 / 日向理恵子（「火狩りの王」ほるぷ出版 刊） / 齋藤卓也",
+    "url": "https://bangumi.tv/subject/318599",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/ff/bc/318599_d6xz6.jpg",
+      "local_path": "thumbnails/318599.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "押井守",
+      "川井宪次",
+      "西村纯二",
+      "2023",
+      "TV",
+      "轻小说改",
+      "SIGNAL.MD"
+    ],
+    "comment": "押井守陷入了自我讽刺的含糊其辞.jpg//川井宪次发挥稳定//stand alone的残酷世界中的人之间的温暖更显弥足珍贵//好短! 等s2了.",
+    "date": "2023-03-21",
+    "date_raw": "2023-3-21",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=4#item_318599"
+  }
+}

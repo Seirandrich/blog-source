@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 70854,
+  "subject": {
+    "name": "竜のかわいい七つの子 - 九井諒子作品集",
+    "name_cn": "九井谅子作品集 龙可爱的七个孩子",
+    "type": "book",
+    "info": "7话 /  2012-10-15 / 九井諒子 / エンターブレイン(発行)／角川グループパブリッシング(発売) / 256",
+    "url": "https://bangumi.tv/subject/70854",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/a7/3a/70854_h4989.jpg",
+      "local_path": "thumbnails/70854.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "raw",
+      "2012",
+      "漫画",
+      "九井諒子"
+    ],
+    "comment": "#1: 很有神迹意味的剧情设计与分镜构图, 但是属于自然的, 狮鹫似的“竜”取代了神的位置.//#2: 非常九井的一篇, 透过boy meets girl折射出幻想生物之于社会的地位.//#3: 思春期少女的敏感内心在东亚共享的某种压力下借由八百万神明予以排解, 也许比起举重若轻更该说轻拿轻放.//#5: 总觉得很佛教/禅宗风味//#6: 三对亲子关系很工整的对位, 但是怎么又是仇恨连锁//#7: 可惜我对推理半点兴趣都没有……//前三篇能给8, 第二篇能给9. 可惜后面不对口味.",
+    "date": "2024-04-28",
+    "date_raw": "2024-4-28",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=5#item_70854"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 64291,
+  "subject": {
+    "name": "未亡人日記 THE ANIMATION ～憧れのあの女と一つ屋根の下～",
+    "name_cn": "未亡人日记 ～与憧憬的女人同住一个屋檐下～",
+    "type": "anime",
+    "info": "1话 /  2013年1月25日",
+    "url": "https://bangumi.tv/subject/64291",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/46/cb/64291_KfOwK.jpg",
+      "local_path": "thumbnails/64291.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "NSFW",
+      "2013",
+      "OVA",
+      "ピンクパイナップル",
+      "游戏改"
+    ],
+    "comment": "总觉得有种在看平井脸的错觉",
+    "date": "2023-02-10",
+    "date_raw": "2023-2-10",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=5#item_64291"
+  }
+}

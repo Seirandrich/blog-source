@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 250315,
+  "subject": {
+    "name": "ゼノブレイド2 黄金の国イーラ",
+    "name_cn": "异度神剑2 黄金之国伊拉",
+    "type": "game",
+    "info": "2018年9月14日 / Nintendo Switch / RPG",
+    "url": "https://bangumi.tv/subject/250315",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/90/67/250315_rlaO9.jpg",
+      "local_path": "thumbnails/250315.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "JRPG",
+      "Monolith",
+      "2019",
+      "NS",
+      "2018"
+    ],
+    "comment": "整体感受就像温暖蓬松的黄昏，感情色彩从充满朝气到温吞的末世的过渡也很自然，就是结局（abrupt devastation）为了续本篇剧情的过渡实在是有点抽象。\r\n\r\n任务，寻址和采集点系统都优化了，重写的OST我很喜欢。我很喜欢五铂年前的光。属于是強くて、美しい，重兵裝x乙女的组合我可太喜欢了，一点半点性格问题反而成了可爱的缺点。以及还有乐园追放女主的即视感（斋藤将嗣，你做的好啊！）。",
+    "date": "2022-07-10",
+    "date_raw": "2022-7-10",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=3#item_250315"
+  }
+}

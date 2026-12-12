@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 56706,
+  "subject": {
+    "name": "METAL GEAR SOLID V: THE PHANTOM PAIN",
+    "name_cn": "潜龙谍影5 幻痛",
+    "type": "game",
+    "info": "2015年9月1日 / PC、PS4、PS3等 / ACT (战术谍报游戏)",
+    "url": "https://bangumi.tv/subject/56706",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/58/07/56706_amOHO.jpg",
+      "local_path": "thumbnails/56706.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "小岛秀夫",
+      "PC",
+      "2015",
+      "ARPG",
+      "Konami"
+    ],
+    "comment": "NG130h, 之后尝试一下高难和全S, 不行就算了吧. 完整的评价见站内https://bangumi.tv/blog/383958 幻痛我最喜欢的设计恐怕是很第一性原理的: 每个原子都具有符合直觉和逻辑的固定转移概率状态机, 但是当基数足够大时, 就能够从中得到一个庞大的复杂性, 在表象层就能展现出一些同样符合直觉的规律, 这里的哲学其实是相当粒子系统/复杂系统的. 另外我们需要注意到, 不管在开放世界的设计还是叙事设计上, 幻痛都有一种反传统AAA游戏的气质. 譬如它并不会真正以某种情绪高潮作为游戏的收束. Paz的镜像诊断, ep46的镜子意象和ep43, 45的传统悲剧见blog, 不在这里赘述了. 另外岛哥哥的乐品是真的很好... 虽然我拿到pequod第一件事就是导入invisible作为登场音乐",
+    "date": "2026-12-05",
+    "date_raw": "2026-12-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect#item_56706"
+  }
+}

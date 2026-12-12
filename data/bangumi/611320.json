@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 611320,
+  "subject": {
+    "name": "마왕인데 용사가 너무 많음",
+    "name_cn": "魔王复活在勇士爆满的世界",
+    "type": "book",
+    "info": "MIDNIGHT STUDIO / 씨엔씨레볼루션",
+    "url": "https://bangumi.tv/subject/611320",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/f4/18/611320_y454L.jpg",
+      "local_path": "thumbnails/611320.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "轻小说",
+      "WEB",
+      "2021",
+      "高丽"
+    ],
+    "comment": "（用manhwa条目充当一下原作格子）难得刷到一部这么亮眼的韩Web，行文风格轻松有趣的同时主角是真玩conspiracy，虽然没有钟离假死但也是顶级痔痘了。大概是主角一周目当混邪恶魔征服人类但是活得很失败，二周目当守邪魔鬼去内部肢解分化人类，通过介入人类事务来牟取利益的设定吧。//理想中的Web，讲好一个故事就够了。结局虽稍嫌草率但也顺理成章。感情线我也很喜欢，彼此怀抱着从信任感演变而成的淡淡的恋心互相靠近之感。“您确定您应付得来我吗？”.jpg//“我以初代魔王与圣典的名义发誓...”//真希望有能力的韩Web作者能少写点学院过家家/系统流/中层公务员，多创作点这类作品。",
+    "date": "2025-12-12",
+    "date_raw": "2025-12-12",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect#item_611320"
+  }
+}

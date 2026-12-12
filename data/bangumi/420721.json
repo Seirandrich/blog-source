@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 420721,
+  "subject": {
+    "name": "冬にそむく",
+    "name_cn": "背离冬日",
+    "type": "book",
+    "info": "2023-04-18 / 石川博品 / 小学館 / 306",
+    "url": "https://bangumi.tv/subject/420721",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/e3/a6/420721_LVWsS.jpg",
+      "local_path": "thumbnails/420721.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "轻小说",
+      "2023",
+      "ガガガ文庫",
+      "raw"
+    ],
+    "comment": "以后我要管石川博品叫厕纸界楝蛙//在客观条件不允许群聚时, 社交距离在被扯开撕碎散落外还有被挤压倾轧至不可区分一途. 某种全年龄版快楽天, 不得不说R18漫画是业界接轨疫情最早的一部//开局二垒还以为完全不打算写前日谭←但大概怎样都无所谓, 毕竟雰囲気文字//可能算是夏日吸血鬼的精神续作. 没有怪力乱神也没有出格的主人公, 故事里些许非日常元素反倒都带着现实色彩. 无风少浪的洋面下也不见湍流, 或许该形容为如一杯注满生活感的变质柠檬水般酸臭沁人//p178: “冬”与封闭环境所桎梏的异托邦连结本无瓜葛的二人. 与夏日吸血鬼主角主动踏足陌生场域相对, 被有形无形的大手捻转的异托邦倘若(必将!)消弭, 其所伴生的人际关系会随之解离吗?——主角不由得发想//换我是不会给出这种后日谭式终章, 但连我在内的读者诸君总是对好结局宽容. 夏日吸血鬼恐怕还是略胜一筹",
+    "date": "2024-05-09",
+    "date_raw": "2024-5-9",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=5#item_420721"
+  }
+}

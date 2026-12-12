@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 192147,
+  "subject": {
+    "name": "魔法使いと僕",
+    "name_cn": "魔法使与我",
+    "type": "book",
+    "info": "2016-08-24 / 十文字青 / オーバーラップ",
+    "url": "https://bangumi.tv/subject/192147",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/2a/f9/192147_xw6xu.jpg",
+      "local_path": "thumbnails/192147.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 5,
+    "tags": [
+      "轻小说",
+      "2016",
+      "オーバーラップ文庫"
+    ],
+    "comment": "非暴力不合作的甘すぎお姫さま已经品鉴的太多了...还有无聊的龙傲天环节和超小箱庭导致的每一幕之间的人物都要榨干净. 画的比写的好多了, 不管是第一幕的临终关怀还是第二幕的动乱都让人提不起兴致. 总之烂.",
+    "date": "2023-12-19",
+    "date_raw": "2023-12-19",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=9#item_192147"
+  }
+}

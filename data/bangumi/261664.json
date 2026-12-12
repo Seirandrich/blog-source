@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 261664,
+  "subject": {
+    "name": "やがて恋するヴィヴィ・レイン (6)",
+    "name_cn": "",
+    "type": "book",
+    "info": "2018-07-18 / 犬村小六 / 小学館 / 283",
+    "url": "https://bangumi.tv/subject/261664",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c4/04/261664_6l01V.jpg",
+      "local_path": "thumbnails/261664.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "轻小说",
+      "2018",
+      "分卷",
+      "ガガガ文庫"
+    ],
+    "comment": "要“犹大环的怪物在峭壁登陆”了吗//典中典之紧身衣驾驶服//感觉不如...太空裸体飘//招牌性的空战现在才来吗//dragoon(存疑)有银英传装甲掷弹兵的味儿了//太空裸体飘来了, 你缝好多//deus ex machina(字面义//我操, 算我求你了, 没鸭子的水平就别念战争和伦理经好吗. 没活硬整只会显得作者和角色都甘すぎ.",
+    "date": "2024-01-12",
+    "date_raw": "2024-1-12",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=8#item_261664"
+  }
+}

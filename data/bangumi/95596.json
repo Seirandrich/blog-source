@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 95596,
+  "subject": {
+    "name": "機動戦士ガンダム 逆襲のシャア ベルトーチカ・チルドレン",
+    "name_cn": "机动战士高达 逆袭的夏亚 贝托蒂嘉的子嗣",
+    "type": "book",
+    "info": "1988-02-01 / 富野由悠季 / 角川書店 / 376",
+    "url": "https://bangumi.tv/subject/95596",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/dc/0a/95596_g1l6L.jpg",
+      "local_path": "thumbnails/95596.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "富野由悠季",
+      "1988",
+      "萝卜",
+      "高达",
+      "轻小说",
+      "角川スニーカー文庫",
+      "角川"
+    ],
+    "comment": "一些镜头可能还是需要看富野的文字版才能够理解其含义, 感觉剧场版的镜头语言对于富野的电波系指涉而言表现力还是不足. 虽然翻译很拉稀但是观感还是比剧场版好不少, 以文字形式展现的结局再直截了当不过了——能够推动世界的永远是新的生命.",
+    "date": "2022-10-23",
+    "date_raw": "2022-10-23",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=16#item_95596"
+  }
+}

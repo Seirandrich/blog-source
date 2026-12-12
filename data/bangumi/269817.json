@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 269817,
+  "subject": {
+    "name": "奴隷エルフ解放戦争 姫騎士と呪いの首輪",
+    "name_cn": "精灵奴隶解放战争 公主骑士与诅咒项圈",
+    "type": "book",
+    "info": "2018-09-20 / 内田弘樹 / フランス書院 / 313",
+    "url": "https://bangumi.tv/subject/269817",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/c9/a6/269817_ZNVSS.jpg",
+      "local_path": "thumbnails/269817.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "轻小说",
+      "NSFW",
+      "2018",
+      "ななお",
+      "美少女文庫"
+    ],
+    "comment": "nanao的插画无须多言, 实用程度100%. 文字内容上而言是官能胜于narou系一大力证. 作者是个军宅还写了muvluv黑之宣告的小说版, 给我整笑了.",
+    "date": "2023-10-22",
+    "date_raw": "2023-10-22",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=11#item_269817"
+  }
+}

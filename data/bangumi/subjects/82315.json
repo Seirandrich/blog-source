@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "entity_type": "subject",
+  "entity_id": 82315,
+  "name": "WORLD END ECONOMiCA Episode.3",
+  "name_cn": "月界金融末世录 第三章",
+  "info": "月に人類が進出して久しい時代。 月生まれの少年ハルは、自分の夢を追いかけるために世界一の金持ちになる必要があった。 無謀なようだが、この世にはハルのような望みに応える場所がある。 株式市場。 ネット回線とノートＰＣ、それにわずかの種銭さえあればいい。 あとは度胸と才覚と、幸運の問題でしかない。 少年ハルは、そこで様々な人と出会い、夢に向かって突き進む。 そして、人々の欲の深さを知ることになる。 ――ファラオはピラミッドを建てた。ではあなたは、なにをする？",
+  "infobox": [
+    {
+      "key": "中文名",
+      "value": "月界金融末世录 第三章"
+    },
+    {
+      "key": "别名",
+      "value": [
+        {
+          "v": "世界经济崩溃 第三章"
+        }
+      ]
+    },
+    {
+      "key": "平台",
+      "value": [
+        {
+          "v": "Nintendo Switch"
+        },
+        {
+          "v": "PS4"
+        },
+        {
+          "v": "PC"
+        }
+      ]
+    },
+    {
+      "key": "游戏类型",
+      "value": "ADV"
+    },
+    {
+      "key": "游玩人数",
+      "value": "单人"
+    },
+    {
+      "key": "发行日期",
+      "value": "2013-08-12"
+    },
+    {
+      "key": "开发",
+      "value": "Spicy Tails"
+    },
+    {
+      "key": "发行",
+      "value": "Spicy Tails、Kawa-Soft、Sekai Project、Sekai Games、Limited Run Games、フリュー株式会社"
+    },
+    {
+      "key": "剧本",
+      "value": "支倉凍砂"
+    },
+    {
+      "key": "链接",
+      "value": [
+        {
+          "k": "ErogameScape",
+          "v": "https://erogamescape.org/~ap2/ero/toukei_kaiseki/game.php?game=19563"
+        },
+        {
+          "k": "VNDB",
+          "v": "https://vndb.org/v7184"
+        },
+        {
+          "k": "Steam",
+          "v": "https://store.steampowered.com/app/527190/"
+        }
+      ]
+    },
+    {
+      "key": "原画",
+      "value": "上月一式"
+    },
+    {
+      "key": "音乐",
+      "value": "松本文紀(szak)、ふゆ(-PF AUDIO-)"
+    }
+  ],
+  "cover": {
+    "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/cd/48/82315_00117.jpg",
+    "local_path": "../thumbnails/subject-82315.jpg"
+  },
+  "source": {
+    "method": "bangumi_api_v0",
+    "url": "https://api.bgm.tv/v0/subjects/82315",
+    "catalog_ids": []
+  },
+  "subject_type": "game"
+}

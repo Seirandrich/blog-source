@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 229890,
+  "subject": {
+    "name": "転生者の私に挑んでくる無謀で有望な少女の話",
+    "name_cn": "",
+    "type": "book",
+    "info": "2017-11-30 / 小東のら / 主婦の友社",
+    "url": "https://bangumi.tv/subject/229890",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/a2/4f/229890_dFieH.jpg",
+      "local_path": "thumbnails/229890.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "轻小说",
+      "2017",
+      "ヒーロー文庫"
+    ],
+    "comment": "有职转生. 中文翻译读起来像日翻英再机翻成中文. 我怀疑直接丢给谷歌再改改都跟这个差不了多少.//我是那种在玩SRPG的时候除了实在打不过序盘的情况之外都不会用送的高等级老剑骑的人, 也许《我不是主人公》在这种意义下是同题材作品?",
+    "date": "2024-05-19",
+    "date_raw": "2024-5-19",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=4#item_229890"
+  }
+}

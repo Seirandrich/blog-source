@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 26652,
+  "subject": {
+    "name": "烙印の紋章",
+    "name_cn": "烙印纹章",
+    "type": "book",
+    "info": "2008-05-10 / 杉原智則 / アスキー・メディアワーク",
+    "url": "https://bangumi.tv/subject/26652",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/31/85/26652_e8ZLv.jpg",
+      "local_path": "thumbnails/26652.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "2008",
+      "轻小说",
+      "杉原智則",
+      "電撃文庫"
+    ],
+    "comment": "有趣的世界观充满蒸汽的美感, 用词数典考究铿锵, 势力交错波谲云诡, 被时代浪潮所推动的个人命运与行文间穿插的亘古不变的“寻觅自我”的主题也叫人叹惋人世无常. 要我说算是不亚于马丁的架空历史大戏, 至少厚重感这块的确是到位. 只唏嘘于战场上绽放的小小恋心或是因腰斩之故而匆匆结实. 文库8的评论中言作者文字之激情颇有大仲马之即视, 虽有碰瓷之嫌但也不无道理. 于我则是忆起小学偷翻斯巴达克思传的岁月.",
+    "date": "2023-03-25",
+    "date_raw": "2023-3-25",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=15#item_26652"
+  }
+}

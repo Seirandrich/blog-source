@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 235007,
+  "subject": {
+    "name": "水上悟志短編集 放浪世界",
+    "name_cn": "水上悟志短篇集 放浪世界",
+    "type": "book",
+    "info": "5话 /  2018-01-10 / 水上悟志 / マッグガーデン / 172",
+    "url": "https://bangumi.tv/subject/235007",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/d3/37/235007_nBzrr.jpg",
+      "local_path": "thumbnails/235007.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "漫画",
+      "2018",
+      "水上悟志",
+      "raw"
+    ],
+    "comment": "看看溢れた才能//Ch.1 恋心与对称破缺//Ch.2 类似的设定感觉读过几个了//Ch.3 这个童年妄想heroine造型真不是剧场版アキト和ルリルリ融合召唤吗, 笑了//Ch.4 老套但温情战国风美食家(?)风, 不坏//Ch.5 最对电波的一篇, 单这一篇可以给到9. 这不比AGE燃? 再演绎的新神话带着超级系机器人豪壮的浪漫, 还有黄金时代式故事的感动与震撼内心. 世代的夙愿与传承, 孤独而无止境的战斗后的新天地. 把希德尼娅的骑士精简一下就是这东西了吧. 下一部机战我要看到盘古加入!",
+    "date": "2024-02-24",
+    "date_raw": "2024-2-24",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=6#item_235007"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 226194,
+  "subject": {
+    "name": "異世界建国記",
+    "name_cn": "异世界建国记",
+    "type": "book",
+    "info": "2018-04-26 / KOIZUMI / KADOKAWA",
+    "url": "https://bangumi.tv/subject/226194",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/ee/43/226194_Mp05W.jpg",
+      "local_path": "thumbnails/226194.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2018",
+      "轻小说改",
+      "漫画"
+    ],
+    "comment": "全靠原作衬托, 感谢漫画作者贡献了超可爱的tetra酱. 时隔三四年还记得马上哭闹求婚桥段, 总之就是非常可爱.",
+    "date": "2023-04-10",
+    "date_raw": "2023-4-10",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=15#item_226194"
+  }
+}

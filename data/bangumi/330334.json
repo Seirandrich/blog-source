@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 330334,
+  "subject": {
+    "name": "The Legend of Heroes 閃の軌跡 Northern War",
+    "name_cn": "英雄传说 闪之轨迹：北方战役",
+    "type": "anime",
+    "info": "12话 /  2023年1月8日 / 佐藤英一 / 日本ファルコム / 大沢美奈；[原创人物设定]原将治；[副人物设定]諏訪壮大",
+    "url": "https://bangumi.tv/subject/330334",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/af/3b/330334_VSK7j.jpg",
+      "local_path": "thumbnails/330334.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 3,
+    "tags": [
+      "游戏改",
+      "2023",
+      "龙之子",
+      "falcom",
+      "TV"
+    ],
+    "comment": "(ep6)不是这集出了克蕾雅我就弃了//什么勾八玩意儿//呜哇这个沙文主义叙事……还是那熟悉的闪轨味//把一切归结到秘密结社然后正反两方大团圆, 太轨迹了. 我为啥要看这个? 大概是为了看看克蕾雅吧.",
+    "date": "2023-03-28",
+    "date_raw": "2023-3-28",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=4#item_330334"
+  }
+}

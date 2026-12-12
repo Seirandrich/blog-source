@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 4301,
+  "subject": {
+    "name": "星界の紋章",
+    "name_cn": "星界的纹章",
+    "type": "anime",
+    "info": "13话 /  1999年1月12日 / 長岡康史 / 森岡浩之（ハヤカワ文庫刊） / 渡部圭祐",
+    "url": "https://bangumi.tv/subject/4301",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/14/75/4301_dr1D5.jpg",
+      "local_path": "thumbnails/4301.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "川澄綾子",
+      "轻小说改",
+      "1999",
+      "TV"
+    ],
+    "comment": "很有意思的boy meets girl, 强势女主和柔中带刚男主的搭配还挺有看头的.",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=12#item_4301"
+  }
+}

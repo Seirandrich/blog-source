@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 207195,
+  "subject": {
+    "name": "ゆるキャン△",
+    "name_cn": "摇曳露营△",
+    "type": "anime",
+    "info": "12话 /  2018年1月4日 / 京極義昭 / あfろ（芳文社「まんがタイムきららフォワード」連載） / 佐々木睦美",
+    "url": "https://bangumi.tv/subject/207195",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/18/bc/207195_2Cp3o.jpg",
+      "local_path": "thumbnails/207195.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "芳文社",
+      "2018",
+      "TV",
+      "漫画改",
+      "C-Station"
+    ],
+    "comment": "虽然因规划了去山梨的日程之故而开始看yurukyan多少有点因果颠倒的意思, 但也许是因为看到了熟悉的地名和场景意外看得下去我最不喜欢的きらら系. 这么一想如果只是芝麻凛一直ソロキャンプ的话那不就是精神疲倦中年倦怠期的蝈蝻最爱随手刷的那类电子榨菜户外视频嘛. 以及你竟然是东山, 真没听出来.//treadmill打发时间的时候看完了剩下几集。芝麻凛荣升我第二喜欢的东山角，可能因为她是最不东山的东山角。虽然最有杏域的还是犬山葵。",
+    "date": "2025-01-03",
+    "date_raw": "2025-1-3",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=2#item_207195"
+  }
+}

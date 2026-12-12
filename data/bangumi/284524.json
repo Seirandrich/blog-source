@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "subject_id": 284524,
+  "subject": {
+    "name": "犬王",
+    "name_cn": "犬王",
+    "type": "anime",
+    "info": "1话 /  2022年5月28日 / 湯浅政明 / 古川日出男「平家物語 犬王の巻」（河出文庫刊） / 伊東伸高",
+    "url": "https://bangumi.tv/subject/284524",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/47/41/284524_Dk1tJ.jpg",
+      "local_path": "thumbnails/284524.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "剧场版",
+      "汤浅政明",
+      "2022",
+      "ScienceSARU",
+      "松本大洋",
+      "轻小说改"
+    ],
+    "comment": "年轻人第一部汤浅, 这才是我们要的《孤独摇滚》啊——与时代割裂的孤独. 很电波的舞台剧式的动画, 第一印象是混沌武士式的和风元素的现代化. 卸下面具的桥段让人想起在敌人坟头起舞的白色火焰, 恩希尔恩瑞斯大帝娶走辛特拉公主的故事(笑). 最后两个主角选择的冲突也让人回味. 震撼的演出让人直呼鬼才监督, 就是你这琵琶怎么弹出插电的音色的//二刷9→8, 重于演出但内核略空",
+    "date": "2023-04-07",
+    "date_raw": "2023-4-7",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=4#item_284524"
+  }
+}

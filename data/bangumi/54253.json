@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 54253,
+  "subject": {
+    "name": "StarCraft II: Heart of the Swarm",
+    "name_cn": "星际争霸2：虫群之心",
+    "type": "game",
+    "info": "2013-03-12 / Windows、Mac OS X / 即时战略 / Blizzard Entertainment",
+    "url": "https://bangumi.tv/subject/54253",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/75/99/54253_53Qk3.jpg",
+      "local_path": "thumbnails/54253.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "RTS",
+      "blizzard",
+      "PC",
+      "2013"
+    ],
+    "comment": "对我的第九艺术启蒙说再见",
+    "date": "2023-01-23",
+    "date_raw": "2023-1-23",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=3#item_54253"
+  }
+}

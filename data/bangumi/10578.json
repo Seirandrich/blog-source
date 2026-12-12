@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "subject_id": 10578,
+  "subject": {
+    "name": "ガサラキ",
+    "name_cn": "饿沙罗鬼",
+    "type": "anime",
+    "info": "25话 /  1998年10月4日 / 高橋良輔 / 村瀬修功 辅：山形厚史、寺岡巌 [17話～20話]",
+    "url": "https://bangumi.tv/subject/10578",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/13/8f/10578_ZvV2N.jpg",
+      "local_path": "thumbnails/10578.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 9,
+    "tags": [
+      "SUNRISE",
+      "高桥良辅",
+      "TV",
+      "1998",
+      "萝卜",
+      "谷口悟朗",
+      "原创",
+      "出渊裕"
+    ],
+    "comment": "虽然主线仍是装甲骑兵式的在波乱的时代中寻求自我的冒险, 但观感比前者好不少. 高桥的文艺气质还是那么夺人眼球←低配三岛由纪夫? 如果以反映战后一代人挣扎的精神状态的角度看给11分都嫌少. 确实最后几集的处理抽象, 但这种抽象也是挣扎的体现啊. 非要吹毛求疵的一点就是秘密结社, 可比豪族政治难看多了. 真实而张力十足的萝卜戏也让人欲罢不能. p.s.难道萝卜片的男主都自带大姐姐杀手属性吗?",
+    "date": "2022-12-20",
+    "date_raw": "2022-12-20",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=6#item_10578"
+  }
+}

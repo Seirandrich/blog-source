@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 443565,
+  "subject": {
+    "name": "夜伽妻",
+    "name_cn": "",
+    "type": "book",
+    "info": "8话 /  2023-02-16 / れむ / エンジェル出版",
+    "url": "https://bangumi.tv/subject/443565",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/81/07/443565_j0i2v.jpg",
+      "local_path": "thumbnails/443565.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "2023",
+      "NSFW",
+      "漫画"
+    ],
+    "comment": "很夸张的人体的一种代表, 但是又缺乏常磐緑/南乃さざん的协调感与美感, 也做不到跟黒丿樹那种很直球的雌豚冲击力. 感觉多少有点白银, 上不去下不来的意味.",
+    "date": "2023-07-01",
+    "date_raw": "2023-7-1",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/book/list/seiran/collect?page=13#item_443565"
+  }
+}

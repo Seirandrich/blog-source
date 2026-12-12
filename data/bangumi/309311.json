@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "subject_id": 309311,
+  "subject": {
+    "name": "Cyberpunk: Edgerunners",
+    "name_cn": "赛博朋克：边缘行者",
+    "type": "anime",
+    "info": "10话 /  2022年9月13日 / 今石洋之 / CD Projekt（Cyberpunk 2077, set in a universe created by Mike Pondsmith） / 吉成曜",
+    "url": "https://bangumi.tv/subject/309311",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/39/83/309311_dJU58.jpg",
+      "local_path": "thumbnails/309311.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "TRIGGER",
+      "今石洋之",
+      "Netflix",
+      "原创",
+      "2022",
+      "游戏改",
+      "TV",
+      "吉成曜",
+      "WEB"
+    ],
+    "comment": "跟朋友一起一晚上看完的. 感觉优点在于极富张力的镜头和演出. ep4中间那段跑步转场我十分喜欢, 甚至更甚于之后的战斗场景. 但除了演出之外疑似有点乏善可陈了, 无聊的点子与老旧的桥段与一眼望穿的剧情, 还有过于短小的体量让转折更加突兀. 女主给我的第一印象是素子的躯体+Faye的声线, 扳机社不是说要“避开90年代科幻小说女主角的刻板印象”吗, 笑. 也许把经费拿去做其他点子大概有更好的观感吧.",
+    "date": "2022-10-29",
+    "date_raw": "2022-10-29",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=8#item_309311"
+  }
+}

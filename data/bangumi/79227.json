@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 79227,
+  "subject": {
+    "name": "ノーゲーム・ノーライフ",
+    "name_cn": "游戏人生",
+    "type": "anime",
+    "info": "12话 /  2014年4月9日 / いしづかあつこ / 榎宮祐（MF文庫J『ノーゲーム・ノーライフ』／KADOKAWA メディアファクトリー刊） / 大舘康二",
+    "url": "https://bangumi.tv/subject/79227",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/54/bd/79227_052R3.jpg",
+      "local_path": "thumbnails/79227.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2014",
+      "MADHouse",
+      "TV",
+      "轻小说改"
+    ],
+    "comment": "",
+    "date": "2025-03-16",
+    "date_raw": "2025-3-16",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=2#item_79227"
+  }
+}

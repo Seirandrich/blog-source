@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 137442,
+  "subject": {
+    "name": "DARK SOULS III",
+    "name_cn": "黑暗之魂3",
+    "type": "game",
+    "info": "2016年3月24日 / Xbox One、PS4、PC / ARPG / フロム・ソフトウェア",
+    "url": "https://bangumi.tv/subject/137442",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/68/50/137442_Emx95.jpg",
+      "local_path": "thumbnails/137442.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "FROMSOFTWARE",
+      "PS4",
+      "2016",
+      "ARPG"
+    ],
+    "comment": "感觉是三部曲里最freshman-friendly的一部, 我相信跟我一样从3代入坑之后去溯源的玩家也不在少数吧. 地图设计中庸但不平庸, 战斗系统的复杂程度和可玩性维持在一个新手友好的程度. 打完前两作之后回首三代和环城, 算是给系列画上了一个比较圆满的句点吧.",
+    "date": "2022-07-05",
+    "date_raw": "2022-7-5",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect?page=4#item_137442"
+  }
+}

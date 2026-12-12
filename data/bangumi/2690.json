@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "subject_id": 2690,
+  "subject": {
+    "name": "機動戦士ガンダム MS IGLOO 1年戦争秘録",
+    "name_cn": "机动战士高达MS IGLOO 一年战争秘录",
+    "type": "anime",
+    "info": "3话 /  2004年7月19日 / 今西隆志 / 矢立肇、富野由悠季",
+    "url": "https://bangumi.tv/subject/2690",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/f6/18/2690_3voVN.jpg",
+      "local_path": "thumbnails/2690.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "OVA",
+      "萝卜",
+      "2004",
+      "SUNRISE",
+      "今西隆志",
+      "原创",
+      "高达"
+    ],
+    "comment": "被妖魔化严重的一部3D动画. 三集的主题都是(被时代遗弃的)死于执念的士兵. ep1的大舰巨炮主义者, ep2的铁棺材受害者和ep3的“基辅之鬼”鸡瘟虚假宣传受害者与其说是在为军国招魂, 不如说着重刻画的是其之可悲. 军武质感很到位, 导演是有审美的,可惜囿于时代只能做成这样. 用兄弟的话说放在现在随便用很小的成本重制一下(譬如虚幻5)就能做出很震撼的视觉效果. 不过每一集的结构同质化严重.",
+    "date": "2022-11-23",
+    "date_raw": "2022-11-23",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=7#item_2690"
+  }
+}

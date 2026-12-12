@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 261807,
+  "subject": {
+    "name": "劇場版マクロスΔ 絶対LIVE!!!!!!",
+    "name_cn": "剧场版超时空要塞Δ 绝对LIVE!!!!!!",
+    "type": "anime",
+    "info": "1话 /  2021年10月8日 / 河森正治 / 河森正治・スタジオぬえ / まじろ、進藤優、丸藤広貴、安彦英二、長田好弘",
+    "url": "https://bangumi.tv/subject/261807",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/2e/6a/261807_VKkb9.jpg",
+      "local_path": "thumbnails/261807.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 6,
+    "tags": [
+      "剧场版",
+      "河森正治",
+      "2021",
+      "原创",
+      "萝卜"
+    ],
+    "comment": "光污染比tv版好太多, 总之和解了. 片里出现了vajra母星上的yf-29阿尔特机, 也就是说正史是接f剧场版的世界线? 还是说这个吊系列没有正史可言的. 但总之抱持着“有片播我就看”这样的粉丝导向的心态去观赏会好很多吧.",
+    "date": "2022-10-02",
+    "date_raw": "2022-10-2",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/anime/list/seiran/collect?page=9#item_261807"
+  }
+}
