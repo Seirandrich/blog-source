@@ -14,11 +14,11 @@ unlisted: true
 
 ## Whoami
 
-亚文化与类型影片享受者，非对称手柄布局用户。机械很有趣，电子也很有趣。想捡垃圾而且经常付诸行动的赛博拾荒客，想着有朝一日成为*大技霸*(Big Meks)的*技术小子*（Mekboyz)。CC-BY-SA与Apache享受者。我也想在AGI——至少语言模型——的这一轮浪潮里做点什么，当然也是AI屎海冲浪客。
+亚文化与类型影片享受者，非对称手柄布局用户。机械很有趣，电子也很有趣。想捡垃圾而且经常付诸行动的赛博拾荒客，想着有朝一日成为*大技霸*(Big Mek)的*技术小子*（Mekboy)。CC-BY-SA与Apache享受者。我也想在AGI——至少语言模型——的这一轮浪潮里做点什么，当然也是AI屎海冲浪客。
 
 海盗党。
 
-正在**MontinyTacticsLAB**尝试制作自己的CRPG/turn-based SRPG（在做了，会有的，游戏在另一个gh仓库里）。
+正在**MontinyTacticsLAB**尝试制作自己的CRPG/turn-based SRPG（在做了，会有的，游戏在另一个repo里）。
 
 
 ## Buscarme
