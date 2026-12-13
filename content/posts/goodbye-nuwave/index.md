@@ -1,15 +1,10 @@
 ---
-id: gridea:goodbye-nuwave
 title: 别了, PS Audio Nuwave!
 slug: goodbye-nuwave
 date: 2022-04-20T04:04:53+08:00
 tags:
   - 随记
 bgm: []
-source:
-  kind: gridea
-  file: goodbye-nuwave.md
-  url: https://seirandrich.github.io/post/goodbye-nuwave/
 cover: ./goodbye-nuwave.jpg
 ---
 明天西安解封, 快递恢复后就要把这台PS audio nuwave dac (digital-analogue converter)送去卖掉了, 今天晚上最后用它播一遍肖8“斯大林格勒”权作告别.

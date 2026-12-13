@@ -1,15 +1,10 @@
 ---
-id: gridea:skies_unknown
 title: "披着拟真游戏皮的王道系JRPG: 「王牌空战7: 未知空域」初见评测"
 slug: skies_unknown
 date: 2022-01-16T09:11:59+08:00
 tags:
   - 杂谈
 bgm: []
-source:
-  kind: gridea
-  file: skies_unknown.md
-  url: https://seirandrich.github.io/post/skies_unknown/
 cover: ./skies_unknown.webp
 toc: true
 ---

@@ -17,7 +17,6 @@ const articleSchema = ({ image }: SchemaContext) => z.object({
     format: z.enum(['article', 'catalog']).default('article'),
     cover: image().optional(),
     source: z.discriminatedUnion('kind', [
-      z.object({ kind: z.literal('gridea'), file: z.string(), url: z.url() }),
       z.object({ kind: z.literal('bangumi-index'), id: z.number().int().positive(), url: z.url(), updated_at: z.string() }),
       z.object({ kind: z.literal('bangumi-blog'), id: z.number().int().positive(), url: z.url(), username: z.string(), date_precision: z.literal('minute'), tags: z.array(z.string()) }),
     ]).optional(),

@@ -45,14 +45,14 @@ make serve
 
 `make serve` 用于核对正式版本，按 Ctrl-C 结束。正式版本排除 `draft: true`；需要转正式的文章应先编辑 Markdown 的 `draft`，或显式运行 `npm run drafts:publish`。工作流不会替作者修改草稿标记或抓取 Bangumi 数据。
 
-检查 `git status --short`，确认所有文章、图片、JSON、字体、配置和本次发布工具都纳入源码提交，包括 `.github/workflows/deploy.yml` 和 `site/public/.nojekyll`。`dist/`、运行环境、缓存和凭证由 `.gitignore` 排除。首次迁移应完整提交工作区内需要保留的变更；仅提交工作流会遗漏本地已有内容。
+检查 `git status --short`，确认所有文章、图片、JSON、字体、配置和本次发布工具都纳入源码提交，包括 `.github/workflows/deploy.yml` 和 `site/public/.nojekyll`。`dist/`、运行环境、缓存和凭证由 `.gitignore` 排除。发布前应完整提交工作区内需要保留的变更；仅提交工作流会遗漏本地已有内容。
 
 在确认清单后执行：
 
 ```sh
 git add -A
 git diff --cached --stat
-git commit -m "Complete blog migration and add Pages deployment"
+git commit -m "Update blog content and site"
 git push origin main
 ```
 

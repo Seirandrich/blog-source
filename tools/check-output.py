@@ -3,6 +3,7 @@
 import argparse
 import json
 import re
+import subprocess
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
@@ -14,6 +15,7 @@ class Assets(HTMLParser):
         self.urls = []
         self.sample_images = []
         self.summary_count = 0
+        self.summary_slugs = []
         self.excerpt_count = 0
         self.ids = set()
         self.review_ids = []
@@ -30,6 +32,7 @@ class Assets(HTMLParser):
             self.ids.add(data["id"])
         if tag == "article" and "post-summary" in classes:
             self.summary_count += 1
+            self.summary_slugs.append(data.get("data-slug"))
         if tag == "article" and "review-item" in classes:
             self.review_ids.append(data.get("id"))
             self._review_id = data.get("id")
@@ -81,6 +84,7 @@ def main():
     samples = {}
     home_parser = None
     review_parser = None
+    archive_parser = None
     archive_ids = set()
     archive_fragments = []
     for page in pages:
@@ -91,6 +95,7 @@ def main():
             home_parser = parser
         if relative == "archives/index.html":
             archive_ids = parser.ids
+            archive_parser = parser
         if relative == "reviews/index.html":
             review_parser = parser
         page_url = "/" + relative.removesuffix("index.html")
@@ -164,35 +169,26 @@ def main():
             asset = unquote(urlsplit(urljoin('/' + relative, url)).path).lstrip('/')
             if asset not in files:
                 raise SystemExit(f"CSS 引用的字体或图片缺失：{relative} -> {url}")
-    manifest = Path("data/migrations/gridea.json")
-    deletion_file = Path("config/deleted-posts.json")
-    deleted = json.loads(deletion_file.read_text()) if deletion_file.exists() else {}
-    for slug in deleted:
-        if f"post/{slug}/index.html" in files:
-            raise SystemExit(f"已删除的文章仍被发布：{slug}")
-    adjustments_file = Path("data/migrations/gridea-adjustments.json")
-    if adjustments_file.exists():
-        adjustments = json.loads(adjustments_file.read_text())
-        for original, change in adjustments["assets"].items():
-            if original.startswith("site/public/") and change["destination"] != original:
-                if original.removeprefix("site/public/") in files:
-                    raise SystemExit(f"已移除或归档的附件仍被发布：{original}")
-        if "404.html" not in files or 'alt="可爱小珂"' not in (root / "404.html").read_text():
-            raise SystemExit("缺少小珂 404 页面。")
-    if manifest.exists():
-        articles = [article for article in json.loads(manifest.read_text())["articles"] if article["slug"] not in deleted]
-        for article in articles:
-            if f"post/{article['slug']}/index.html" not in files:
-                raise SystemExit(f"旧文章网址未保留：{article['slug']}")
-        home = (root / "index.html").read_text()
-        archive = (root / "archives/index.html").read_text()
-        for article in articles:
-            # Hidden posts may still be linked explicitly inside Old World Blues.
-            if article["unlisted"] and f'data-slug="{article["slug"]}"' in home:
-                raise SystemExit(f"隐藏文章出现在首页列表：{article['slug']}")
-            if article["unlisted"] and f'href="/post/{article["slug"]}/"' in archive:
-                raise SystemExit(f"隐藏文章出现在归档列表：{article['slug']}")
-        print(f"旧文章的 {len(articles)} 个保留网址、{len(deleted)} 个删除记录与列表可见性：通过")
+    if "404.html" not in files or 'alt="可爱小珂"' not in (root / "404.html").read_text():
+        raise SystemExit("缺少小珂 404 页面。")
+    source = subprocess.run(["node", str(Path(__file__).with_name("check-content.mjs")), "--post-manifest"],
+                            capture_output=True, text=True)
+    if source.returncode:
+        raise SystemExit(source.stderr or "无法读取 Markdown 文章清单。")
+    posts = [post for post in json.loads(source.stdout)
+             if args.sample or not (post["fixture"] or post["draft"])]
+    expected_pages = {f"post/{post['slug']}/index.html" for post in posts}
+    actual_pages = {file for file in files if file.startswith("post/") and file.endswith("/index.html")}
+    if actual_pages != expected_pages:
+        raise SystemExit(f"文章页面与 Markdown 不一致：缺失 {sorted(expected_pages - actual_pages)}；多余 {sorted(actual_pages - expected_pages)}")
+    listed = {post["slug"] for post in posts if not post["unlisted"]}
+    if set(home_parser.summary_slugs) != listed or len(home_parser.summary_slugs) != len(listed):
+        raise SystemExit("首页列表与 Markdown 的 draft／unlisted 设置不一致。")
+    archived = {match[1] for url in archive_parser.urls
+                if (match := re.fullmatch(r"/post/([^/]+)/", url))} if archive_parser else set()
+    if archive_parser is None or archived != listed:
+        raise SystemExit("归档列表与 Markdown 的 draft／unlisted 设置不一致。")
+    print(f"Markdown 的 {len(posts)} 个文章网址、{len(listed)} 篇列表文章与草稿／隐藏规则：通过")
     largest = max((p.stat().st_size for p in images), default=0)
     print(f"静态构建检查通过：{len(pages)} 个 HTML 页面，资源均存在；{len(images)} 张图片，最大 {largest / 1_000_000:.2f} MB。")
 

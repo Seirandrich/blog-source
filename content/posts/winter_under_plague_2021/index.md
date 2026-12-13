@@ -1,15 +1,10 @@
 ---
-id: gridea:winter_under_plague_2021
 title: 2021冬 西安疫情封楼生存日记
 slug: winter_under_plague_2021
 date: 2022-01-01T04:27:44+08:00
 tags:
   - 随记
 bgm: []
-source:
-  kind: gridea
-  file: winter_under_plague_2021.md
-  url: https://seirandrich.github.io/post/winter_under_plague_2021/
 cover: ./winter_under_plague_2021.webp
 toc: true
 ---

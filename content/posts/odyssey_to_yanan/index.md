@@ -1,5 +1,4 @@
 ---
-id: gridea:odyssey_to_yanan
 title: An Odyssey to Yharnam
 slug: odyssey_to_yanan
 date: 2021-07-17T15:11:28+08:00
@@ -8,10 +7,6 @@ tags:
 bgm: []
 unlisted: true
 cover: ./1632901220147.webp
-source:
-  kind: gridea
-  file: odyssey_to_yanan.md
-  url: https://seirandrich.github.io/post/odyssey_to_yanan/
 ---
 硬座上四小时绿皮火车晃晃悠悠,绕过了烦人的自来熟队友和素质虽差但完全在意料之中的同车厢乘客,虽然是为了应付差事但仍然抱着些许朝圣者心态的我在十二点半抵达了延安站.稍事整顿与进食之后便在淅淅沥沥的小雨中开始了延安之行的第一天.
 

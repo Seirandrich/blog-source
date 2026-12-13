@@ -16,6 +16,7 @@ const exactFiles = new Set(files.map(file => path.resolve(file)));
 const errors = [];
 const slugs = new Map();
 const ids = new Map();
+const posts = [];
 let imageCount = 0;
 let largest = 0;
 
@@ -31,6 +32,10 @@ for (const file of files.filter(file => (file.startsWith('content/') || file.sta
   try { parsed = parseMarkdown(raw, file); }
   catch (error) { errors.push(error.message); continue; }
   const { data, body } = parsed;
+  if (file.startsWith('content/posts/') || file.startsWith('tools/fixtures/posts/')) {
+    posts.push({ slug: data.slug, draft: data.draft === true, unlisted: data.unlisted === true,
+      fixture: file.startsWith('tools/fixtures/posts/') });
+  }
   const offset = raw.slice(0, raw.length - body.length).split('\n').length - 1;
   if (!/^[A-Za-z0-9][A-Za-z0-9_-]*$/.test(data.slug ?? '')) errors.push(`${file}: 缺少或无效 slug。`);
   if (slugs.has(data.slug)) errors.push(`${file}: slug 与 ${slugs.get(data.slug)} 重复。`);
@@ -87,7 +92,8 @@ for (const file of files.filter(file => (file.startsWith('content/') || file.sta
   });
 }
 if (errors.length) throw new Error('\n' + errors.join('\n'));
-console.log(`源内容检查通过：${slugs.size} 篇内容，${imageCount} 张图片，最大 ${(largest / 1_000_000).toFixed(2)} MB；路径、固定日期和唯一网址有效。`);
+if (process.argv.includes('--post-manifest')) console.log(JSON.stringify(posts));
+else console.log(`源内容检查通过：${slugs.size} 篇内容，${imageCount} 张图片，最大 ${(largest / 1_000_000).toFixed(2)} MB；路径、固定日期和唯一网址有效。`);
 
 function visit(node, callback) {
   callback(node);

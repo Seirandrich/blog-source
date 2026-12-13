@@ -1,15 +1,10 @@
 ---
-id: gridea:Manifesto_of_der_letzte_Mensch
 title: 末人宣言
 slug: Manifesto_of_der_letzte_Mensch
 date: 2022-12-29T03:34:42+08:00
 tags:
   - 随记
 bgm: []
-source:
-  kind: gridea
-  file: Manifesto_of_der_letzte_Mensch.md
-  url: https://seirandrich.github.io/post/Manifesto_of_der_letzte_Mensch/
 ---
 > 因为这两天一直在玩传颂之物: 虚伪的假面的同时在拼rx-105, 一直在想[这篇文章](https://bangumi.tv/blog/313579), 重读几遍之后深夜发病写出来的这东西.
 

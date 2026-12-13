@@ -1,5 +1,4 @@
 ---
-id: gridea:pains_after_topology
 title: 拓扑考后的有病呻吟
 slug: pains_after_topology
 date: 2021-06-09T12:14:24+08:00
@@ -7,10 +6,6 @@ tags:
   - 随记
 bgm: []
 unlisted: true
-source:
-  kind: gridea
-  file: pains_after_topology.md
-  url: https://seirandrich.github.io/post/pains_after_topology/
 ---
 简而言之就是我不知道我还能在学术路上走多久了,虽然我其实一直不知道这一点并且长期做鸵鸟,但是近来看到和经历的一些事情让我对我的前程只有更多的担忧.
 

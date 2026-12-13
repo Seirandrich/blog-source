@@ -1,15 +1,10 @@
 ---
-id: gridea:index_of_the_old_times
 title: Old World Blues
 slug: index_of_the_old_times
 date: 2021-09-28T07:51:44+08:00
 tags:
   - 随记
 bgm: []
-source:
-  kind: gridea
-  file: index_of_the_old_times.md
-  url: https://seirandrich.github.io/post/index_of_the_old_times/
 cover: ./index_of_the_old_times.jpg
 ---
 <iframe frameborder="no" border="0" marginwidth="0" marginheight="0" width=330 height=86 src="//music.163.com/outchain/player?type=2&id=19566642&auto=1&height=66"></iframe>

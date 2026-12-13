@@ -1,15 +1,10 @@
 ---
-id: gridea:sennheiser-trip
 title: Sennheiser线下门店半日游记
 slug: sennheiser-trip
 date: 2021-10-11T03:16:11+08:00
 tags:
   - 随记
 bgm: []
-source:
-  kind: gridea
-  file: sennheiser-trip.md
-  url: https://seirandrich.github.io/post/sennheiser-trip/
 cover: ./sennheiser-trip.jpg
 toc: true
 ---

@@ -1,15 +1,10 @@
 ---
-id: gridea:ai_no_monogatari
 title: "《艾比斯之梦》短评(兼谈《乐园追放》): 去他妈的日式美学!"
 slug: ai_no_monogatari
 date: 2022-01-07T00:48:54+08:00
 tags:
   - 杂谈
 bgm: []
-source:
-  kind: gridea
-  file: ai_no_monogatari.md
-  url: https://seirandrich.github.io/post/ai_no_monogatari/
 cover: ./ai_no_monogatari.webp
 ---
 今天大概是跟网友聊色情漫画的时候给他推荐了ごさいじ老师, 他翻到 *再会つづり* 一本时聊到了第一面描述里的“有关恋爱, 没有人死亡, 没发生意外, 没人生病, 结局具有冲击性”的小说. 他推荐了 *夏日重现*(Summer Time Rendering)和 *艾比斯之梦*, 因为对后者的名字有点熟悉但是对内容毫无印象, 我决定今天中午翻一遍这个小说.

@@ -1,15 +1,10 @@
 ---
-id: gridea:run
 title: 为什么我决定从纯数学跑路
 slug: run
 date: 2022-02-26T00:57:31+08:00
 tags:
   - 随记
 bgm: []
-source:
-  kind: gridea
-  file: run.md
-  url: https://seirandrich.github.io/post/run/
 cover: ./run.webp
 ---
 

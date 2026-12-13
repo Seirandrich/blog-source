@@ -2,7 +2,7 @@
 
 直接依赖使用精确版本，传递依赖由 `package-lock.json` 固定。安装锁定版本使用 `make deps`；主动调整 `package.json` 后使用 `bash tools/env.sh run npm install` 更新锁文件。
 
-迁移工具直接使用 `sharp`、`yaml` 与 `satteri`，因此显式声明它们；Markdown 编译显式使用 `@astrojs/markdown-satteri`，不依赖 Astro 偶然安装的传递依赖。KaTeX 0.19.1 用于构建时的公式排版，发布文件仅包含生成的公式 HTML、CSS 与字体，不加载 KaTeX 的浏览器运行脚本。
+图片处理、元信息解析与内容检查直接使用 `sharp`、`yaml` 与 `satteri`，因此显式声明它们；Markdown 编译显式使用 `@astrojs/markdown-satteri`，不依赖 Astro 偶然安装的传递依赖。KaTeX 0.19.1 用于构建时的公式排版，发布文件仅包含生成的公式 HTML、CSS 与字体，不加载 KaTeX 的浏览器运行脚本。
 
 ## css-what 的临时版本覆盖
 
@@ -25,7 +25,7 @@ css-what 8.x 改成只提供 ESM。项目固定 Node.js 24.24.0，并通过 `too
 
 `make audit` 只读取 npm 公告，不自动修改依赖。存在漏洞或查询失败时返回非零状态。报告保存在 `.work/npm-audit.json`，记录查询时间和锁文件 SHA-256，以便判断报告是否对应当前依赖。报告是临时产物，不提交 Git。
 
-2026-12-12 的修复验证：系统 Terminal 的安装审计显示 0 项漏洞；SVG 回归、Markdown 图片样例、正式构建及资源检查通过。还在独立临时目录中使用缓存执行 `npm ci --offline --no-audit`，并重新完成 SVG 检查和正式构建，确认锁文件可复现当前依赖。临时目录复用了已安装的 Node.js 和 Python 运行时，没有使用 Gridea。
+2026-12-12 的修复验证：系统 Terminal 的安装审计显示 0 项漏洞；SVG 回归、Markdown 图片样例、正式构建及资源检查通过。还在独立临时目录中使用缓存执行 `npm ci --offline --no-audit`，并重新完成 SVG 检查和正式构建，确认锁文件可复现当前依赖。临时目录复用了已安装的 Node.js 和 Python 运行时。
 
 ## fsevents 的安装脚本
 

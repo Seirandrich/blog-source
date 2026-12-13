@@ -10,17 +10,17 @@
 | --- | --- |
 | 文章、关于页与元信息 | `content/`；使用普通 Markdown，固定日期和 slug 明确保存在源文件中 |
 | 文章配图 | 与 Markdown 放在同一目录或其子目录，引用相对于 Markdown 所在位置解析 |
-| 友链与头像 | `content/friends/index.md` 与同目录 `thumbnails/`；`/links/` 直接渲染 Markdown，旧 `/friends/` 地址跳转保留 |
+| 友链与头像 | `content/friends/index.md` 与同目录 `thumbnails/`；`/links/` 直接渲染 Markdown |
 | 共用素材 | `media/`，包括占位图和 logo；需要发布的静态附件放在 `site/public/` |
 | 页面与交互 | `site/` 内的模板、样式、脚本、日期表及换算代码 |
-| 数据和配置 | `data/`、`config/`；包括迁移记录和主动删除的旧文章清单 |
+| 数据和配置 | `data/`、`config/`；包括本地数据快照、同步配置和显示配置 |
 | 收藏库格式 | `schemas/bangumi/`；JSON 格式与 SQLite 导出表结构，配合 `tools/bangumi.py` 离线校验和重建 |
 | 构建与检查 | `tools/`、`Makefile`、`astro.config.mjs`、`tsconfig.json` |
 | 测试输入 | `tools/fixtures/`；只在测试构建中加载，日常文章目录保持独立 |
 | 版本与依赖 | `.node-version`、`.uv-version`、`.python-version`、`tools/checksums.txt`、`package.json`、`package-lock.json` |
 | 使用约定 | `AGENTS.md`、`README.md`、`docs/` |
 
-新增图片、字体、数据或组件时，相关源文件必须与引用它们的代码一起提交。文件路径不得依赖某台电脑的用户名或目录布局；迁移记录中用于溯源的旧绝对路径不参与日常构建。
+新增图片、字体、数据或组件时，相关源文件必须与引用它们的代码一起提交。文件路径不得依赖某台电脑的用户名或目录布局。
 
 文章标题的鸿蒙黑体使用 `media/fonts/HarmonyOS_Sans_SC_Medium.ttf` 完整原文件；来源与校验和在 `config/fonts.json`。原始许可在 `media/fonts/HarmonyOS-Sans-LICENSE.txt`，发布副本在 `site/public/fonts/`。重建不需要下载或重新转换字体，也不依赖 `.work/font-conversion/` 中已停止的 MGSV 字库试验。
 
@@ -28,9 +28,9 @@
 
 文章正文、手写主题标签和作品关联独立于 Astro，沿用 `tags: [游戏, 随笔]`、`bgm: [12345, 67890]`。编译阶段只读取源内容。单张源码图片及发布图片上限为 3,000,000 字节，缺失图片或错误路径应阻止构建通过。
 
-友链作为独立 Markdown 页面无需发布日期；内容检查仍核对标题、唯一 slug、本地图片路径和大小。头像必须与 Markdown 一起保存，构建只使用本地图片，由 Astro 生成发布资源；重建不需要再次访问旧友链页或图片源站。
+友链作为独立 Markdown 页面无需发布日期；内容检查仍核对标题、唯一 slug、本地图片路径和大小。头像必须与 Markdown 一起保存，构建只使用本地图片，由 Astro 生成发布资源；重建不需要访问友链站点或图片源站。
 
-Bangumi 手动同步先将收藏、短评和封面保存进源码目录，前端接入时只读取已保存的内容。收藏数据库本体是按作品 ID 保存的格式化 UTF-8 JSON，可直接阅读；取得完整 Git 版本就恢复了文本库。SQL／SQLite 需要时再由记录、schema 和导出脚本离线生成。长日志后续直接保存为 Markdown 长文章，通过 `bgm` 引用数据库 key，正文不进入收藏库。普通构建不联网抓取，也不要求先生成 SQLite。导出的数据库文件和本机缓存不能成为唯一的数据来源。同步规则见 [架构说明](architecture.md)。
+Bangumi 手动同步先将收藏、短评和封面保存进源码目录，前端接入时只读取已保存的内容。收藏数据库本体是按作品 ID 保存的格式化 UTF-8 JSON，可直接阅读；取得完整 Git 版本就恢复了文本库。SQL／SQLite 需要时再由记录、schema 和导出脚本离线生成。长文章直接保存为 Markdown，通过 `bgm` 引用数据库 key，正文不进入收藏库。普通构建不联网抓取，也不要求先生成 SQLite。导出的数据库文件和本机缓存不能成为唯一的数据来源。同步规则见 [架构说明](architecture.md)。
 
 收藏库已有 781 条正式记录及 781 张缩略图。日常只保存 JSON 与图片，不保留 SQL／SQLite 数据库文件，也不自动生成它们。`make bangumi-check` 校验 JSON；`make bangumi-test` 检查两种同步模式、空值、原始换行、文本及关联还原，临时数据库在测试结束后清理。这些命令仅依赖 Python 标准库，不依赖 Astro、Node.js 包或 Bangumi 网络。首次验收时曾在独立目录中仅复制文本库、缩略图、schema 和工具后运行 46 项测试及导出，SQL 与当时工作区逐字节一致；随后按作者要求删除工作区导出物。该历史结果与范围见 [首次导入验收](bangumi-import-audit.md)。按需导出能力仍保留，但必须明确提供 `tools/bangumi.py export --output-dir <目录>`，没有默认输出目录。
 
@@ -48,21 +48,21 @@ Markdown 的 `[[bangumi:ID]]` 由 `site/lib/bangumi-references.mjs` 在编译时
 
 年度目录按 `config/bangumi-annual-catalogs.json` 显式选择，通过 `tools/bangumi_catalog.py` 联网导入成普通 Markdown 草稿；`npm run catalog:sync -- ID` 单篇重新导入先保存候选差异，保护作者手动补入的人物。构建、换机重建均不需要重新运行导入。`npm run catalog:test` 校验引用解析、作品分页、人物缺项时生成草稿、独立 key 下载、不覆盖手写内容及批量范围；`make smoke` 从 `tools/fixtures/posts/bangumi-catalog/` 加载目录样例，正式构建排除测试样例。使用方式见 [条目引用与 Markdown 目录](bangumi-catalogs.md)。
 
-日志采用一次性迁移：`npm run blog:migrate` 将公开日志保存为 Markdown 草稿及同目录图片。`source.kind: bangumi-blog` 的字段规则由 `site/content.config.ts` 保存；正文为通用 Markdown。迁移器及离线测试随源码保存，复用现有 Python 标准库、`yaml`、`satteri` 与 `sharp`，没有新增依赖。完成迁移后，重建无需 `.work/bangumi-blogs/` 的 HTML、下载断点或网络；已有 Markdown 不再与源站同步。用法见 [日志一次性迁移](bangumi-blogs.md)。
+长文章的 Markdown、同目录图片、固定日期及作品关联随源码保存，作者直接编辑这些文件。已有 `source.kind: bangumi-blog` 来源元信息仍由 `site/content.config.ts` 校验；构建使用本地内容，不抓取原站正文或图片。
 
 目前 `make setup` 支持 macOS 13.5 及以上的 Intel 和 Apple Silicon，不需要 Homebrew 或 sudo。GitHub Actions 使用 `macos-15`，复用同一安装与构建入口；本轮不引入 Linux、Windows 的自动安装支持。
 
 首次安装工具和依赖允许联网。工具版本与直接依赖固定，完整依赖由 `package-lock.json` 锁定；更新依赖时必须同时保存配置和锁文件。维护规则见 [依赖维护](dependencies.md)。
 
-安装完成后，普通构建使用仓库内的源内容和本地依赖，不请求 Bangumi、旧 Gridea 站点或日期服务，也不需要发布凭证。原文中的外链和第三方播放器仍由相应网站提供，但不影响静态网页生成。日期栏使用随源码保存的 [Eora 日期规则](eora-calendar.md)，在浏览器本地更新。
+安装完成后，普通构建使用仓库内的源内容和本地依赖，不请求 Bangumi 或日期服务，也不需要发布凭证。原文中的外链和第三方播放器仍由相应网站提供，但不影响静态网页生成。日期栏使用随源码保存的 [Eora 日期规则](eora-calendar.md)，在浏览器本地更新。
 
 以下目录是可重建的运行时、依赖或产物，不提交到源码仓库：`.tools/`、`.venv/`、`.cache/`、`node_modules/`、`.astro/`、`.work/`、`dist/`。凭证使用本地环境变量或发布平台的 Secrets，不写入公开仓库。
 
 Actions 仅持久化 `.cache/astro/assets/` 中的图片转换结果，不保存内容快照、`dist/` 或 `node_modules/`。任务启动后将 `.cache/astro-preview/assets` 链接到 `../astro/assets`，让 `make smoke` 与 `make build` 共用转换结果；两个模式的内容缓存和输出目录仍独立，本地日常构建的目录配置不变。缓存按运行平台、处理器、Node.js 版本文件、依赖锁文件和 Astro 配置隔离，再按源码提交保存；新提交先恢复相同环境最近的缓存，由 Astro 按源图片与转换参数判断是否复用。缓存缺失或恢复失败时仍从源码完整生成，不能把缓存当作重建前提。具体恢复与保存步骤见 [发布说明](deploy.md#图片缓存)。
 
-清理工作区使用 `make clean`；`make clean DRY_RUN=1` 只列出清单。命令移除构建产物、迁移临时副本、同步候选、日志、闲置缓存、系统／Python 临时文件和根目录空的 `library-read-*` 目录，保留已安装的运行环境和依赖。同步与候选合并应先完成，清理时不要同时运行构建、安装或同步。
+清理工作区使用 `make clean`；`make clean DRY_RUN=1` 只列出清单。命令移除构建产物、下载临时副本、同步候选、日志、闲置缓存、系统／Python 临时文件和根目录空的 `library-read-*` 目录，保留已安装的运行环境和依赖。同步与候选合并应先完成，清理时不要同时运行构建、安装或同步。
 
-`tools/clean.py` 根据 Astro 的预览记录与进程状态保留运行中预览的缓存；无法确认状态时也保留。静态预览同时保留 `dist/` 和 `.work/preview-dist/`，停止预览后再次运行可清理剩余产物。清理不跟随目录符号链接；离线删除边界、预览保护和只列清单的验证由 `tools/test-clean.py` 覆盖，并纳入 `make smoke`。文档、迁移证据、测试样例和归档原图虽不发布，也是需要保存在 Git 中的项目文件。
+`tools/clean.py` 根据 Astro 的预览记录与进程状态保留运行中预览的缓存；无法确认状态时也保留。静态预览同时保留 `dist/` 和 `.work/preview-dist/`，停止预览后再次运行可清理剩余产物。清理不跟随目录符号链接；离线删除边界、预览保护和只列清单的验证由 `tools/test-clean.py` 覆盖，并纳入 `make smoke`。文档、测试样例和素材源文件虽不直接发布，也是需要保存在 Git 中的项目文件。
 
 ## 在另一台 Mac 重建
 
@@ -87,8 +87,6 @@ make serve
 
 `make build` 与 `make smoke` 使用相同加载器，生成包含全部短评正文和本地封面的静态页面。分类、搜索及每页 20 条分页只在浏览器内运行，关闭 JavaScript 仍可阅读全部短评。日期使用收藏网页日期，保留原始短评换行；页眉按同一日期从有评语的记录中选择最近一条。启动时数据无效会报错，运行中的刷新失败会打印错误并保留上次有效内容。`make check` 覆盖重新启动时读取修改、增删记录、清空评分或评语后保留条目、从空字段补写评价、排除独立资料、出错后保留有效快照；输出检查核对全部收藏、短评正文、缺失字段留空、排序、封面资源和页眉链接。
 
-重建不需要运行旧 Gridea 迁移工具。迁入后的 Markdown 与素材已经是源文件；迁移工具只用于明确需要重新导入的场景。
-
 每台机器独立建立运行环境，不在机器之间复用 `.venv/` 或 `node_modules/`。移动工作目录后，按 README 重新建立本地环境，避免沿用含旧路径的虚拟环境。
 
 ## 验收与保存状态
@@ -97,9 +95,9 @@ make serve
 
 验收覆盖：
 
-1. 不读取旧 Gridea 目录、发布仓库或本机独有素材；不复制旧 `dist/`、`node_modules/` 代替安装和构建。
+1. 不读取仓库外的工作目录、发布仓库或本机独有素材；不复制旧 `dist/`、`node_modules/` 代替安装和构建。
 2. `make smoke`、`make build` 成功；正文、图片、附件、CSS 和字体引用完整，图片满足大小限制。
-3. 文章固定网址、主动删除记录、草稿与隐藏文章的可见性符合内容约定。
+3. 以当前 Markdown 为准核对文章固定网址、草稿与隐藏文章的可见性；输出中不能缺少应发布的文章，也不能残留源码中已删除的文章。
 4. 生成的 `dist/` 可以作为完整静态站点独立托管；今日日期按访问时刻变化。
 
 修改图片缓存流程时，还应在无缓存的独立源码副本中执行工作流的图片缓存准备步骤，再运行 `make smoke`、`make build`，确认正式构建复用草稿构建产生的图片，且不发布测试样例。随后仅保留／恢复 `assets/` 图片缓存，清除内容缓存与输出后重建，检查图片日志的复用情况及输出完整性；修改源图片或转换参数后，应只重新生成受影响的副本。依赖仍必须从锁文件安装，不能复制旧 `node_modules/`。

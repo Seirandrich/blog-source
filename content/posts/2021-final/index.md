@@ -1,15 +1,10 @@
 ---
-id: gridea:2021-final
 title: 2021年行将结束时的一点无病呻吟
 slug: 2021-final
 date: 2021-12-29T14:18:53+08:00
 tags:
   - 随记
 bgm: []
-source:
-  kind: gridea
-  file: 2021-final.md
-  url: https://seirandrich.github.io/post/2021-final/
 cover: ./2021-final.webp
 toc: true
 ---

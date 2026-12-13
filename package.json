@@ -19,8 +19,6 @@
     "catalog:annual": "bash tools/env.sh run python -B tools/bangumi_catalog.py annual",
     "bangumi:add": "bash tools/env.sh run python -B tools/bangumi_add.py",
     "bangumi:entity": "bash tools/env.sh run python -B tools/bangumi_entities.py",
-    "blog:fetch": "bash tools/env.sh run python -B tools/bangumi_blogs.py",
-    "blog:migrate": "bash tools/env.sh run node tools/migrate-bangumi-blogs.mjs",
     "catalog:test": "node --test tools/test-bangumi-references.mjs && bash tools/env.sh run python -B tools/test-bangumi-catalog.py && bash tools/env.sh run python -B tools/test-bangumi-catalog-web.py && bash tools/env.sh run python -B tools/test-bangumi-entities.py"
   },
   "dependencies": {

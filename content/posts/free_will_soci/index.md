@@ -1,5 +1,4 @@
 ---
-id: gridea:free_will_soci
 title: 大众视角中的朱丝缇缇雅1
 slug: free_will_soci
 date: 2020-05-16T00:03:31+08:00
@@ -7,10 +6,6 @@ tags:
   - 随记
 bgm: []
 unlisted: true
-source:
-  kind: gridea
-  file: free_will_soci.md
-  url: https://seirandrich.github.io/post/free_will_soci/
 ---
 ——浅谈赛博时代下的舆论作用与自我审查
 >2020年疫情期间修读通识课程GNED100120理解我们生活的世界：批判视野下的媒介与社会01(20192)一课的结课论文.大概当时还是坚定的自社人吧.

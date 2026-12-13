@@ -1,5 +1,4 @@
 ---
-id: gridea:kexuewendao
 title: 我从《科学问道》课程中所学到的
 slug: kexuewendao
 date: 2019-05-29T23:38:39+08:00
@@ -7,10 +6,6 @@ tags:
   - 随记
 bgm: []
 unlisted: true
-source:
-  kind: gridea
-  file: kexuewendao.md
-  url: https://seirandrich.github.io/post/kexuewendao/
 ---
 >这是我预科期间的一门1学分课程,大概是着重于专业选择和人生规划性质的.这篇文章当时也只是为了交结课作业,虽然这篇文章的内容明显偏离了老师和官僚期望看到的内容(以至于取得了一个很低的gpa),但是我还是决定“我笔写我心”.现在正好是我写这篇文章两年后(参见结尾),起码迄今为止我不认为我的选择和当时的想法是错误的.剩下的就留给时间来叙说吧.
 

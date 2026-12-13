@@ -1,15 +1,10 @@
 ---
-id: gridea:liu-cixin-speech
 title: "转载: 超越自恋——科幻给文学的机会/刘慈欣"
 slug: liu-cixin-speech
 date: 2022-07-07T01:35:21+08:00
 tags:
   - 存档
 bgm: []
-source:
-  kind: gridea
-  file: liu-cixin-speech.md
-  url: https://seirandrich.github.io/post/liu-cixin-speech/
 cover: ./liu-cixin-speech.webp
 ---
 

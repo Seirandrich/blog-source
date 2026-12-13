@@ -1,15 +1,10 @@
 ---
-id: gridea:gits-tva-s2-de-yi-xie-xia-xiang
 title: GitS TVA-S2的一些遐想
 slug: gits-tva-s2-de-yi-xie-xia-xiang
 date: 2022-10-14T21:53:10+08:00
 tags:
   - 杂谈
 bgm: []
-source:
-  kind: gridea
-  file: gits-tva-s2-de-yi-xie-xia-xiang.md
-  url: https://seirandrich.github.io/post/gits-tva-s2-de-yi-xie-xia-xiang/
 ---
 > 从班固米搬过来了, 总觉得留在那边有点羞耻.
 

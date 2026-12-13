@@ -310,8 +310,6 @@ def main():
             require(re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*", slug), "slug 仅使用英文、数字、下划线或连字符")
             target = bangumi.ROOT / f"content/posts/{slug}/index.md"
             require(not target.exists(), f"文件已存在：{target}")
-            deleted = bangumi.ROOT / "config/deleted-posts.json"
-            require(not deleted.exists() or slug not in bangumi.read_json(deleted), "该 slug 属于主动删除文章，请另选")
             content = header(args.title.strip(), slug, now()) + "\n这里写目录简介。\n\n<!-- 另起一行写 [[bangumi:作品ID]]；空一行后写这份目录的评语。 -->\n"
             save_markdown(content, target, bangumi.ROOT / ".work/bangumi-catalog")
             print(f"已创建草稿：{target}\n用 Typora 编辑；预览确认后将 draft 改为 false。")

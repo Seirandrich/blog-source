@@ -1,15 +1,10 @@
 ---
-id: gridea:frei-aber-froh
 title: 附庸风雅小记(on going)
 slug: frei-aber-froh
 date: 2022-04-27T04:12:49+08:00
 tags:
   - 随记
 bgm: []
-source:
-  kind: gridea
-  file: frei-aber-froh.md
-  url: https://seirandrich.github.io/post/frei-aber-froh/
 cover: ./frei-aber-froh.webp
 ---
 ~~记录一些自说自话, 除了太丢人的内容之外大概会保证记录的忠实性或对已记录内容的本意的诠释.~~

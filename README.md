@@ -1,8 +1,8 @@
 # blog-source
 
-博客源码仓库。旧 Gridea 文章、关于页与图片已迁入，支持 Typora 相对图片、公式、目录、封面和归档。首页首篇展示最多 500 字符的摘要，其余文章列出标题、日期、标签和已有头图。单张源码图片及发布图片上限为 3 MB。Bangumi 已完成收藏及缩略图已保存为本地文本库；短评页与页眉最近短评直接读取本地数据，预览启动时全量重建。跨仓库发布工作流已保存，首次启用按 [GitHub Pages 发布说明](docs/deploy.md) 配置。
+博客源码仓库，支持 Typora 相对图片、公式、目录、封面和归档。首页首篇展示最多 500 字符的摘要，其余文章列出标题、日期、标签和已有头图。单张源码图片及发布图片上限为 3 MB。Bangumi 已完成收藏及缩略图已保存为本地文本库；短评页与页眉最近短评直接读取本地数据，预览启动时全量重建。跨仓库发布工作流已保存，首次启用按 [GitHub Pages 发布说明](docs/deploy.md) 配置。
 
-本仓库保存还原博客前端所需的完整源码与素材。克隆已提交版本后，依次运行 `make setup`、`make deps`、`make build` 即可重建 `dist/`；正常构建不需要旧 Gridea 工作目录或已发布的网站。项目规则见 [AGENTS.md](AGENTS.md)，换电脑的完整步骤、平台范围及验收标准见 [前端重建与交付规范](docs/rebuild.md)。
+本仓库保存还原博客前端所需的完整源码与素材。克隆已提交版本后，依次运行 `make setup`、`make deps`、`make build` 即可重建 `dist/`；正常构建只读取本仓库与已安装的依赖。项目规则见 [AGENTS.md](AGENTS.md)，换电脑的完整步骤、平台范围及验收标准见 [前端重建与交付规范](docs/rebuild.md)。
 
 GitHub Actions 会保存图片转换缓存，后续构建复用已有结果；同一次任务中的草稿测试与正式构建共用图片缓存，内容缓存各自独立。缓存命中时日志显示 `reused cache entry`；新增或修改的图片、尺寸／质量等转换参数变化时重新生成对应副本。首次运行、缓存被清理或工具／配置版本变化时会重新处理图片，始终保留源码原图。缓存策略见 [发布说明](docs/deploy.md#图片缓存)。
 
@@ -15,7 +15,7 @@ GitHub Actions 会保存图片转换缓存，后续构建复用已有结果；�
 | Node.js | 24.24.0 LTS | 后续运行 Astro、构建静态网站 |
 | npm | 随 Node.js 安装包提供 | 安装网站依赖 |
 | uv | 0.13.14 | 下载、管理独立 Python |
-| Python | 3.13.18 | 后续迁移和 Bangumi 同步 |
+| Python | 3.13.18 | Bangumi 同步、校验与发布 |
 | Astro | 7.5.1 | 静态网页生成器 |
 
 版本分别保存在 `.node-version`、`.uv-version`、`.python-version`。Node.js、uv 的下载包在解压及运行前使用 `tools/checksums.txt` 中的 SHA-256 校验；Python 下载信息和校验值由固定版本的 uv 提供。
@@ -130,8 +130,6 @@ bash tools/env.sh run npm run drafts:publish -- --dry-run
 | `npm run catalog:annual` | 按 `config/bangumi-annual-catalogs.json` 补入缺少的年度目录，跳过已有文章 |
 | `npm run bangumi:add -- 409344` | 按作品数字 ID 通过 API 下载资料 JSON 与本地封面，可一次给多个 ID |
 | `npm run bangumi:entity -- character:40182` | 下载指定作品、角色或人物的资料 JSON 和本地缩略图，打印 Markdown 引用 |
-| `npm run blog:migrate` | 一次性下载公开日志、压缩配图并迁入 Markdown 草稿；已有文章跳过，以后直接编辑 Markdown |
-| `npm run blog:fetch` | 只下载日志与图片到临时区；用于分步迁移，不修改文章 |
 | `npm run catalog:test` | 离线运行条目引用、目录导入、网页补齐和资料下载测试，使用测试数据，不请求个人 Token |
 
 `npm run dev` 是日常写作预览，`npm run preview` 是构建成品预览；`make preview` 对应前者，`make serve` 对应后者。两种服务器默认监听 `127.0.0.1:4321`，以终端显示的地址为准，按 Ctrl-C 停止。可通过参数换端口：
@@ -234,29 +232,6 @@ npm run bangumi:entity -- https://bangumi.tv/character/40182
 
 收藏清单的新增／更新使用 `make bangumi-new`、`make bangumi-update`，与独立资料下载的用途不同，详见 [Bangumi 抓取与认证验证](docs/bangumi-sync.md)。
 
-### 一次性迁移 Bangumi 日志
-
-```sh
-npm run blog:migrate
-```
-
-读取 `seiran` 的全部公开日志，无需 Token 或 Cookie。正文与配图分别进入 `content/posts/bangumi-blog-<日志ID>/index.md` 和同目录的 `images/`，图片不超过 3 MB。保留原发布日期（北京时间、分钟精度）和作品关联；主题标签默认 `杂谈`，原站标签保存于 `source.tags`。关联作品在文末 `## 关联条目` 下逐项写作独立段落 `[[bangumi:作品ID]]`，渲染为带本地封面的卡片；缺少本地资料时先保留名称链接并记录待补。
-
-新文章为草稿，检查后可手动修改 `draft`，或使用 `drafts:publish` 批量转正式。日志迁移仅做这一次；以后在 Typora／Markdown 中写新文章、编辑旧文章，不维护 Bangumi 日志同步。重复执行会跳过已迁入的日志，绝不覆盖本地修改；疑似与旧文重复的文章先记入迁移清单，等待核对。
-
-网络中断后续传，或只转换已经下载好的内容：
-
-```sh
-npm run blog:migrate -- --resume
-npm run blog:migrate -- --offline
-```
-
-上面两个选项分别使用，不能同时传入。若只想分步下载，可先执行 `npm run blog:fetch`（可附 `-- --resume`；可传日志 ID 只取单篇，如 `-- 383958`），再执行 `blog:migrate -- --offline`。只下载命令还接受 `--username`，但本项目迁入命令只接受 `seiran` 的下载清单。
-
-迁移清单为 `data/imports/bangumi/blogs-migration.json`，不保存第二份正文。原始 HTML 和下载断点只放在 `.work/bangumi-blogs/`，完成验收后可清理，重建网站无需保留它们。有未完成项时终端会提示；迁入阶段退出码 **2** 表示仍需核对，下载失败为 **1**。详细约定见 [日志一次性迁移](docs/bangumi-blogs.md)。
-
-本次 13 篇正文已经迁入。`Quiet Days` 的 13 张 sda1 配图按作者指定使用小珂占位，原链接保留；其余原站配图已保存。6 个本地缺少的关联作品已补齐独立资料和封面；12 篇日志文末的 22 项关联统一使用 `## 关联条目` 与 `[[bangumi:作品ID]]`，不伪造收藏状态。`config/bangumi-blog-migration.json` 只声明这次指定的占位范围，不改变收藏同步行为。
-
 ### 查看参数帮助
 
 ```sh
@@ -267,8 +242,6 @@ npm run catalog:import -- --help
 npm run catalog:annual -- --help
 npm run bangumi:add -- --help
 npm run bangumi:entity -- --help
-npm run blog:migrate -- --help
-npm run blog:fetch -- --help
 npm run dev -- --help
 npm run preview -- --help
 ```
@@ -280,11 +253,8 @@ npm run preview -- --help
 | 路径 | 内容 |
 | --- | --- |
 | `content/posts/<目录>/index.md` | 文章及其元信息，图片同目录或放子目录 |
-| `content/about/index.md` | 关于页，保留旧内容；旧 `/post/about/` 跳转到 `/about/` |
-| `media/legacy-unreferenced/` | 旧站未被文章引用的压缩图片，仅归档，不发布 |
+| `content/about/index.md` | 关于页，网址为 `/about/` |
 | `media/shared/`、`media/branding/` | 共用占位图、网页 logo 原始素材；详见 [素材说明](media/README.md) |
-| `data/migrations/gridea.json` | 迁移来源、正文变换、资源映射、校验值和缺图清单 |
-| `data/migrations/gridea-adjustments.json` | 迁入后的占位图替换、主动删除、归档与重复资源映射 |
 | `site/` | Astro 页面、组件、内容规则和样式 |
 | `tools/` | 环境安装和静态产物检查 |
 | `tools/fixtures/` | 构建测试源码，仅 `make smoke` 加载，不混入日常文章 |
@@ -306,11 +276,9 @@ npm run drafts:publish
 
 全站抬头采用单行 DuckNest、栏目导航和右侧日历三区布局，日期下方展示最近一条 Bangumi 短评，点击可直达完整正文。日期直接显示 Eora 日、瓦利亚月名和公历年份（如 `3 Majivèrno, 2026`）：将现实的一年等比例映射到 334 天，自动处理闰年和月日、节日切换。全部计算在浏览器本地完成，无需日期服务或每日重新部署；日历数据和算法都随源码保存。规则与验证说明见 [Eora 日期](docs/eora-calendar.md)，整体风格见 [页面视觉约定](docs/visual-design.md)。
 
-已主动删除的旧文章记在 `config/deleted-posts.json` 中，避免迁移工具重新导入，也让旧网址检查区分主动删除和遗漏。当前已删除《Notes of Mathematics》和《Mikhail Gromov: Metric Everywhere》的正文及专属封面，以及《Markdown语法测试和简要说明》的正文；最后一篇的图片保留，交由美术任务另行处理。
-
 内容规则支持 `slug`、固定 `date`、可选 `title`、`tags`、`bgm`、`draft`、`cover`、`toc`、`unlisted` 和 `pinned`。省略 `title` 时，页面使用正文第一个一级标题。文章目录名与 URL 分离，URL 使用 `slug`。`unlisted: true` 保留直达页面，但不出现在首页或归档列表；它并不提供访问控制。`toc: true` 自动生成目录。新建文章工具和标签/作品索引页面尚待加入。
 
-## 图片与迁移
+## 图片
 
 图片继续与 Markdown 放在一起，例如 `![说明](./photo.webp)`；中文或空格文件名可写 `![说明](<./配图 示例.png>)`。封面写为 `cover: ./cover.webp`。
 
@@ -332,11 +300,7 @@ make image INPUT="/path/to/photo.png" OUTPUT="content/posts/my-post/photo"
 
 单图副本模式下，超过上限的原图请存放在内容目录以外，或随后用裸 `make image` 处理文章目录中的原图；只要超限图片仍在受检查目录中，`make check` 就会报错。只提供 `INPUT` 或 `OUTPUT` 会报用法错误，不会触发批量替换。
 
-迁移统计、旧文校验方法和待补的 4 张图片见[迁移记录](docs/migration-gridea.md)。正常预览和构建不需要旧 Gridea 目录，也不会联网取图。旧目录保持原样，保存原始素材。
-
-完整性复核和文件去向见[迁移与目录验收](docs/migration-audit.md)。旧 404 按作者要求换成小珂页面。
-
-完整的数据归属、栏目与迁移约定见[架构说明](docs/architecture.md)。
+完整的数据归属、栏目与内容约定见[架构说明](docs/architecture.md)。
 
 ## 文件和 Git
 
@@ -361,13 +325,13 @@ make clean
 
 | 范围 | 清理行为 |
 | --- | --- |
-| `.work/` | 删除旧测试网页、迁移下载副本、同步候选、下载断点和验证日志；同步或候选合并应先完成 |
+| `.work/` | 删除测试网页、下载临时副本、同步候选、下载断点和验证日志；同步或候选合并应先完成 |
 | `dist/` | 删除可重新构建的静态网站；正在运行 `make serve` 时保留 |
 | `.cache/`、`.astro/`、Vite 缓存 | 删除闲置缓存；检测到运行中或状态无法确认的预览时，保留 Astro / Vite 缓存和预览记录 |
 | 系统与 Python 临时文件 | 清理项目根目录和源码目录内的 `.DS_Store`、`__pycache__/`、`.pyc`、`.pyo`，包括 `schemas/` |
 | `library-read-*` | 只删除项目根目录下的空临时目录，有内容的目录保留 |
 
-源码、文章、素材、收藏 JSON、迁移记录、文档、测试样例、Git、凭证、`.tools/`、`.venv/` 和已安装的 `node_modules/` 均保留。清理不会跟随目录符号链接去删除其目标中的文件。
+源码、文章、素材、收藏 JSON、同步记录、文档、测试样例、Git、凭证、`.tools/`、`.venv/` 和已安装的 `node_modules/` 均保留。清理不会跟随目录符号链接去删除其目标中的文件。
 
 运行中的 `make preview` 可以继续使用；静态预览还会保留 `dist/` 与 `.work/preview-dist/`。要进一步清掉这些被保留的产物，在预览终端按 Ctrl-C 后再执行一次 `make clean`。清理时不要同时运行构建、依赖安装或数据同步。之后可直接 `make preview`，或运行 `make build` 重新得到发布目录。
 
@@ -377,7 +341,7 @@ Bangumi 手动抓取入口为 `make bangumi-sync`；在终端无回显输入个�
 
 Bangumi 收藏库已有 781 条真实公开已完成收藏及 781 张本地缩略图，按作品 ID 保存为 `data/bangumi/<subject_id>.json`，可直接用文本编辑器查看。图片放在同一数据库的 `thumbnails/` 子目录，由 JSON 相对路径引用。本地仅保留这份文本库与图片，不常驻 SQL／SQLite 文件。运行 `make bangumi-check` 校验，`make bangumi-test` 验证同步与离线还原能力；测试用临时数据库自动清理。这两个命令不需要新依赖或联网。完整性与独立重建结果见 [首次导入验收](docs/bangumi-import-audit.md)，字段与早期样本见 [收藏库样本](docs/bangumi-sample.md)。
 
-首次认证全量抓取已完成，包括受限封面，待补图片为 0。后续运行 `make bangumi-new` 只新增本地缺少的 key；运行 `make bangumi-update` 对比当前已完成收藏并更新变化字段，也补入新增 key。旧命令 `make bangumi-sync` 等同更新模式。两种模式都需要个人 Token，仅修改本地 JSON／缩略图并保存差异报告，不删除旧收藏或生成 SQL。操作、续传及私密记录隔离见 [Bangumi 抓取与认证验证](docs/bangumi-sync.md)。本地数据尚未提交、推送或发布；短评列表及分类筛选已接入，日志导入进度另行记录。长日志将直接成为 Markdown 长文章，通过 `bgm` 关联作品 key；网页直接读取文本库。后续范围与路线见 [Bangumi 存量导入](docs/bangumi-import-plan.md)。
+运行 `make bangumi-new` 只新增本地缺少的 key；运行 `make bangumi-update` 对比当前已完成收藏并更新变化字段，也补入新增 key。`make bangumi-sync` 等同更新模式。两种模式都需要个人 Token，仅修改本地 JSON／缩略图并保存差异报告，不删除本地收藏或生成 SQL。短评列表及分类筛选直接读取文本库；长文章直接维护 `content/posts/` 中的 Markdown 和配图，通过 `bgm` 与正文引用关联作品。数据归属见 [架构说明](docs/architecture.md)，目录操作见 [目录说明](docs/bangumi-catalogs.md)。
 
 ## 条目引用与年度目录
 

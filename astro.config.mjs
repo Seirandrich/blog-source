@@ -16,7 +16,6 @@ export default defineConfig({
   // Write the forced preview sync there so its watcher can refresh the page.
   cacheDir: previewSync ? './.astro' : previewDrafts ? './.cache/astro-preview' : './.cache/astro',
   trailingSlash: 'always',
-  redirects: { '/post/about/': '/about/', '/friends/': '/links/' },
   markdown: {
     processor: satteri({ features: { math: true, smartPunctuation: false }, mdastPlugins: [mathPlugin, ...createBangumiReferencePlugins()] }),
   },

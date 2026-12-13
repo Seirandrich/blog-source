@@ -1,15 +1,10 @@
 ---
-id: gridea:about
 title: README.MD
 slug: about
 date: 2021-09-27T11:09:48+08:00
 tags: []
 bgm: []
 unlisted: true
-source:
-  kind: gridea
-  file: about.md
-  url: https://seirandrich.github.io/post/about/
 ---
 
 
