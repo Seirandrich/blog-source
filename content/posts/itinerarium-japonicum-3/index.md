@@ -1,5 +1,5 @@
 ---
-title: Itinerarium Japonicum(三)：吉田寮・大阪・奈良・神戸 -7.29
+title: Itinerarium Japonicum(三)：吉田寮・大阪・奈良・神戸 7.24-7.29
 slug: itinerarium-japonicum-3
 date: 2024-08-05T22:35:00+08:00
 tags:

@@ -27,3 +27,13 @@ slug: links
 
   **[YukunChen](https://cykmath.github.io/blog/)**  
   🌲批
+  
+- ![maisi](./thumbnails/dymay.jpg)
+
+  **[dymay](https://www.google.com/)**  
+  一般沪联网冲浪池面
+  
+- ![hh](./thumbnails/hh.jpg)
+
+  **[hh](https://hh2333hh.github.io/)**  
+  一般路过math phd, 啥都写写

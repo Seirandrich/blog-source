@@ -1,12 +1,14 @@
 ---
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
+import montelli from '../../media/shared/montelliNewWave-transparent.png';
 import carlotta from '../../media/shared/cute-carlotta-placeholder.jpg';
 ---
-<Base title="404 · 页面不存在" noindex>
+<Base title="404" noindex>
   <section class="not-found">
     <h1>404</h1>
-    <p>页面不存在或已移除。</p>
+    <Image src={montelli} alt="珂莱塔" width={328} height={330} />
+    <p>页面已被珂莱塔炸毁</p>
     <Image src={carlotta} alt="可爱小珂" width={478} height={474} />
     <p><a href="/">返回首页</a></p>
   </section>

@@ -88,6 +88,12 @@ make preview
 
 当前为修复 css-what 公告而设置了精确版本覆盖，并明确跳过 fsevents 的安装脚本，使用包内的 macOS 预编译模块。原因、兼容性检查与维护方式见[依赖维护](docs/dependencies.md)。
 
+## RSS 订阅
+
+全站页脚的 **RSS** 链接指向 [https://seirandrich.github.io/rss.xml](https://seirandrich.github.io/rss.xml)，将这个地址粘贴到 RSS 阅读器即可订阅。页面头部也提供订阅源自动发现链接。
+
+`site/pages/rss.xml.ts` 在 `make build` 时生成静态 `dist/rss.xml`，随网站一起发布，无需额外命令、依赖或后台服务。订阅包含全部正式且非 `unlisted` 文章的标题、原始发布日期、最多 500 字符的摘要、标签及原文链接，按日期倒序排列，置顶不影响顺序；不包含 Bangumi 短评。草稿在本地预览和烟雾测试的 RSS 中也始终排除。后续发布文章并重新构建、部署后，阅读器便可获取更新。
+
 ## 文章评论（giscus）
 
 每篇文章详情页 `/post/<slug>/` 的正文下方自动显示 giscus 评论区。`make preview`、`make serve` 和 `make build` 共用文章模板；GitHub Actions 的构建也会包含评论区，无需新增命令或逐篇修改 Markdown。首页列表、短评、归档、关于和友链页不加载评论组件。

@@ -29,6 +29,7 @@ const navigation = [
     <link rel="preload" href={calendarFont} as="font" type="font/ttf" crossorigin />
     <link rel="preload" href={wordmarkFont} as="font" type="font/ttf" crossorigin />
     <link rel="icon" href="/favicon.ico?v=ishida-mitsunari" type="image/x-icon" sizes="16x16 32x32 48x48 64x64 128x128 256x256" />
+    <link rel="alternate" type="application/rss+xml" title="DuckNest RSS" href={new URL('/rss.xml', Astro.site)} />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />}
     <title>{title ? `${title} · DuckNest` : 'DuckNest'}</title>
   </head>
@@ -59,6 +60,7 @@ const navigation = [
       <div class="footer-credit"><span>DuckNest</span><span>Built with Astro</span></div>
       <p class="footer-motto">THAT AGONY IS YOUR TRIUMPH</p>
       <div class="footer-links">
+        <a href="/rss.xml" type="application/rss+xml" title="订阅文章更新">RSS</a>
         <a href="mailto:geodesicseiran@gmail.com">Contact me</a>
         <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
       </div>

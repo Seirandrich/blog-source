@@ -4,7 +4,9 @@ import argparse
 import json
 import re
 import subprocess
+import xml.etree.ElementTree as ET
 from collections import Counter
+from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
@@ -14,6 +16,9 @@ class Assets(HTMLParser):
     def __init__(self):
         super().__init__()
         self.urls = []
+        self.rss_discovery = []
+        self.rss_footer = []
+        self._footer = False
         self.sample_images = []
         self.image_attributes = []
         self.summary_count = 0
@@ -38,6 +43,12 @@ class Assets(HTMLParser):
     def handle_starttag(self, tag, attrs):
         data = dict(attrs)
         classes = data.get("class", "").split()
+        if tag == "footer":
+            self._footer = True
+        if tag == "link" and "alternate" in data.get("rel", "").split() and data.get("type") == "application/rss+xml":
+            self.rss_discovery.append(data.get("href"))
+        if tag == "a" and self._footer and data.get("type") == "application/rss+xml":
+            self.rss_footer.append(data.get("href"))
         if data.get("id"):
             self.ids.add(data["id"])
         if tag == "article" and "post-summary" in classes:
@@ -87,6 +98,8 @@ class Assets(HTMLParser):
             self._tag_count.append(data)
 
     def handle_endtag(self, tag):
+        if tag == "footer":
+            self._footer = False
         if tag == "span" and self._tag_count is not None:
             self.review_tag_counts[self._filter_tag] = int("".join(self._tag_count))
             self._tag_count = None
@@ -126,6 +139,8 @@ def main():
         parser = Assets()
         parser.feed(page.read_text(encoding="utf-8"))
         relative = page.relative_to(root).as_posix()
+        if parser.rss_discovery != ["https://seirandrich.github.io/rss.xml"] or parser.rss_footer != ["/rss.xml"]:
+            raise SystemExit(f"{relative}：RSS 自动发现链接或页脚订阅入口缺失。")
         if relative == "index.html":
             home_parser = parser
         if relative == "index.html" or re.fullmatch(r"page/[^/]+/index.html", relative):
@@ -233,6 +248,33 @@ def main():
     actual_pages = {file for file in files if file.startswith("post/") and file.endswith("/index.html")}
     if actual_pages != expected_pages:
         raise SystemExit(f"文章页面与 Markdown 不一致：缺失 {sorted(expected_pages - actual_pages)}；多余 {sorted(actual_pages - expected_pages)}")
+    try:
+        rss = ET.parse(root / "rss.xml").getroot()
+    except (OSError, ET.ParseError) as error:
+        raise SystemExit(f"RSS 文件缺失或 XML 无效：{error}") from error
+    if rss.tag != "rss" or rss.get("version") != "2.0" or any(not rss.findtext(f"channel/{field}") for field in ("title", "link", "description")):
+        raise SystemExit("RSS 频道信息不完整。")
+    rss_items = rss.findall("channel/item")
+    rss_dates = {f"https://seirandrich.github.io/post/{post['slug']}/": post["timestamp"]
+                 for post in posts if not (post["fixture"] or post["draft"] or post["unlisted"])}
+    if Counter(item.findtext("link") for item in rss_items) != Counter(rss_dates.keys()):
+        raise SystemExit("RSS 收录范围与 Markdown 不一致，必须排除草稿、隐藏文章及测试样例。")
+    published = []
+    for item in rss_items:
+        url = item.findtext("link")
+        guid = item.find("guid")
+        if guid is None or guid.text != url or guid.get("isPermaLink") != "true" or not item.findtext("title") or not item.findtext("description"):
+            raise SystemExit(f"RSS 标题、摘要或稳定标识不完整：{url}")
+        try:
+            date = parsedate_to_datetime(item.findtext("pubDate", ""))
+        except (ValueError, TypeError) as error:
+            raise SystemExit(f"RSS 发布日期无效：{url}") from error
+        if date.tzinfo is None or date.timestamp() * 1000 != rss_dates[url]:
+            raise SystemExit(f"RSS 日期未保留 Markdown 中的原始发布时间：{url}")
+        published.append(date)
+    if published != sorted(published, reverse=True):
+        raise SystemExit("RSS 必须按文章发布日期倒序排列，不受置顶影响。")
+    print(f"RSS：{len(rss_items)} 篇正式文章，XML、收录范围、日期、链接及订阅入口检查通过。")
     listed_posts = sorted((post for post in posts if not post["unlisted"]),
                           key=lambda post: (not post["pinned"], -post["timestamp"], post["slug"]))
     listed_slugs = [post["slug"] for post in listed_posts]
