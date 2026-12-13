@@ -83,6 +83,8 @@ make serve
 
 日常写作使用 `make preview`，包含草稿并支持修改预览。正式构建会过滤 `draft: true`。首次换机或修改构建链路后，再运行 `make smoke` 检查含草稿的 Markdown、图片和依赖兼容性。
 
+首页分页由 `site/lib/post-pagination.mjs` 和 `site/components/PostListPage.astro` 共用排序与展示逻辑；`site/pages/index.astro` 生成第一页，`site/pages/page/[page].astro` 生成后续静态页面，每页最多 20 篇。构建不生成重复的 `/page/1/` 或末尾空白页，不需要浏览器脚本取数。`make check` 覆盖空列表、20／21／40／41 篇边界、置顶／隐藏规则、同时间排序和首尾翻页链接；产物检查依据 Markdown 核对每页文章的顺序和数量、完整覆盖、草稿过滤、页码及前后页链接。
+
 `make preview`（即 `npm run dev`）先运行 `BLOG_PREVIEW_SYNC=1 astro sync --force`：清除旧内容缓存，由 `site/lib/bangumi-reviews-loader.mjs` 全量读取 `data/bangumi/<id>.json`，校验后重建包含全部公开已完成收藏的页面集合；成功后才运行 `astro dev` 启动或复用开发服务器。`BLOG_PREVIEW_SYNC` 只作用于这一步同步，将缓存目录设为 `.astro/`，更新开发服务器实际读取并监听的内容快照；普通同步的 `.cache/astro/` 快照不能刷新已运行的开发服务器。因此即使 Astro 复用已有预览进程，也能加载这次全量读取的结果，无需结束原进程。随后 `/reviews/` 按请求渲染全部收藏，页眉引用最新一条有评语的记录。该命令仍是开发预览，不写正式 `dist/`。修改、新增或移除本地收藏 JSON，以及修改本地缩略图，会触发全量刷新。无评语收藏也生成条目，已有评分照常显示；未评分、未写评语或没有标签的字段留空，不添加占位文案。`subjects/`、`characters/`、`persons/` 独立资料不进入收藏列表；不抓取 Bangumi，不生成 SQL／SQLite，不修改源 JSON。
 
 `make build` 与 `make smoke` 使用相同加载器，生成包含全部短评正文和本地封面的静态页面。分类、搜索及每页 20 条分页只在浏览器内运行，关闭 JavaScript 仍可阅读全部短评。日期使用收藏网页日期，保留原始短评换行；页眉按同一日期从有评语的记录中选择最近一条。启动时数据无效会报错，运行中的刷新失败会打印错误并保留上次有效内容。`make check` 覆盖重新启动时读取修改、增删记录、清空评分或评语后保留条目、从空字段补写评价、排除独立资料、出错后保留有效快照；输出检查核对全部收藏、短评正文、缺失字段留空、排序、封面资源和页眉链接。

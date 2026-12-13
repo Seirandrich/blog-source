@@ -9,7 +9,7 @@
   },
   "scripts": {
     "dev": "BLOG_PREVIEW_SYNC=1 astro sync --force && astro dev --host 127.0.0.1",
-    "check": "node tools/check-content.mjs && node --test tools/test-calendar.mjs tools/test-bangumi-references.mjs tools/test-bangumi-reviews.mjs tools/test-publish-drafts.mjs && astro check",
+    "check": "node tools/check-content.mjs && node --test tools/test-calendar.mjs tools/test-bangumi-references.mjs tools/test-bangumi-reviews.mjs tools/test-publish-drafts.mjs tools/test-post-pagination.mjs && astro check",
     "build": "npm run check && astro build",
     "preview": "astro preview --host 127.0.0.1",
     "drafts:publish": "node tools/publish-drafts.mjs",

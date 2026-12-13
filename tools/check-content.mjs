@@ -34,7 +34,7 @@ for (const file of files.filter(file => (file.startsWith('content/') || file.sta
   const { data, body } = parsed;
   if (file.startsWith('content/posts/') || file.startsWith('tools/fixtures/posts/')) {
     posts.push({ slug: data.slug, draft: data.draft === true, unlisted: data.unlisted === true,
-      fixture: file.startsWith('tools/fixtures/posts/') });
+      pinned: data.pinned === true, timestamp: Date.parse(data.date), fixture: file.startsWith('tools/fixtures/posts/') });
   }
   const offset = raw.slice(0, raw.length - body.length).split('\n').length - 1;
   if (!/^[A-Za-z0-9][A-Za-z0-9_-]*$/.test(data.slug ?? '')) errors.push(`${file}: 缺少或无效 slug。`);

@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import PostSummary from './PostSummary.astro';
+import type { homePostPages } from '../lib/posts';
+import { postPageUrl } from '../lib/post-pagination.mjs';
+
+interface Props { page: Awaited<ReturnType<typeof homePostPages>>[number] }
+const { posts, currentPage, totalPages, totalPosts, previous, next } = Astro.props.page;
+const pageNumbers = Array.from({ length: totalPages }, (_, index) => index + 1);
+---
+<Base title={currentPage > 1 ? `文章 · 第 ${currentPage} 页` : undefined} wide>
+  <div class="list-heading"><span>{totalPosts} 篇{totalPages > 1 && ` · 第 ${currentPage} / ${totalPages} 页`}</span></div>
+  {posts.length === 0 && <p class="empty">文章整理中。</p>}
+  {posts.map((entry, index) => <PostSummary entry={entry} featured={index === 0} />)}
+  {totalPages > 1 && <nav class="post-pagination" aria-label="文章分页">
+    {previous ? <a href={previous} rel="prev">上一页</a> : <span aria-disabled="true">上一页</span>}
+    {pageNumbers.map(page => page === currentPage
+      ? <span aria-current="page" aria-label={`第 ${page} 页`}>{page}</span>
+      : <a href={postPageUrl(page)} aria-label={`第 ${page} 页`}>{page}</a>)}
+    {next ? <a href={next} rel="next">下一页</a> : <span aria-disabled="true">下一页</span>}
+  </nav>}
+</Base>
+
+<style>
+  .post-pagination { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.5rem; margin-top: 2rem; font-size: 0.85rem; }
+  .post-pagination a, .post-pagination span { display: inline-flex; align-items: center; justify-content: center; min-width: 2.75rem; min-height: 2.75rem; padding: 0.35rem 0.75rem; border: 1px solid var(--line); color: var(--muted); text-decoration: none; white-space: nowrap; }
+  .post-pagination a:hover { color: var(--ivory); background: var(--surface); }
+  .post-pagination [aria-current='page'] { color: var(--ivory); background: var(--surface); border-color: var(--accent); }
+  .post-pagination [aria-disabled='true'] { opacity: 0.4; }
+</style>

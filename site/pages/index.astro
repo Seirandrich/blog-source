@@ -1,13 +1,7 @@
 ---
-import Base from '../layouts/Base.astro';
-import PostSummary from '../components/PostSummary.astro';
-import { visiblePosts } from '../lib/posts';
+import PostListPage from '../components/PostListPage.astro';
+import { homePostPages } from '../lib/posts';
 
-const posts = (await visiblePosts()).filter((entry) => !entry.data.unlisted)
-  .sort((a, b) => Number(b.data.pinned) - Number(a.data.pinned));
+const [page] = await homePostPages();
 ---
-<Base wide>
-  <div class="list-heading"><span>{posts.length} 篇</span></div>
-  {posts.length === 0 && <p class="empty">文章整理中。</p>}
-  {posts.map((entry, index) => <PostSummary entry={entry} featured={index === 0} />)}
-</Base>
+<PostListPage page={page} />

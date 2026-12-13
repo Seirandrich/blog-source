@@ -43,7 +43,7 @@ const navigation = [
         <span class="site-name" aria-hidden="true">DuckNest</span>
       </a>
       <nav class="site-nav" aria-label="主导航">
-        {navigation.map(item => <a href={item.href} aria-current={Astro.url.pathname === item.href ? 'page' : undefined}>
+        {navigation.map(item => <a href={item.href} aria-current={Astro.url.pathname === item.href || (item.href === '/' && /^\/page\/\d+\/$/.test(Astro.url.pathname)) ? 'page' : undefined}>
           <span>{item.label}</span><span class:list={['nav-caption', { 'nav-caption-calendar': item.href === '/links/' }]} aria-hidden="true">{item.caption}</span>
         </a>)}
       </nav>

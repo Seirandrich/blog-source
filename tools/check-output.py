@@ -17,6 +17,10 @@ class Assets(HTMLParser):
         self.summary_count = 0
         self.summary_slugs = []
         self.excerpt_count = 0
+        self.pagination_count = 0
+        self.pagination_links = []
+        self.pagination_current = []
+        self._pagination = False
         self.ids = set()
         self.review_ids = []
         self.review_comments = {}
@@ -44,6 +48,14 @@ class Assets(HTMLParser):
             self.latest_review = data.get("href")
         if tag == "p" and "post-excerpt" in classes:
             self.excerpt_count += 1
+        if tag == "nav" and "post-pagination" in classes:
+            self.pagination_count += 1
+            self._pagination = True
+        if self._pagination:
+            if tag == "a":
+                self.pagination_links.append(data)
+            if data.get("aria-current") == "page":
+                self.pagination_current.append(data.get("aria-label"))
         if tag in ("img", "script", "source") and data.get("src"):
             self.urls.append(data["src"])
         if tag in ("link", "a") and data.get("href"):
@@ -65,6 +77,8 @@ class Assets(HTMLParser):
             self._comment = None
         if tag == "article":
             self._review_id = None
+        if tag == "nav":
+            self._pagination = False
 
 
 def main():
@@ -83,6 +97,7 @@ def main():
             raise SystemExit(f"发布图片超过 3 MB：{file.relative_to(root)} ({file.stat().st_size} 字节)")
     samples = {}
     home_parser = None
+    listing_pages = {}
     review_parser = None
     archive_parser = None
     archive_ids = set()
@@ -93,6 +108,8 @@ def main():
         relative = page.relative_to(root).as_posix()
         if relative == "index.html":
             home_parser = parser
+        if relative == "index.html" or re.fullmatch(r"page/[^/]+/index.html", relative):
+            listing_pages[relative] = parser
         if relative == "archives/index.html":
             archive_ids = parser.ids
             archive_parser = parser
@@ -118,12 +135,11 @@ def main():
         if fragment not in archive_ids:
             raise SystemExit(f"归档链接缺少目标分组：{relative} -> /archives/#{fragment}")
     if args.sample:
-        home = samples.get("index.html", [])
         detail = samples.get("post/local-preview/index.html", [])
-        if home or len(detail) != 1 or not detail[0].startswith("/"):
+        if any(parser.sample_images for parser in listing_pages.values()) or len(detail) != 1 or not detail[0].startswith("/"):
             raise SystemExit("草稿详情图片未生成，或正文图片泄漏到首页摘要。")
-        if '/post/local-preview/' not in (root / 'index.html').read_text():
-            raise SystemExit("预览首页未列出草稿样例。")
+        if not any('/post/local-preview/' in parser.urls for parser in listing_pages.values()):
+            raise SystemExit("预览文章列表未列出草稿样例。")
         math_page = (root / "post/local-preview/index.html").read_text()
         if "<math" not in math_page or "katex-display" not in math_page:
             raise SystemExit("测试样例的行内/独立公式未渲染。")
@@ -142,8 +158,8 @@ def main():
         raise SystemExit("正式构建包含了测试草稿。")
     if not args.sample and "post/bangumi-catalog-smoke/index.html" in samples:
         raise SystemExit("正式构建包含了目录测试样例。")
-    if home_parser is None or home_parser.excerpt_count != int(home_parser.summary_count > 0):
-        raise SystemExit("首页必须只为首篇文章显示摘要。")
+    if home_parser is None:
+        raise SystemExit("缺少首页。")
     records = [json.loads(file.read_text(encoding="utf-8")) for file in Path("data/bangumi").glob("*.json") if file.stem.isdecimal()]
     entries = sorted(records,
                      key=lambda record: (record["collection"]["date"], record["subject_id"]), reverse=True)
@@ -181,14 +197,38 @@ def main():
     actual_pages = {file for file in files if file.startswith("post/") and file.endswith("/index.html")}
     if actual_pages != expected_pages:
         raise SystemExit(f"文章页面与 Markdown 不一致：缺失 {sorted(expected_pages - actual_pages)}；多余 {sorted(actual_pages - expected_pages)}")
-    listed = {post["slug"] for post in posts if not post["unlisted"]}
-    if set(home_parser.summary_slugs) != listed or len(home_parser.summary_slugs) != len(listed):
-        raise SystemExit("首页列表与 Markdown 的 draft／unlisted 设置不一致。")
+    listed_posts = sorted((post for post in posts if not post["unlisted"]),
+                          key=lambda post: (not post["pinned"], -post["timestamp"], post["slug"]))
+    listed_slugs = [post["slug"] for post in listed_posts]
+    page_count = max(1, (len(listed_slugs) + 19) // 20)
+    page_urls = ["/" if number == 1 else f"/page/{number}/" for number in range(1, page_count + 1)]
+    listing_files = [url.lstrip("/") + "index.html" for url in page_urls]
+    if set(listing_pages) != set(listing_files):
+        raise SystemExit("首页分页数量或网址不正确，存在缺页或多余页面。")
+    for index, file in enumerate(listing_files):
+        parser = listing_pages[file]
+        expected_slugs = listed_slugs[index * 20:(index + 1) * 20]
+        if parser.summary_slugs != expected_slugs:
+            raise SystemExit(f"{file}：文章分页、置顶／日期排序或 draft／unlisted 过滤与 Markdown 不一致。")
+        if parser.excerpt_count != int(bool(expected_slugs)):
+            raise SystemExit(f"{file}：每页必须只为首篇文章显示摘要。")
+        if parser.pagination_count != int(page_count > 1):
+            raise SystemExit(f"{file}：多页时应显示分页导航，单页时应隐藏。")
+        if page_count > 1:
+            if parser.pagination_current != [f"第 {index + 1} 页"]:
+                raise SystemExit(f"{file}：当前页码标记不正确。")
+            if {link.get("href") for link in parser.pagination_links} != set(page_urls) - {page_urls[index]}:
+                raise SystemExit(f"{file}：分页链接缺失或包含无效页码。")
+            previous = [link.get("href") for link in parser.pagination_links if link.get("rel") == "prev"]
+            following = [link.get("href") for link in parser.pagination_links if link.get("rel") == "next"]
+            if previous != ([page_urls[index - 1]] if index > 0 else []) or following != ([page_urls[index + 1]] if index + 1 < page_count else []):
+                raise SystemExit(f"{file}：上一页／下一页指向不正确。")
+    listed = set(listed_slugs)
     archived = {match[1] for url in archive_parser.urls
                 if (match := re.fullmatch(r"/post/([^/]+)/", url))} if archive_parser else set()
     if archive_parser is None or archived != listed:
         raise SystemExit("归档列表与 Markdown 的 draft／unlisted 设置不一致。")
-    print(f"Markdown 的 {len(posts)} 个文章网址、{len(listed)} 篇列表文章与草稿／隐藏规则：通过")
+    print(f"Markdown 的 {len(posts)} 个文章网址、{len(listed)} 篇列表文章、首页 {page_count} 页（每页最多 20 篇）、排序与草稿／隐藏规则：通过")
     largest = max((p.stat().st_size for p in images), default=0)
     print(f"静态构建检查通过：{len(pages)} 个 HTML 页面，资源均存在；{len(images)} 张图片，最大 {largest / 1_000_000:.2f} MB。")
 
