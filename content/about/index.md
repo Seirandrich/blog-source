@@ -45,3 +45,7 @@ source:
 [**Strava**](https://www.strava.com/athletes/seiran)
 
 [**Last.FM**](https://www.last.fm/user/mikhailgromov)
+
+## SOY YO
+
+![canard](canard.jpg)

@@ -37,11 +37,36 @@ jobs:
       - name: Test deployment without network access
         run: make deploy-test
 
+      - name: Restore Astro image cache
+        id: image-cache
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        continue-on-error: true
+        with:
+          path: .cache/astro/assets
+          key: astro-images-v1-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('package-lock.json', '.node-version', 'astro.config.mjs') }}-${{ github.sha }}
+          restore-keys: |
+            astro-images-v1-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('package-lock.json', '.node-version', 'astro.config.mjs') }}-
+
+      - name: Share image cache between draft and published builds
+        run: |
+          mkdir -p .cache/astro/assets .cache/astro-preview
+          # Share only transformed images; keep the content stores separate.
+          ln -s ../astro/assets .cache/astro-preview/assets
+
       - name: Build and check draft examples
         run: make smoke
 
       - name: Build and check published site
         run: make build
+
+      # Save after successful builds so a later deployment failure does not lose it.
+      - name: Save Astro image cache
+        if: github.event_name != 'pull_request' && steps.image-cache.outputs.cache-hit != 'true' && steps.image-cache.outputs.cache-primary-key != ''
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        continue-on-error: true
+        with:
+          path: .cache/astro/assets
+          key: ${{ steps.image-cache.outputs.cache-primary-key }}
 
       - name: Publish to Seirandrich.github.io
         if: github.repository == 'Seirandrich/blog-source' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'

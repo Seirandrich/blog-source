@@ -4,6 +4,8 @@
 
 本仓库保存还原博客前端所需的完整源码与素材。克隆已提交版本后，依次运行 `make setup`、`make deps`、`make build` 即可重建 `dist/`；正常构建不需要旧 Gridea 工作目录或已发布的网站。项目规则见 [AGENTS.md](AGENTS.md)，换电脑的完整步骤、平台范围及验收标准见 [前端重建与交付规范](docs/rebuild.md)。
 
+GitHub Actions 会保存图片转换缓存，后续构建复用已有结果；同一次任务中的草稿测试与正式构建共用图片缓存，内容缓存各自独立。缓存命中时日志显示 `reused cache entry`；新增或修改的图片、尺寸／质量等转换参数变化时重新生成对应副本。首次运行、缓存被清理或工具／配置版本变化时会重新处理图片，始终保留源码原图。缓存策略见 [发布说明](docs/deploy.md#图片缓存)。
+
 ## 本地环境：无需 Homebrew
 
 支持 macOS 13.5 及以上的 Intel 和 Apple Silicon。安装官方预编译的 Node.js，以及 Astral 发布的 uv；由固定版本的 uv 安装独立 Python。全部安装到当前项目目录，无需 sudo，不修改系统 Python 或 shell 配置。

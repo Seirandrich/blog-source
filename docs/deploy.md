@@ -77,8 +77,9 @@ git push origin main
 编辑源码并用 `make preview` 查看效果，准备发布时提交并推送到 `main`。工作流自动完成：
 
 1. 在 `macos-15` 上执行 `make setup`、`make deps`。
-2. 执行 `make bangumi-check`、`make deploy-test`、`make smoke`、`make build`。构建内部包括内容、类型、图片与资源检查。
-3. 只在主仓库的 `main` 推送或手动运行时使用发布密钥，更新 `gh-pages`。Pull Request 只检查构建。
+2. 执行 `make bangumi-check`、`make deploy-test`，恢复图片缓存并供草稿与正式构建共用。
+3. 执行 `make smoke`、`make build`，完成内容、类型、图片与资源检查，再保存新增的图片缓存。Pull Request 只读取缓存并检查构建。
+4. 只在主仓库的 `main` 推送或手动运行时使用发布密钥，更新 `gh-pages`。
 
 手动重试时，在源码仓库 Actions 中选择 **Build and deploy blog → Run workflow → main**。也可使用终端：
 
@@ -87,6 +88,18 @@ gh workflow run deploy.yml --repo Seirandrich/blog-source --ref main
 ```
 
 缺少 `PAGES_DEPLOY_KEY` 会明确报错。配置好后重新运行工作流即可。构建、校验或推送失败时，现有线上版本保留；对 Pages 部署失败应查看发布仓库的日志。
+
+## 图片缓存
+
+工作流使用固定到 v6.1.0 完整提交编号的 `actions/cache/restore` 与 `actions/cache/save`，只缓存 `.cache/astro/assets/` 中的图片转换结果。构建仍读取源码中的原图，缓存不覆盖原图，也不作为下一次有损压缩的输入。
+
+缓存 key 包含策略版本 `astro-images-v1`、运行系统、处理器、`.node-version`／`package-lock.json`／`astro.config.mjs` 的摘要，以及源码提交编号。相同提交可精确命中；新提交通过 `restore-keys` 恢复相同环境最近的缓存，再把新增结果保存到新提交对应的 key。依赖或 Astro 配置变化时使用新缓存，不跨版本恢复。修改图片缓存机制时可递增策略版本，强制从空缓存开始。
+
+Actions 在构建前把 `.cache/astro-preview/assets` 建为指向 `../astro/assets` 的符号链接，因此 `make smoke` 生成的图片能直接供随后的 `make build` 复用；两个模式的内容快照和输出仍分开。缓存归档只包含目标图片目录，不包含符号链接、内容快照、`dist/`、运行环境或依赖。这个准备步骤只在 Actions 的新工作区执行，本地无需改动现有缓存目录。
+
+Astro 依据源图片内容和尺寸、格式、质量等转换参数生成缓存文件名。新增／修改图片或转换参数会重新生成相应副本，未受影响的图片复用；仅修改文章文字仍会重新生成网页，但无需重新转换已有图片。日志中的 `reused cache entry` 表示已复用图片结果。
+
+两个构建成功后、实际发布前保存缓存，所以后续发布失败仍能在重试时复用。精确命中时不重复上传；Pull Request 只恢复缓存，不上传。缓存步骤允许失败：首次运行、缓存被回收／删除或服务不可用时，仍从源码完整构建，图片处理时间会增加。缓存只用于加速，不影响无缓存重建的验收标准。
 
 ## 发布与回退约定
 
@@ -98,6 +111,6 @@ gh workflow run deploy.yml --repo Seirandrich/blog-source --ref main
 - `make deploy-test` 仅使用临时本地 Git 仓库，验证首次发布、历史保留、旧资源删除、无变化、旧任务、并发和失败保护；测试结束后清理。
 - `bash tools/env.sh run python -B tools/deploy.py --check` 只离线检查 `dist/`；直接发布的命令行入口限定为本项目的主分支 Actions。
 
-工作流固定 `macos-15` 平台标签；托管系统镜像由 GitHub 更新。Node.js、uv、Python、npm 包版本由现有文件锁定，`actions/checkout` 固定到 v7.0.1 的完整提交编号。Python 发布工具只使用标准库，没有新增 npm 依赖。
+工作流固定 `macos-15` 平台标签；托管系统镜像由 GitHub 更新。Node.js、uv、Python、npm 包版本由现有文件锁定，`actions/checkout` 固定到 v7.0.1、`actions/cache/restore` 与 `actions/cache/save` 固定到 v6.1.0 的完整提交编号。Python 发布工具只使用标准库，没有新增 npm 依赖。
 
 参考：[GitHub Pages 发布来源](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)、[Deploy Key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys)、[GitHub SSH 主机公钥](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/githubs-ssh-key-fingerprints)。
