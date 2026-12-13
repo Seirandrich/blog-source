@@ -32,7 +32,7 @@ const url = entry.collection === 'about' ? '/about/' : `/post/${entry.data.slug}
       <ul>{toc.map((item) => <li class={`depth-${item.depth}`}><a href={`${permalink ? url : ''}#${item.slug}`}>{item.text}</a></li>)}</ul>
     </details>
   </nav>}
-  <div class:list={['prose', { 'has-post-title': entry.collection === 'posts' && heading?.text === title }]}><Content /></div>
+  <div class:list={['prose', { 'has-post-title': entry.collection === 'posts' && heading?.text === title }]}><Content /><slot /></div>
   {entry.data.tags.length > 0 && <ul class="tags" aria-label="文章标签">
     {entry.data.tags.map(tag => <li><a href={tagArchiveUrl(tag)}>{tag}</a></li>)}
   </ul>}

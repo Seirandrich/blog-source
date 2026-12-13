@@ -1,0 +1,32 @@
+---
+import { getCollection } from 'astro:content';
+import { Image } from 'astro:assets';
+import { pillarsText, writingStats } from '../lib/writing-stats.mjs';
+import { readBangumiItem } from '../lib/bangumi-references.mjs';
+
+const [posts, reviews] = await Promise.all([getCollection('posts'), getCollection('bangumiReviews')]);
+const count = writingStats(posts, reviews);
+const number = new Intl.NumberFormat('zh-CN');
+const equivalents = (count.total / pillarsText.words).toFixed(2);
+const pillars = readBangumiItem(pillarsText.subjectId);
+const cover = reviews.find(entry => entry.data.subjectId === pillarsText.subjectId)?.data.cover;
+---
+<section class="writing-stats" aria-label="写作字数统计" data-writing-total={count.total}>
+  <p class="writing-total">
+    他已经写了 <strong title={`已发布文章正文与 Bangumi 短评：${number.format(count.chinese)} 个汉字、${number.format(count.english)} 个英文词。`}>{number.format(count.total)}</strong> 字（词），这相当于约 <a href={pillarsText.source} target="_blank" rel="noopener noreferrer" title="按一代约 70 万英文词作趣味比较；开发者在 2015 年 2 月表示待翻译文本已超过 70 万词。中文按字、英文按词，不作翻译长度换算。">{equivalents} 部</a>《Pillars of Eternity》的文本量。
+  </p>
+  <aside class="bangumi-card" data-bangumi-id={pillarsText.subjectId} data-bangumi-type="subject">
+    {cover && <p><Image src={cover} alt={pillars.title} width={96} format="webp" quality={85} loading="lazy" /></p>}
+    <p><strong><a href={pillars.url}>{pillars.title}</a></strong></p>
+    <p>{pillars.type}</p>
+    {pillars.info && <p>{pillars.info}</p>}
+  </aside>
+</section>
+
+<style>
+  .writing-stats { margin-top: 2.5rem; }
+  .writing-total { margin: 0; }
+  .writing-total strong, .writing-total a { font-variant-numeric: tabular-nums; }
+  .writing-total a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 0.2em; }
+  .writing-total a:hover { color: var(--link); }
+</style>

@@ -21,7 +21,7 @@ const tags = [...countReviewTags(reviews)].map(([tag, count]) => ({ tag, count }
         <div class="review-tag-options" role="group" aria-label="收藏标签筛选，同时匹配所选标签">
           {tags.map(({ tag, count }) => <label class="review-tag-option" data-review-tag={tag}><input type="checkbox" value={tag} /><span class="review-tag-name">{tag}</span><span class="review-tag-count">{count}</span></label>)}
         </div>
-        <p class="review-tag-empty" hidden>没有找到这个标签。</p>
+        <p class="review-tag-empty" hidden>没有符合条件的标签。</p>
       </details>
     </aside>
     <div class="review-main">
@@ -99,27 +99,26 @@ const tags = [...countReviewTags(reviews)].map(([tag, count]) => ({ tag, count }
 
   function findTags() {
     const query = normalizeReviewSearch(tagSearch.value.trim());
-    for (const { option, tag } of tags) {
-      option.hidden = !currentTags.has(tag) && !normalizeReviewSearch(tag).includes(query);
+    for (const { option, tag, input } of tags) {
+      option.hidden = input.disabled || (!currentTags.has(tag) && !normalizeReviewSearch(tag).includes(query));
     }
     tagEmpty.hidden = tags.some(({ option }) => !option.hidden);
   }
 
   function render() {
-    const matching = filterReviewItems(items, { type: currentType, query: search.value });
-    const counts = countReviewTags(matching);
-    const filtered = filterReviewItems(matching, { tags: [...currentTags] });
+    const filtered = filteredItems();
+    const counts = countReviewTags(filtered);
     const pages = Math.max(1, Math.ceil(filtered.length / pageSize));
     page = Math.min(Math.max(1, page), pages);
     const shown = new Set(filtered.slice((page - 1) * pageSize, page * pageSize));
     items.forEach(item => { item.element.hidden = !shown.has(item); });
     types.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.reviewType === currentType)));
     tagAll.setAttribute('aria-pressed', String(currentTags.size === 0));
-    tagAllCount.textContent = String(matching.length);
+    tagAllCount.textContent = String(filtered.length);
     for (const { input, tag, count } of tags) {
       const total = counts.get(tag) ?? 0;
       input.checked = currentTags.has(tag);
-      input.disabled = total === 0 && !currentTags.has(tag);
+      input.disabled = total === 0;
       count.textContent = String(total);
     }
     tagCurrent.textContent = currentTags.size ? `已选 ${currentTags.size} 个标签` : '全部标签';

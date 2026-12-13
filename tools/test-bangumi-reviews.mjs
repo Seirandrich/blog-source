@@ -153,6 +153,10 @@ test('multiple exact tags, category and normalized text filters intersect withou
   assert.deepEqual(filterReviewItems(entries), entries);
   const counts = countReviewTags(filterReviewItems(entries, { type: 'game', query: 'Final' }));
   assert.deepEqual([...counts], [['ARPG', 1], ['RPG', 1], ['剧情, "科幻"', 1]]);
+  assert.deepEqual([...countReviewTags(filterReviewItems(entries, { tags: ['RPG'] }))], [['RPG', 2], ['剧情, "科幻"', 1]]);
+  assert.deepEqual([...countReviewTags(filterReviewItems(entries, { tags: ['RPG', '剧情, "科幻"'] }))], [['RPG', 1], ['剧情, "科幻"', 1]]);
+  assert.deepEqual([...countReviewTags(filterReviewItems(entries, { type: 'book', tags: ['RPG', '剧情, "科幻"'] }))], []);
+  assert.deepEqual([...countReviewTags(filterReviewItems(entries, { tags: [] }))], [['ARPG', 1], ['RPG', 2], ['剧情, "科幻"', 1]]);
 });
 
 test('JSON tag edits, added collections and removed collections refresh the derived tag counts', { timeout: 5000 }, async t => {

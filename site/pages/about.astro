@@ -2,10 +2,11 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Article from '../components/Article.astro';
+import WritingStats from '../components/WritingStats.astro';
 
 const [entry] = await getCollection('about');
 if (!entry) throw new Error('缺少 content/about/index.md');
 ---
 <Base title="关于我">
-  <Article entry={entry} />
+  <Article entry={entry}><WritingStats /></Article>
 </Base>
