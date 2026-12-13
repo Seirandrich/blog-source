@@ -13,7 +13,7 @@ help:
 	@printf '%s\n' 'npm run catalog:annual  只补齐选定的 2022—2025 年度目录；一次输入 Token'
 	@printf '%s\n' 'npm run drafts:publish  将全部文稿的 draft: true 改为 false；加 -- --dry-run 只列出清单'
 	@printf '%s\n' 'npm run catalog:sync -- 66789  同步单篇目录；缺少人物时提示并保存草稿，不覆盖已有文章' 'npm run bangumi:entity -- character:100656  下载角色／人物 JSON 和缩略图，再手动写入 Markdown'
-	@printf '%s\n' 'make clean   清理构建产物及缓存，保留源码、工具和已安装依赖（先停止预览）'
+	@printf '%s\n' 'make clean   一键清理临时文件和缓存，保留源码、依赖及运行中的预览' 'make clean DRY_RUN=1  只列出清理清单，不删除文件'
 	@printf '%s\n' 'make setup   下载并安装项目内的 Node.js、uv、Python' 'make doctor  检查版本和运行能力（不联网）' 'make shell   进入项目终端；exit 退出' 'make deps    安装网站依赖；首次生成锁文件，之后按锁文件安装' 'make preview 启动本地开发预览' 'make check   检查内容、图片上限、Astro 和 TypeScript' 'make build   检查并构建静态网站到 dist/' 'make serve   预览已经构建好的 dist/' 'make smoke   构建草稿样例并检查 Markdown 和图片' 'make audit   获取 npm 审计明细，不修改依赖' 'make image INPUT=原图 OUTPUT=输出路径  压缩到 3 MB 以内（输出不带扩展名）'
 
 setup:
@@ -47,6 +47,7 @@ serve:
 	@BLOG_PREVIEW_DRAFTS=0 bash tools/env.sh run npm run preview
 
 smoke:
+	@bash tools/env.sh run python -B tools/test-clean.py
 	@bash tools/env.sh run node tools/check-svg.mjs
 	@bash tools/env.sh run node tools/test-content.mjs
 	@bash tools/env.sh run node --test tools/test-image-batch.mjs
@@ -60,7 +61,7 @@ image:
 	@bash tools/env.sh run node tools/compress-image.mjs "$(INPUT)" "$(OUTPUT)"
 
 clean:
-	@bash tools/env.sh run python tools/clean.py
+	@bash tools/env.sh run python -B tools/clean.py $(if $(filter 1,$(DRY_RUN)),--dry-run)
 
 bangumi-check:
 	@bash tools/env.sh run python -B tools/bangumi.py check

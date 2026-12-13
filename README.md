@@ -75,7 +75,8 @@ make preview
 | `make audit` | 保存带时间和锁文件摘要的审计报告；有漏洞或查询失败时返回非零状态 |
 | `make image` | 递归扫描 `content/posts/`，将超过 3 MB 的图片压缩后原位替换，保留文件名和格式 |
 | `make image INPUT="原图路径" OUTPUT="输出路径（不带扩展名）"` | 创建不超过 3 MB 的图片副本，保留原图，不覆盖已有输出 |
-| `make clean` | 停止预览后清除构建产物及缓存，保留源码、Git、运行环境和已安装依赖 |
+| `make clean` | 一键清理临时文件和缓存；自动保留运行中的预览所需文件，以及源码、Git、运行环境和依赖 |
+| `make clean DRY_RUN=1` | 只列出清理清单，不删除文件 |
 
 `package.json` 固定直接依赖版本，首次安装生成的 `package-lock.json` 也应提交 Git。普通构建和检查不拉取 Bangumi 数据。
 
@@ -346,7 +347,29 @@ make image INPUT="/path/to/photo.png" OUTPUT="content/posts/my-post/photo"
 
 换电脑后重新执行 `make setup`。虚拟环境包含本机路径，不应通过 Qsync 或其他同步服务在多台机器之间复用；每台机器独立克隆 Git 仓库更合适。移动工作目录后也应重新创建本地环境。
 
-需要清空临时产物时，先在预览终端按 Ctrl-C，再运行 `make clean`。它删除 `.work/`、`.cache/`、`.astro/`、`dist/` 及 Vite 缓存，不删除 `.tools/`、`.venv/` 或 `node_modules/` 中的已安装依赖。之后可直接 `make preview`，或运行 `make build` 重新得到发布目录。
+### 一键清理本地缓存
+
+在项目根目录运行：
+
+```sh
+make clean
+```
+
+想先查看将删除哪些文件，可运行 `make clean DRY_RUN=1`。命令只处理本项目内的临时文件，不联网，也不提交、推送或发布。
+
+| 范围 | 清理行为 |
+| --- | --- |
+| `.work/` | 删除旧测试网页、迁移下载副本、同步候选、下载断点和验证日志；同步或候选合并应先完成 |
+| `dist/` | 删除可重新构建的静态网站；正在运行 `make serve` 时保留 |
+| `.cache/`、`.astro/`、Vite 缓存 | 删除闲置缓存；检测到运行中或状态无法确认的预览时，保留 Astro / Vite 缓存和预览记录 |
+| 系统与 Python 临时文件 | 清理项目根目录和源码目录内的 `.DS_Store`、`__pycache__/`、`.pyc`、`.pyo`，包括 `schemas/` |
+| `library-read-*` | 只删除项目根目录下的空临时目录，有内容的目录保留 |
+
+源码、文章、素材、收藏 JSON、迁移记录、文档、测试样例、Git、凭证、`.tools/`、`.venv/` 和已安装的 `node_modules/` 均保留。清理不会跟随目录符号链接去删除其目标中的文件。
+
+运行中的 `make preview` 可以继续使用；静态预览还会保留 `dist/` 与 `.work/preview-dist/`。要进一步清掉这些被保留的产物，在预览终端按 Ctrl-C 后再执行一次 `make clean`。清理时不要同时运行构建、依赖安装或数据同步。之后可直接 `make preview`，或运行 `make build` 重新得到发布目录。
+
+### Bangumi 本地数据
 
 Bangumi 手动抓取入口为 `make bangumi-sync`；在终端无回显输入个人 Token，普通构建不需要认证。
 

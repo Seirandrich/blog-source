@@ -38,10 +38,10 @@ source:
 
 **Battle.net** 晴嵐#51423
 
-**Bangumi** [TAPHERE](https://bangumi.tv/user/seiran)
+[**Bangumi**](https://bangumi.tv/user/seiran)
 
-**Bilibili** [TAPHERE](https://space.bilibili.com/8426426)
+[**Bilibili**](https://space.bilibili.com/8426426)
 
-**Strava** [TAPHERE](https://www.strava.com/athletes/seiran)
+[**Strava**](https://www.strava.com/athletes/seiran)
 
-**Last.FM** [TAPHERE](https://www.last.fm/user/mikhailgromov)
+[**Last.FM**](https://www.last.fm/user/mikhailgromov)

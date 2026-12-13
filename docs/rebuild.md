@@ -58,7 +58,9 @@ Markdown 的 `[[bangumi:ID]]` 由 `site/lib/bangumi-references.mjs` 在编译时
 
 以下目录是可重建的运行时、依赖或产物，不提交到源码仓库：`.tools/`、`.venv/`、`.cache/`、`node_modules/`、`.astro/`、`.work/`、`dist/`。凭证使用本地环境变量或发布平台的 Secrets，不写入公开仓库。
 
-清理工作区使用 `make clean`，先停止预览。清理只移除构建产物与缓存，保留已安装的运行环境和依赖。文档、迁移证据、测试样例和归档原图虽不发布，也是需要保存在 Git 中的项目文件。
+清理工作区使用 `make clean`；`make clean DRY_RUN=1` 只列出清单。命令移除构建产物、迁移临时副本、同步候选、日志、闲置缓存、系统／Python 临时文件和根目录空的 `library-read-*` 目录，保留已安装的运行环境和依赖。同步与候选合并应先完成，清理时不要同时运行构建、安装或同步。
+
+`tools/clean.py` 根据 Astro 的预览记录与进程状态保留运行中预览的缓存；无法确认状态时也保留。静态预览同时保留 `dist/` 和 `.work/preview-dist/`，停止预览后再次运行可清理剩余产物。清理不跟随目录符号链接；离线删除边界、预览保护和只列清单的验证由 `tools/test-clean.py` 覆盖，并纳入 `make smoke`。文档、迁移证据、测试样例和归档原图虽不发布，也是需要保存在 Git 中的项目文件。
 
 ## 在另一台 Mac 重建
 
