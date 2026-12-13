@@ -13,7 +13,7 @@ const cover = reviews.find(entry => entry.data.subjectId === pillarsText.subject
 ---
 <section class="writing-stats" aria-label="写作字数统计" data-writing-total={count.total}>
   <p class="writing-total">
-    他已经写了 <strong title={`已发布文章正文与 Bangumi 短评：${number.format(count.chinese)} 个汉字、${number.format(count.english)} 个英文词。`}>{number.format(count.total)}</strong> 字（词），这相当于约 <a href={pillarsText.source} target="_blank" rel="noopener noreferrer" title="按一代约 70 万英文词作趣味比较；开发者在 2015 年 2 月表示待翻译文本已超过 70 万词。中文按字、英文按词，不作翻译长度换算。">{equivalents} 部</a>《Pillars of Eternity》的文本量。
+    他已经写了 <strong>{number.format(count.total)}</strong> 字（词），这相当于约 <a href={pillarsText.source} target="_blank" rel="noopener noreferrer">{equivalents} 部</a>《Pillars of Eternity》的文本量。
   </p>
   <aside class="bangumi-card" data-bangumi-id={pillarsText.subjectId} data-bangumi-type="subject">
     {cover && <p><Image src={cover} alt={pillars.title} width={96} format="webp" quality={85} loading="lazy" /></p>}
