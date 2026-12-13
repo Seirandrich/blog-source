@@ -28,5 +28,8 @@ cover: ./images/cover.jpeg
 
 ![nadesico5](images/nadesico5.jpg)
 
+## 相关条目
+
 [[bangumi:515]]
+
 [[bangumi:516]]

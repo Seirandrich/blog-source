@@ -67,3 +67,7 @@ RB6s地图主题乐园（theme park）旧址 荔湾公园 现已拆除
 文本量比较少的广州深圳部分的代表物，照片我实在是懒得整理了
 
 ![guangdong01](images/guangdong01.webp)
+
+## 相关条目
+
+[[bangumi:238]]
