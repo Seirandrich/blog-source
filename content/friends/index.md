@@ -12,3 +12,8 @@ slug: links
 
   **[H. Bai](https://hbai.site/)**  
   Lightlike geodesic
+
+- ![MiracBai](./thumbnails/mirac.jpg)
+
+  **[MiracBai](https://miracbai.cn/)**  
+  正在同生活自由搏击的cynic

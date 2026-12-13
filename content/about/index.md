@@ -18,7 +18,7 @@ unlisted: true
 
 海盗党。
 
-正在**MontinyTacticsLAB**尝试制作自己的CRPG/turn-based SRPG（在做了，会有的，游戏在另一个steam仓库里）。
+正在**MontinyTacticsLAB**尝试制作自己的CRPG/turn-based SRPG（在做了，会有的，游戏在另一个gh仓库里）。
 
 
 ## Buscarme
