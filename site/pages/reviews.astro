@@ -1,46 +1,66 @@
 ---
 import Base from '../layouts/Base.astro';
 import { getReviews, reviewTypes } from '../lib/reviews';
+import { countReviewTags } from '../lib/review-filters.mjs';
 import '../styles/reviews.css';
 
 const reviews = await getReviews();
 const types = Object.entries(reviewTypes).map(([type, label]) => ({ type, label, count: reviews.filter(review => review.type === type).length }))
   .filter(item => item.count > 0);
+const tags = [...countReviewTags(reviews)].map(([tag, count]) => ({ tag, count }))
+  .sort((a, b) => b.count - a.count || a.tag.localeCompare(b.tag, 'zh-CN'));
 ---
-<Base title="短评">
+<Base title="短评" wide>
   <h1>短评</h1>
-  <div class="review-controls" hidden>
-    <nav class="review-types" aria-label="收藏分类">
-      <button type="button" data-review-type="all" aria-pressed="true">全部 <span>{reviews.length}</span></button>
-      {types.map(({ type, label, count }) => <button type="button" data-review-type={type} aria-pressed="false">{label} <span>{count}</span></button>)}
-    </nav>
-    <label class="review-search">搜索条目<input type="search" id="review-search" placeholder="作品名、短评或标签" /></label>
-    <p class="review-result" aria-live="polite" aria-atomic="true"></p>
-  </div>
-  <div class="review-list">
-    {reviews.map(review => <article class="review-item" id={`review-${review.subjectId}`} data-review-type={review.type} data-chinese-title={review.chineseTitle}>
-      {review.cover && <a class="review-cover" href={review.url} tabindex="-1" aria-hidden="true">
-        <img src={review.cover.src} width={review.cover.width} height={review.cover.height} alt="" loading="lazy" decoding="async" />
-      </a>}
-      <div class="review-copy">
-        <div class="review-meta"><span>{reviewTypes[review.type]}</span><time datetime={review.date} title="Bangumi 收藏日期">{review.date}</time>{review.rating !== null && <span class="review-rating" aria-label={`我的评分 ${review.rating} 分，满分 10 分`}>{review.rating}<span>/10</span></span>}</div>
-        <h2><a href={review.url}>{review.title}</a></h2>
-        {review.comment.trim() && <p class="review-comment">{review.comment}</p>}
-        {review.tags.length > 0 && <ul class="review-tags" aria-label="收藏标签">{review.tags.map(tag => <li>{tag}</li>)}</ul>}
-        <a class="review-permalink" href={`#review-${review.subjectId}`} aria-label={`${review.title}的收藏条目直达链接`}>直达此条</a>
+  <div class="review-layout">
+    <aside class="review-tag-sidebar" aria-label="按收藏标签筛选" hidden>
+      <details class="review-tag-panel" open>
+        <summary>标签筛选<span class="review-tag-current">全部标签</span></summary>
+        <label class="review-tag-search"><span class="visually-hidden">查找标签</span><input type="search" id="review-tag-search" placeholder="查找标签" /></label>
+        <button type="button" class="review-tag-all" data-review-tag="" aria-pressed="true">全部标签 <span class="review-tag-count">{reviews.length}</span></button>
+        <div class="review-tag-options" role="group" aria-label="收藏标签筛选，同时匹配所选标签">
+          {tags.map(({ tag, count }) => <label class="review-tag-option" data-review-tag={tag}><input type="checkbox" value={tag} /><span class="review-tag-name">{tag}</span><span class="review-tag-count">{count}</span></label>)}
+        </div>
+        <p class="review-tag-empty" hidden>没有找到这个标签。</p>
+      </details>
+    </aside>
+    <div class="review-main">
+      <div class="review-controls" hidden>
+        <nav class="review-types" aria-label="收藏分类">
+          <button type="button" data-review-type="all" aria-pressed="true">全部 <span>{reviews.length}</span></button>
+          {types.map(({ type, label, count }) => <button type="button" data-review-type={type} aria-pressed="false">{label} <span>{count}</span></button>)}
+        </nav>
+        <label class="review-search">搜索条目<input type="search" id="review-search" placeholder="作品名、短评或标签" /></label>
+        <p class="review-result" aria-live="polite" aria-atomic="true"></p>
       </div>
-    </article>)}
+      <div class="review-list">
+        {reviews.map(review => <article class="review-item" id={`review-${review.subjectId}`} data-review-type={review.type} data-chinese-title={review.chineseTitle} data-review-tags={JSON.stringify(review.tags)}>
+          {review.cover && <a class="review-cover" href={review.url} tabindex="-1" aria-hidden="true">
+            <img src={review.cover.src} width={review.cover.width} height={review.cover.height} alt="" loading="lazy" decoding="async" />
+          </a>}
+          <div class="review-copy">
+            <div class="review-meta"><span>{reviewTypes[review.type]}</span><time datetime={review.date} title="Bangumi 收藏日期">{review.date}</time>{review.rating !== null && <span class="review-rating" aria-label={`我的评分 ${review.rating} 分，满分 10 分`}>{review.rating}<span>/10</span></span>}</div>
+            <h2><a href={review.url}>{review.title}</a></h2>
+            {review.comment.trim() && <p class="review-comment">{review.comment}</p>}
+            {review.tags.length > 0 && <ul class="review-tags" aria-label="收藏标签">{review.tags.map(tag => <li>{tag}</li>)}</ul>}
+            <a class="review-permalink" href={`#review-${review.subjectId}`} aria-label={`${review.title}的收藏条目直达链接`}>直达此条</a>
+          </div>
+        </article>)}
+      </div>
+      {reviews.length === 0 && <p class="empty">暂无收藏。</p>}
+      <p class="review-no-results empty" hidden>没有找到符合条件的收藏。</p>
+      <nav class="review-pagination" aria-label="收藏分页" hidden>
+        <button type="button" data-review-page="previous">上一页</button>
+        <span class="review-page-number" aria-live="polite"></span>
+        <button type="button" data-review-page="next">下一页</button>
+      </nav>
+    </div>
   </div>
-  {reviews.length === 0 && <p class="empty">暂无收藏。</p>}
-  <p class="review-no-results empty" hidden>没有找到符合条件的收藏。</p>
-  <nav class="review-pagination" aria-label="收藏分页" hidden>
-    <button type="button" data-review-page="previous">上一页</button>
-    <span class="review-page-number" aria-live="polite"></span>
-    <button type="button" data-review-page="next">下一页</button>
-  </nav>
 </Base>
 
 <script>
+  import { countReviewTags, filterReviewItems, normalizeReviewSearch } from '../lib/review-filters.mjs';
+
   const controls = document.querySelector<HTMLElement>('.review-controls')!;
   const search = document.querySelector<HTMLInputElement>('#review-search')!;
   const result = document.querySelector<HTMLElement>('.review-result')!;
@@ -50,26 +70,60 @@ const types = Object.entries(reviewTypes).map(([type, label]) => ({ type, label,
   const previous = document.querySelector<HTMLButtonElement>('[data-review-page="previous"]')!;
   const next = document.querySelector<HTMLButtonElement>('[data-review-page="next"]')!;
   const types = [...document.querySelectorAll<HTMLButtonElement>('button[data-review-type]')];
+  const layout = document.querySelector<HTMLElement>('.review-layout')!;
+  const tagSidebar = document.querySelector<HTMLElement>('.review-tag-sidebar')!;
+  const tagPanel = document.querySelector<HTMLDetailsElement>('.review-tag-panel')!;
+  const tagSearch = document.querySelector<HTMLInputElement>('#review-tag-search')!;
+  const tagCurrent = document.querySelector<HTMLElement>('.review-tag-current')!;
+  const tagEmpty = document.querySelector<HTMLElement>('.review-tag-empty')!;
+  const tagAll = document.querySelector<HTMLButtonElement>('.review-tag-all')!;
+  const tagAllCount = tagAll.querySelector<HTMLElement>('.review-tag-count')!;
+  const compactTags = window.matchMedia('(max-width: 900px)');
+  const tags = [...document.querySelectorAll<HTMLLabelElement>('.review-tag-option')].map(option => ({
+    option, tag: option.dataset.reviewTag!, input: option.querySelector<HTMLInputElement>('input')!,
+    count: option.querySelector<HTMLElement>('.review-tag-count')!,
+  }));
   const items = [...document.querySelectorAll<HTMLElement>('.review-item')].map(element => ({
-    element, type: element.dataset.reviewType,
-    text: `${element.dataset.chineseTitle} ${element.textContent}`.normalize('NFKC').toLocaleLowerCase(),
+    element, type: element.dataset.reviewType!,
+    tags: JSON.parse(element.dataset.reviewTags!) as string[],
+    text: normalizeReviewSearch(`${element.dataset.chineseTitle} ${element.textContent}`),
   }));
   const pageSize = 20;
   let currentType = 'all';
+  let currentTags = new Set<string>();
   let page = 1;
 
   function filteredItems() {
-    const query = search.value.trim().normalize('NFKC').toLocaleLowerCase();
-    return items.filter(item => (currentType === 'all' || currentType === item.type) && item.text.includes(query));
+    return filterReviewItems(items, { type: currentType, query: search.value, tags: [...currentTags] });
+  }
+
+  function findTags() {
+    const query = normalizeReviewSearch(tagSearch.value.trim());
+    for (const { option, tag } of tags) {
+      option.hidden = !currentTags.has(tag) && !normalizeReviewSearch(tag).includes(query);
+    }
+    tagEmpty.hidden = tags.some(({ option }) => !option.hidden);
   }
 
   function render() {
-    const filtered = filteredItems();
+    const matching = filterReviewItems(items, { type: currentType, query: search.value });
+    const counts = countReviewTags(matching);
+    const filtered = filterReviewItems(matching, { tags: [...currentTags] });
     const pages = Math.max(1, Math.ceil(filtered.length / pageSize));
     page = Math.min(Math.max(1, page), pages);
     const shown = new Set(filtered.slice((page - 1) * pageSize, page * pageSize));
     items.forEach(item => { item.element.hidden = !shown.has(item); });
     types.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.reviewType === currentType)));
+    tagAll.setAttribute('aria-pressed', String(currentTags.size === 0));
+    tagAllCount.textContent = String(matching.length);
+    for (const { input, tag, count } of tags) {
+      const total = counts.get(tag) ?? 0;
+      input.checked = currentTags.has(tag);
+      input.disabled = total === 0 && !currentTags.has(tag);
+      count.textContent = String(total);
+    }
+    tagCurrent.textContent = currentTags.size ? `已选 ${currentTags.size} 个标签` : '全部标签';
+    findTags();
     result.textContent = `共 ${filtered.length} 条收藏${filtered.length ? ` · 第 ${(page - 1) * pageSize + 1}—${Math.min(page * pageSize, filtered.length)} 条` : ''}`;
     noResults.hidden = filtered.length > 0 || items.length === 0;
     pagination.hidden = pages <= 1;
@@ -84,6 +138,8 @@ const types = Object.entries(reviewTypes).map(([type, label]) => ({ type, label,
       if (value) url.searchParams.set(key, value);
       else url.searchParams.delete(key);
     }
+    url.searchParams.delete('tag');
+    for (const tag of currentTags) url.searchParams.append('tag', tag);
     url.hash = '';
     history.replaceState(null, '', url);
   }
@@ -91,11 +147,12 @@ const types = Object.entries(reviewTypes).map(([type, label]) => ({ type, label,
   function restoreView() {
     const url = new URL(window.location.href);
     currentType = types.some(button => button.dataset.reviewType === url.searchParams.get('type')) ? url.searchParams.get('type')! : 'all';
+    currentTags = new Set(url.searchParams.getAll('tag').filter(value => tags.some(({ tag }) => tag === value)));
     search.value = url.searchParams.get('q') ?? '';
     page = Math.max(1, Number.parseInt(url.searchParams.get('page') ?? '1', 10) || 1);
     const target = items.find(item => `#${item.element.id}` === url.hash);
     if (target) {
-      if (!filteredItems().includes(target)) { currentType = 'all'; search.value = ''; }
+      if (!filteredItems().includes(target)) { currentType = 'all'; currentTags.clear(); search.value = ''; }
       page = Math.floor(filteredItems().indexOf(target) / pageSize) + 1;
     }
     render();
@@ -105,6 +162,15 @@ const types = Object.entries(reviewTypes).map(([type, label]) => ({ type, label,
   types.forEach(button => button.addEventListener('click', () => {
     currentType = button.dataset.reviewType!; page = 1; render(); saveView();
   }));
+  tags.forEach(({ input, tag }) => input.addEventListener('change', () => {
+    if (input.checked) currentTags.add(tag);
+    else currentTags.delete(tag);
+    page = 1; render(); saveView();
+  }));
+  tagAll.addEventListener('click', () => {
+    currentTags.clear(); page = 1; render(); saveView();
+  });
+  tagSearch.addEventListener('input', findTags);
   search.addEventListener('input', () => { page = 1; render(); saveView(); });
   for (const [button, delta] of [[previous, -1], [next, 1]] as const) {
     button.addEventListener('click', () => {
@@ -114,5 +180,8 @@ const types = Object.entries(reviewTypes).map(([type, label]) => ({ type, label,
   window.addEventListener('hashchange', restoreView);
   window.addEventListener('popstate', restoreView);
   controls.hidden = items.length === 0;
+  tagSidebar.hidden = tags.length === 0;
+  layout.classList.toggle('has-tag-filters', !tagSidebar.hidden);
+  tagPanel.open = !compactTags.matches;
   restoreView();
 </script>

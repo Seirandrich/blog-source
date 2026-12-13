@@ -4,6 +4,7 @@ import argparse
 import json
 import re
 import subprocess
+from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
@@ -25,6 +26,10 @@ class Assets(HTMLParser):
         self.review_ids = []
         self.review_comments = {}
         self.review_rating_ids = set()
+        self.review_item_tags = {}
+        self.review_tag_counts = {}
+        self._filter_tag = None
+        self._tag_count = None
         self.latest_review = None
         self._comment = None
         self._review_id = None
@@ -40,6 +45,11 @@ class Assets(HTMLParser):
         if tag == "article" and "review-item" in classes:
             self.review_ids.append(data.get("id"))
             self._review_id = data.get("id")
+            self.review_item_tags[self._review_id] = json.loads(data["data-review-tags"])
+        if tag in ("button", "label") and "data-review-tag" in data:
+            self._filter_tag = data["data-review-tag"]
+        if tag == "span" and "review-tag-count" in classes and self._filter_tag is not None:
+            self._tag_count = []
         if tag == "p" and "review-comment" in classes:
             self._comment = []
         if tag == "span" and "review-rating" in classes:
@@ -70,8 +80,15 @@ class Assets(HTMLParser):
     def handle_data(self, data):
         if self._comment is not None:
             self._comment.append(data)
+        if self._tag_count is not None:
+            self._tag_count.append(data)
 
     def handle_endtag(self, tag):
+        if tag == "span" and self._tag_count is not None:
+            self.review_tag_counts[self._filter_tag] = int("".join(self._tag_count))
+            self._tag_count = None
+        if tag in ("button", "label"):
+            self._filter_tag = None
         if tag == "p" and self._comment is not None:
             self.review_comments[self._review_id] = "".join(self._comment)
             self._comment = None
@@ -172,6 +189,13 @@ def main():
         raise SystemExit("短评正文与本地 JSON 不一致；空评语必须留空，不添加占位文案。")
     if review_parser.review_rating_ids != {f"review-{record['subject_id']}" for record in entries if record["collection"]["rating"] is not None}:
         raise SystemExit("收藏评分显示与本地 JSON 不一致；未评分必须留空，不补成 0 分或占位文案。")
+    if review_parser.review_item_tags != {f"review-{record['subject_id']}": record["collection"]["tags"] for record in entries}:
+        raise SystemExit("短评筛选所用标签必须与本地收藏 JSON 一致。")
+    tag_counts = Counter(tag for record in entries for tag in set(record["collection"]["tags"]) if tag.strip())
+    tag_counts[""] = len(entries)
+    if review_parser.review_tag_counts != dict(tag_counts):
+        raise SystemExit("右侧标签必须覆盖本地全部收藏标签，并按收藏条目去重计数。")
+    print(f"短评标签筛选：{len(tag_counts) - 1} 个标签及逐项数量与本地 JSON 一致。")
     latest_url = f"/reviews/#review-{reviews[0]['subject_id']}" if reviews else None
     if home_parser.latest_review != latest_url:
         raise SystemExit("页眉最近短评未指向最新收藏日期对应的本地短评。")

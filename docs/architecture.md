@@ -76,4 +76,6 @@ Bangumi 目录也直接保存成 `content/posts/bangumi-index-<id>/index.md`，�
 
 构建检查直接读取当前 Markdown，核对全部文章网址、首页各分页及归档列表，并验证草稿与隐藏文章的可见性。删除文章后不再生成该页面。
 
+短评右侧标签栏使用同一份本地收藏集合派生，不另存标签库。每个标签按含有该标签的收藏条目去重计数，包含无评语收藏；JSON 增删、改标签或同步后，预览监听与正式构建会同时更新列表、标签和数量。标签初始按全库数量降序排列，支持复选并要求同时匹配全部所选标签，再与分类、关键词搜索取交集；旁边的数量以当前分类和关键词为范围，多个标签选择及分页可通过 URL 恢复。查找标签只过滤侧栏选项并保留已选标签，手机端侧栏移到列表上方并默认收起，展开后可连续勾选。
+
 文章详情页底部通过 `site/components/GiscusComments.astro` 加载 giscus。评论属于 `Seirandrich/Seirandrich.github.io` 的 GitHub Discussions，使用 `Announcements` 分类与文章路径严格匹配；组件和公开配置随源码保存，评论正文由 GitHub 管理。`make preview`、`make serve`、`make build` 自动使用同一模板，构建不请求评论服务。同一路径的本地预览和线上文章共用讨论，修改 slug 会改变关联。其他页面不加载此组件。

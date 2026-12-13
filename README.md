@@ -63,6 +63,8 @@ make preview
 
 每次 `make preview` 执行时，自动重新读取 `data/bangumi/` 根目录的全部收藏 JSON，重建全部收藏条目（含未写短评的收藏）及页眉最近短评；终端显示收藏与短评数量。命令先运行 `BLOG_PREVIEW_SYNC=1 astro sync --force`，将全量读取结果写入开发服务器使用的内容缓存，再启动或复用开发服务器；已有预览也会加载新结果，无需结束原进程。打开 `/reviews/` 即可查看本地封面、评分、收藏日期与完整短评，支持分类、搜索和每页 20 条的分页。没有评语的收藏也生成条目，评分、评语、标签缺失时留空，已有值照常显示；数量分别统计收藏和有正文的短评。页眉最近短评只从有评语的记录中选取。预览期间修改、新增或移除本地记录会自动刷新；不需要手动清缓存或另跑生成命令。此过程只读本地文件，更新 Bangumi 来源数据仍使用 `make bangumi-new`／`make bangumi-update`。
 
+短评页右侧的标签栏直接从上述收藏 JSON 汇总，按每个标签对应的收藏条目数量降序排列，同一条收藏的重复标签只计一次，也包含没有评语的收藏。标签支持复选，只显示同时包含全部所选标签的收藏；可单独取消勾选，或选择“全部标签”清空。所选标签与分类、作品名／短评搜索取交集，每次修改条件回到第一页，多个标签通过重复的 `tag` 查询参数与页码一起保存在 URL。标签旁数量按当前分类和作品搜索统计；“查找标签”只缩小标签栏的选项范围，并保留已选标签。桌面标签栏可独立滚动，手机上默认收起为列表上方的展开栏，展开后可连续勾选。新增、修改或移除本地收藏 JSON 时，预览中的标签名称与数量跟列表一起刷新；正式构建也按最新 JSON 重算，不维护额外标签库、不请求 Bangumi。
+
 开发服务器会忽略工具、Python 环境和缓存目录，避免监听大量与写作无关的文件。
 
 | 命令 | 行为 |
@@ -90,7 +92,7 @@ make preview
 
 每篇文章详情页 `/post/<slug>/` 的正文下方自动显示 giscus 评论区。`make preview`、`make serve` 和 `make build` 共用文章模板；GitHub Actions 的构建也会包含评论区，无需新增命令或逐篇修改 Markdown。首页列表、短评、归档、关于和友链页不加载评论组件。
 
-配置保存在 [GiscusComments.astro](site/components/GiscusComments.astro)，连接 `Seirandrich/Seirandrich.github.io` 的 `Announcements` 分类，使用与站点背景一致的深色主题，保留中文、回应、底部输入框和评论 iframe 懒加载。仓库需保持公开、启用 Discussions，并给 giscus App 授权；仓库与分类 ID 是公开配置，不需要在构建环境提供 Token。
+配置保存在 [GiscusComments.astro](site/components/GiscusComments.astro)，连接 `Seirandrich/Seirandrich.github.io` 的 `Announcements` 分类，使用 `gruvbox_dark` 深色主题（米黄色文字、暖灰底色和灰绿色链接），保留中文、回应、底部输入框和评论 iframe 懒加载。以后更换内置主题只需修改此组件的 `data-theme`，预览与构建会自动使用新配置。仓库需保持公开、启用 Discussions，并给 giscus App 授权；仓库与分类 ID 是公开配置，不需要在构建环境提供 Token。
 
 评论按文章 `pathname` 严格匹配，例如 `/post/example/`。本地与线上相同路径会使用同一个公开讨论，在本地发表评论也会写入该讨论。修改标题不影响关联；修改文章 `slug` 会改变评论路径。首次有人留言或回应时由 giscus 创建讨论，无需提前为每篇文章建帖。
 

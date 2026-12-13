@@ -22,3 +22,8 @@ slug: links
 
   **[树鸽派](https://sugarpie.top/)**  
   源神，启动！
+
+- ![YukunChen](./thumbnails/robinChen.jpg)
+
+  **[YukunChen](https://cykmath.github.io/blog/)**  
+  🌲批

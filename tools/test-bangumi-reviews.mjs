@@ -6,6 +6,7 @@ import { EventEmitter } from 'node:events';
 import { pathToFileURL } from 'node:url';
 import { test } from 'node:test';
 import { bangumiReviewsLoader } from '../site/lib/bangumi-reviews-loader.mjs';
+import { countReviewTags, filterReviewItems } from '../site/lib/review-filters.mjs';
 
 async function fixture(t) {
   const root = await fs.mkdtemp(path.join(os.tmpdir(), 'bangumi-reviews-'));
@@ -119,4 +120,59 @@ test('invalid data fails startup; a failed live refresh retains the last complet
   await save(2, { private: true });
   await assert.rejects(() => loader.load(context), /公开已完成收藏/);
   assert.equal(values.get('2').data.comment, '修复后可读取');
+});
+
+test('tag counts count each collection once, including collections without comments', () => {
+  const entries = [
+    { tags: ['RPG', 'RPG', '剧情, "科幻"'], comment: '' },
+    { tags: ['RPG', 'ARPG'], comment: '评价' },
+    { tags: [] },
+    { tags: ['', '  '] },
+  ];
+  assert.deepEqual([...countReviewTags(entries)], [['RPG', 2], ['剧情, "科幻"', 1], ['ARPG', 1]]);
+  assert.deepEqual([...countReviewTags([])], []);
+  assert.deepEqual(entries[0].tags, ['RPG', 'RPG', '剧情, "科幻"']);
+});
+
+test('multiple exact tags, category and normalized text filters intersect without changing date order', () => {
+  const entries = [
+    { id: 4, type: 'game', tags: ['ARPG'], text: 'FINAL FANTASY 动作' },
+    { id: 3, type: 'book', tags: ['RPG'], text: 'Final Fantasy 小说' },
+    { id: 2, type: 'game', tags: ['RPG', '剧情, "科幻"'], text: 'Final Fantasy 剧情' },
+    { id: 1, type: 'game', tags: [], text: '没有标签' },
+  ];
+  assert.deepEqual(filterReviewItems(entries, { tags: ['RPG'] }).map(item => item.id), [3, 2]);
+  assert.deepEqual(filterReviewItems(entries, { tags: ['RPG', '剧情, "科幻"'] }).map(item => item.id), [2]);
+  assert.deepEqual(filterReviewItems(entries, { type: 'game', query: ' ＦＩＮＡＬ ', tags: ['RPG', '剧情, "科幻"'] }).map(item => item.id), [2]);
+  assert.deepEqual(filterReviewItems(entries, { type: 'book', tags: ['RPG', '剧情, "科幻"'] }), []);
+  assert.deepEqual(filterReviewItems(entries, { tags: ['RPG', 'ARPG'] }), []);
+  assert.deepEqual(filterReviewItems(entries, { tags: ['剧情, "科幻"'] }).map(item => item.id), [2]);
+  assert.deepEqual(filterReviewItems(entries, { tags: ['RPG', 'RPG'] }).map(item => item.id), [3, 2]);
+  assert.deepEqual(filterReviewItems(entries, { tags: ['不存在'] }), []);
+  assert.deepEqual(filterReviewItems(entries, { tags: [] }), entries);
+  assert.deepEqual(filterReviewItems(entries), entries);
+  const counts = countReviewTags(filterReviewItems(entries, { type: 'game', query: 'Final' }));
+  assert.deepEqual([...counts], [['ARPG', 1], ['RPG', 1], ['剧情, "科幻"', 1]]);
+});
+
+test('JSON tag edits, added collections and removed collections refresh the derived tag counts', { timeout: 5000 }, async t => {
+  const { directory, save, values, context, changed } = await fixture(t);
+  const counts = () => [...countReviewTags([...values.values()].map(entry => entry.data))];
+  await save(1, { tags: ['旧标签', '共同标签'], comment: '' });
+  const loader = bangumiReviewsLoader();
+  await loader.load(context);
+  assert.deepEqual(counts(), [['旧标签', 1], ['共同标签', 1]]);
+
+  await save(1, { tags: ['新标签', '共同标签'], comment: '' });
+  await changed('change', '1.json');
+  assert.deepEqual(counts(), [['新标签', 1], ['共同标签', 1]]);
+  await save(2, { tags: ['共同标签'], comment: '新增收藏' });
+  await changed('add', '2.json');
+  assert.deepEqual(counts(), [['新标签', 1], ['共同标签', 2]]);
+  await fs.unlink(path.join(directory, '1.json'));
+  await changed('unlink', '1.json');
+  assert.deepEqual(counts(), [['共同标签', 1]]);
+  await save(2, { tags: [] });
+  await loader.load(context);
+  assert.deepEqual(counts(), []);
 });
