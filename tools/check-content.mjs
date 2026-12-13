@@ -1,9 +1,10 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { markdownToMdast, htmlToHast } from 'satteri';
+import { markdownToMdast } from 'satteri';
 import { walk, parseMarkdown } from './lib/content.mjs';
 import { imagePattern, MAX_IMAGE_BYTES } from './lib/images.mjs';
 import { collectBangumiReferences, parseBangumiKey, readBangumiItem } from '../site/lib/bangumi-references.mjs';
+import { markdownImages, resolveContentImage } from '../site/lib/image-fallback.mjs';
 
 const project = process.cwd();
 const roots = ['content', 'media', 'data/bangumi', 'site/public', 'tools/fixtures/posts'];
@@ -12,7 +13,6 @@ for (const root of roots) {
   try { files.push(...await walk(root)); }
   catch (error) { if (error.code !== 'ENOENT') throw error; }
 }
-const exactFiles = new Set(files.map(file => path.resolve(file)));
 const errors = [];
 const slugs = new Map();
 const ids = new Map();
@@ -56,44 +56,26 @@ for (const file of files.filter(file => (file.startsWith('content/') || file.sta
       readBangumiItem(key);
     }
   } catch (error) { errors.push(`${file}: ${error.message}`); }
-  const definitions = new Map();
   let heading = false;
   visit(ast, node => {
-    if (node.type === 'definition') definitions.set(node.identifier.toLowerCase(), node.url);
     if (node.type === 'heading' && node.depth === 1) heading = true;
   });
   if (!(typeof data.title === 'string' && data.title.trim()) && !heading) errors.push(`${file}: 缺少 title 或一级标题。`);
   function checkImage(url, line = 1) {
     const location = `${file}:${line}`;
-    if (typeof url !== 'string' || !url) { errors.push(`${location}: 图片地址为空。`); return; }
     if (/^(?:[a-z][a-z\d+.-]*:|\/\/)/i.test(url)) {
       errors.push(`${location}: 图片须保存到仓库并使用本地路径：${url}`); return;
     }
-    let pathname;
-    try { pathname = decodeURIComponent(url.split(/[?#]/)[0]); }
-    catch { errors.push(`${location}: 无效图片地址 ${url}`); return; }
-    const target = pathname.startsWith('/')
-      ? path.resolve('site/public', '.' + pathname)
-      : path.resolve(path.dirname(file), pathname);
-    if (!target.startsWith(project + path.sep) || !exactFiles.has(target)) {
-      errors.push(`${location}: 缺失图片或路径大小写不匹配：${url}`);
-    }
+    const warn = file.startsWith('tools/fixtures/') && process.env.BLOG_SMOKE_TEST !== '1' ? () => {} : console.warn;
+    try { resolveContentImage(url, path.resolve(file), { root: project, line, warn }); }
+    catch (error) { errors.push(`${location}: ${error.message}`); }
   }
-  if (data.cover) checkImage(data.cover);
-  visit(ast, node => {
-    const line = offset + (node.position?.start.line ?? 1);
-    if (node.type === 'image') checkImage(node.url, line);
-    if (node.type === 'imageReference') checkImage(definitions.get(node.identifier.toLowerCase()), line);
-    if (node.type === 'html') {
-      visit(htmlToHast(node.value, { fragment: true }), element => {
-        if (element.type === 'element' && element.tagName === 'img') checkImage(element.properties?.src, line);
-      });
-    }
-  });
+  if (data.cover !== undefined) checkImage(data.cover);
+  for (const { url, line } of markdownImages(ast)) checkImage(url, offset + line);
 }
 if (errors.length) throw new Error('\n' + errors.join('\n'));
 if (process.argv.includes('--post-manifest')) console.log(JSON.stringify(posts));
-else console.log(`源内容检查通过：${slugs.size} 篇内容，${imageCount} 张图片，最大 ${(largest / 1_000_000).toFixed(2)} MB；路径、固定日期和唯一网址有效。`);
+else console.log(`源内容检查通过：${slugs.size} 篇内容，${imageCount} 张图片，最大 ${(largest / 1_000_000).toFixed(2)} MB；缺图使用 cutecarlotta，固定日期和唯一网址有效。`);
 
 function visit(node, callback) {
   callback(node);

@@ -15,6 +15,7 @@ class Assets(HTMLParser):
         super().__init__()
         self.urls = []
         self.sample_images = []
+        self.image_attributes = []
         self.summary_count = 0
         self.summary_slugs = []
         self.excerpt_count = 0
@@ -68,6 +69,8 @@ class Assets(HTMLParser):
                 self.pagination_current.append(data.get("aria-label"))
         if tag in ("img", "script", "source") and data.get("src"):
             self.urls.append(data["src"])
+        if tag == "img":
+            self.image_attributes.append(data)
         if tag in ("link", "a") and data.get("href"):
             self.urls.append(data["href"])
         if tag in ("img", "source") and data.get("srcset"):
@@ -152,6 +155,15 @@ def main():
         if fragment not in archive_ids:
             raise SystemExit(f"归档链接缺少目标分组：{relative} -> /archives/#{fragment}")
     if args.sample:
+        fallback_page = (root / "post/image-fallback-smoke/index.html").read_text()
+        if any(name in fallback_page for name in ["missing-cover.jpg", "missing-body.png", "missing-public-image.png", "missing-html.jpg", "missing-1.webp", "missing-2.webp"]):
+            raise SystemExit("缺失图片未全部替换成 cutecarlotta。")
+        fallback_parser = Assets()
+        fallback_parser.feed(fallback_page)
+        replaced = [image for image in fallback_parser.image_attributes
+                    if image.get("alt") in {"缺失正文图", "缺失引用图"} or image.get("class") == "cover"]
+        if len(replaced) != 3 or any(image.get("width") != "478" or image.get("height") != "474" for image in replaced) or "/_images/cutecarlotta.jpg" not in fallback_page:
+            raise SystemExit("缺图样例未生成封面／正文及 HTML 占位图。")
         detail = samples.get("post/local-preview/index.html", [])
         if any(parser.sample_images for parser in listing_pages.values()) or len(detail) != 1 or not detail[0].startswith("/"):
             raise SystemExit("草稿详情图片未生成，或正文图片泄漏到首页摘要。")

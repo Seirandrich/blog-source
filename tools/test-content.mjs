@@ -4,6 +4,22 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import sharp from 'sharp';
 import { compressImage, MAX_IMAGE_BYTES } from './lib/images.mjs';
+import { parseMarkdown } from './lib/content.mjs';
+
+for (const newline of ['\n', '\r\n']) {
+  const title = 'HKSpeedRun: GitS, Gunpla, et al.';
+  const source = ['---', `title: ${title}`, '---', '# 正文'].join(newline);
+  assert.throws(() => parseMarkdown(source, 'article.md'), error => {
+    assert.match(error.message, /article\.md:2:8: YAML 元信息格式错误/);
+    assert.match(error.message, /at line 2, column 8/);
+    assert.equal(error.cause.code, 'BLOCK_AS_IMPLICIT_KEY');
+    return true;
+  });
+  const valid = source.replace(`title: ${title}`, `title: "${title}"`);
+  assert.deepEqual(parseMarkdown(valid, 'article.md'), { data: { title }, body: '# 正文' });
+  const duplicate = ['---', 'title: first', 'title: second', '---', '正文'].join(newline);
+  assert.throws(() => parseMarkdown(duplicate, 'duplicate.md'), /duplicate\.md:3:1: YAML 元信息格式错误/);
+}
 
 const project = process.cwd();
 await fs.mkdir('.work', { recursive: true });
@@ -19,12 +35,18 @@ try {
   await write('![中文](<./配图 示例.png>)\n![reference][pic]\n\n[pic]: <./配图 示例.png>');
   assert.equal(run().status, 0, '中文、空格和引用式图片应通过');
   await write('![missing](./missing.png)');
-  assert.match(run().stderr, /缺失图片或路径大小写不匹配/);
+  let checked = run();
+  assert.equal(checked.status, 0, checked.stderr);
+  assert.match(checked.stderr, /图片提示.*missing.png.*cutecarlotta/);
   await fs.writeFile(path.join(directory, 'Exact.PNG'), image);
   await write('![case](./exact.png)');
-  assert.match(run().stderr, /缺失图片或路径大小写不匹配/);
+  checked = run();
+  assert.equal(checked.status, 0, checked.stderr);
+  assert.match(checked.stderr, /图片提示.*exact.png.*cutecarlotta/);
   await write('<img src="./missing.png" alt="raw HTML">');
-  assert.match(run().stderr, /缺失图片或路径大小写不匹配/);
+  checked = run();
+  assert.equal(checked.status, 0, checked.stderr);
+  assert.match(checked.stderr, /图片提示.*missing.png.*cutecarlotta/);
   await write('![中文](<./配图 示例.png>)');
   const large = path.join(directory, 'large.png');
   await fs.writeFile(large, Buffer.alloc(MAX_IMAGE_BYTES));
@@ -43,7 +65,7 @@ try {
   assert.ok(compressed.after <= MAX_IMAGE_BYTES);
   const transparent = await compressImage(path.join(directory, '配图 示例.png'));
   assert.equal((await sharp(transparent.buffer).metadata()).hasAlpha, true);
-  console.log('防错检查通过：图片缺失/大小写、引用式及 HTML 图片、3 MB 边界、重复网址、EXIF 旋转和透明度。');
+  console.log('防错检查通过：YAML 错误定位与带冒号标题、缺图/大小写提示且继续、引用式及 HTML 图片、3 MB 边界、重复网址、EXIF 旋转和透明度。');
 } finally {
   await fs.rm(temporary, { recursive: true, force: true });
 }

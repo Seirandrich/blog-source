@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readBangumiSubject } from './bangumi-references.mjs';
+import { relativeImage } from './image-fallback.mjs';
 
 // Always rebuild this derived collection from the JSON files, even when Astro
 // restores a content cache from a previous preview or build.
@@ -20,7 +21,7 @@ export function bangumiReviewsLoader() {
         const entries = [];
         for (const file of files) {
           const id = file.slice(0, -5);
-          const { record, title, url } = readBangumiSubject(id, directory);
+          const { record, title, url, image } = readBangumiSubject(id, directory);
           const { subject, collection } = record;
           const filePath = path.join(directory, file);
           const data = await parseData({ id, filePath, data: {
@@ -29,7 +30,7 @@ export function bangumiReviewsLoader() {
             chineseTitle: subject.name_cn,
             type: subject.type,
             url,
-            cover: subject.cover.local_path ?? undefined,
+            cover: image ? relativeImage(filePath, image) : undefined,
             rating: collection.rating,
             comment: collection.comment,
             date: collection.date,

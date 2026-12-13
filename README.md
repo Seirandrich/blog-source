@@ -292,9 +292,13 @@ npm run drafts:publish
 
 内容规则支持 `slug`、固定 `date`、可选 `title`、`tags`、`bgm`、`draft`、`cover`、`toc`、`unlisted` 和 `pinned`。省略 `title` 时，页面使用正文第一个一级标题。文章目录名与 URL 分离，URL 使用 `slug`。`unlisted: true` 保留直达页面，但不出现在首页或归档列表；它并不提供访问控制。`toc: true` 自动生成目录。新建文章工具和标签/作品索引页面尚待加入。
 
+标题等 YAML 文本值包含英文冒号加空格（`: `）时，用引号包住整个值，例如 `title: "HKSpeedRun: GitS, Gunpla, et al."`。元信息语法错误会报告 Markdown 文件路径、实际行号和列号，按提示修改源文档即可；缺图回退不会忽略 YAML 语法错误。
+
 ## 图片
 
 图片继续与 Markdown 放在一起，例如 `![说明](./photo.webp)`；中文或空格文件名可写 `![说明](<./配图 示例.png>)`。封面写为 `cover: ./cover.webp`。
+
+引用的本地图片不存在或路径大小写不匹配时，统一显示 `media/shared/cute-carlotta-placeholder.jpg`（cutecarlotta），不再因缺图终止构建。正文、引用式图片、HTML 图片、封面、友链头像与 Bangumi 缩略图均适用。`make build`、`make preview`、`make serve`（含对应 npm 命令）会在终端输出 `[图片提示]`，列出引用文件和原图片路径。Markdown 和 JSON 不会被改写，补回原路径图片后预览自动恢复，正式网站重新构建即可恢复；`make serve` 仍预览已有 `dist/`。未设置封面的文章保持无封面。超出 3 MB、损坏文件、非法路径与其他内容错误仍按原规则检查。
 
 已放进文章目录的图片可以直接批量压缩：
 

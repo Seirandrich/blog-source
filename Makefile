@@ -50,6 +50,7 @@ smoke:
 	@bash tools/env.sh run python -B tools/test-clean.py
 	@bash tools/env.sh run node tools/check-svg.mjs
 	@bash tools/env.sh run node tools/test-content.mjs
+	@bash tools/env.sh run node --test tools/test-image-fallback.mjs
 	@bash tools/env.sh run node --test tools/test-image-batch.mjs
 	@BLOG_PREVIEW_DRAFTS=1 BLOG_SMOKE_TEST=1 bash tools/env.sh run npm run build
 	@bash tools/env.sh run python tools/check-output.py .work/preview-dist --sample

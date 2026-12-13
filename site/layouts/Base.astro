@@ -7,6 +7,7 @@ import LatestReview from '../components/LatestReview.astro';
 import SiteSearch from '../components/SiteSearch.astro';
 import calendarFont from '../../media/fonts/eb-garamond.ttf?url';
 import wordmarkFont from '../../media/fonts/TrajanPro-Regular.ttf?url';
+import fallbackImage from '../../media/shared/cute-carlotta-placeholder.jpg?url';
 
 interface Props { title?: string; noindex?: boolean; wide?: boolean }
 const { title, noindex = false, wide = false } = Astro.props;
@@ -31,7 +32,7 @@ const navigation = [
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />}
     <title>{title ? `${title} · DuckNest` : 'DuckNest'}</title>
   </head>
-  <body id="top">
+  <body id="top" data-image-fallback={fallbackImage}>
     <div class="site-atmosphere" aria-hidden="true">
       <div class="site-terrain"></div>
       <div class="site-haze"></div>
@@ -64,3 +65,19 @@ const navigation = [
     </footer>
   </body>
 </html>
+
+<script>
+  function replaceMissingImage(image: HTMLImageElement) {
+    if (image.dataset.fallbackApplied) return;
+    image.dataset.fallbackApplied = 'true';
+    image.removeAttribute('srcset');
+    image.closest('picture')?.querySelectorAll('source').forEach(source => source.removeAttribute('srcset'));
+    image.src = document.body.dataset.imageFallback!;
+  }
+  document.addEventListener('error', event => {
+    if (event.target instanceof HTMLImageElement) replaceMissingImage(event.target);
+  }, true);
+  document.querySelectorAll('img').forEach(image => {
+    if (image.complete && image.naturalWidth === 0) replaceMissingImage(image);
+  });
+</script>

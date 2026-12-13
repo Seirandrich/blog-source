@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { exactImageExists, fallbackImage, warnMissingImage } from './image-fallback.mjs';
 
 const types = { anime: '动画', real: '三次元', game: '游戏', book: '书籍', music: '音乐' };
 const tokens = () => /\[\[bangumi:([^\]\n]*)\]\]/gu;
@@ -25,9 +26,11 @@ function localImage(relative, key, kind, directory, file, referenceOnly = false)
   const prefix = kind === 'subject' && !referenceOnly ? 'thumbnails/' : `\\.\\./thumbnails/${kind}-`;
   if (!new RegExp(`^${prefix}${key}\\.(jpg|jpeg|png|webp|gif|avif)$`).test(relative)) throw new Error(`${file}：缩略图路径或 key 不符`);
   const image = path.resolve(path.dirname(file), relative);
-  let stat;
-  try { stat = fs.statSync(image); }
-  catch { throw new Error(`${file}：缩略图不存在 ${relative}`); }
+  if (!exactImageExists(image)) {
+    warnMissingImage(file, relative);
+    return fallbackImage;
+  }
+  const stat = fs.statSync(image);
   const root = fs.realpathSync(directory) + path.sep;
   if (!fs.realpathSync(image).startsWith(root) || !stat.isFile() || stat.size <= 0 || stat.size > 3_000_000) throw new Error(`${file}：缩略图无效、越界或超过 3 MB`);
   return image;
