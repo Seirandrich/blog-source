@@ -3,6 +3,7 @@ import { render } from 'astro:content';
 import type { GetStaticPaths, InferGetStaticPropsType } from 'astro';
 import Base from '../../layouts/Base.astro';
 import Article from '../../components/Article.astro';
+import GiscusComments from '../../components/GiscusComments.astro';
 import { visiblePosts } from '../../lib/posts';
 
 export const getStaticPaths = (async () => {
@@ -18,4 +19,5 @@ const title = entry.data.title ?? headings.find((item) => item.depth === 1)?.tex
 ---
 <Base title={title}>
   <Article entry={entry} />
+  <GiscusComments />
 </Base>

@@ -56,6 +56,8 @@ Markdown 的 `[[bangumi:ID]]` 由 `site/lib/bangumi-references.mjs` 在编译时
 
 安装完成后，普通构建使用仓库内的源内容和本地依赖，不请求 Bangumi 或日期服务，也不需要发布凭证。原文中的外链和第三方播放器仍由相应网站提供，但不影响静态网页生成。日期栏使用随源码保存的 [Eora 日期规则](eora-calendar.md)，在浏览器本地更新。
 
+文章评论由 `site/components/GiscusComments.astro` 保存完整的嵌入配置和容器样式，`site/pages/post/[slug].astro` 在文章下方引用。开发预览、静态预览与正式构建共用此组件；构建不下载 giscus 脚本、不请求 GitHub，也不需要评论服务 Token。浏览器访问时加载 `https://giscus.app/client.js`，评论 iframe 懒加载；此交互依赖 giscus 和 GitHub 的在线服务，评论数据由发布仓库的 Discussions 保存，源码重建恢复的是接入配置。评论按 `pathname` 严格匹配，相同文章路径的本地预览与线上页面使用同一个讨论；更换文章标题不会改变关联，修改 slug 会改变关联路径。
+
 以下目录是可重建的运行时、依赖或产物，不提交到源码仓库：`.tools/`、`.venv/`、`.cache/`、`node_modules/`、`.astro/`、`.work/`、`dist/`。凭证使用本地环境变量或发布平台的 Secrets，不写入公开仓库。
 
 Actions 仅持久化 `.cache/astro/assets/` 中的图片转换结果，不保存内容快照、`dist/` 或 `node_modules/`。任务启动后将 `.cache/astro-preview/assets` 链接到 `../astro/assets`，让 `make smoke` 与 `make build` 共用转换结果；两个模式的内容缓存和输出目录仍独立，本地日常构建的目录配置不变。缓存按运行平台、处理器、Node.js 版本文件、依赖锁文件和 Astro 配置隔离，再按源码提交保存；新提交先恢复相同环境最近的缓存，由 Astro 按源图片与转换参数判断是否复用。缓存缺失或恢复失败时仍从源码完整生成，不能把缓存当作重建前提。具体恢复与保存步骤见 [发布说明](deploy.md#图片缓存)。

@@ -75,3 +75,5 @@ Bangumi 目录也直接保存成 `content/posts/bangumi-index-<id>/index.md`，�
 文章网址为 `/post/<slug>/`。归档 `/archives/` 默认只展示按时间排列的文章；按时间和按标签是互斥的两种视图，按标签时也只展示选中的一个标签列表。首页和文章文末的标签链接到 `/archives/#tag-<标签>`（链接中的中文进行 URL 编码），直接选中对应标签；`#archive-by-tag` 打开标签视图并默认选中第一个标签。URL 片段记录当前选择，刷新及浏览器前进后退均恢复对应视图。各组按文章日期倒序排列；两种归档都排除 `unlisted`，正式构建也排除草稿。标签名、分组和篇数由 Markdown 元信息生成，不另建标签数据库，切换脚本随静态网页保存。作品编号索引 `/bgm/<subject_id>/` 尚待实现。
 
 构建检查直接读取当前 Markdown，核对全部文章网址、首页各分页及归档列表，并验证草稿与隐藏文章的可见性。删除文章后不再生成该页面。
+
+文章详情页底部通过 `site/components/GiscusComments.astro` 加载 giscus。评论属于 `Seirandrich/Seirandrich.github.io` 的 GitHub Discussions，使用 `Announcements` 分类与文章路径严格匹配；组件和公开配置随源码保存，评论正文由 GitHub 管理。`make preview`、`make serve`、`make build` 自动使用同一模板，构建不请求评论服务。同一路径的本地预览和线上文章共用讨论，修改 slug 会改变关联。其他页面不加载此组件。

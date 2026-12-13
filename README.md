@@ -86,6 +86,16 @@ make preview
 
 当前为修复 css-what 公告而设置了精确版本覆盖，并明确跳过 fsevents 的安装脚本，使用包内的 macOS 预编译模块。原因、兼容性检查与维护方式见[依赖维护](docs/dependencies.md)。
 
+## 文章评论（giscus）
+
+每篇文章详情页 `/post/<slug>/` 的正文下方自动显示 giscus 评论区。`make preview`、`make serve` 和 `make build` 共用文章模板；GitHub Actions 的构建也会包含评论区，无需新增命令或逐篇修改 Markdown。首页列表、短评、归档、关于和友链页不加载评论组件。
+
+配置保存在 [GiscusComments.astro](site/components/GiscusComments.astro)，连接 `Seirandrich/Seirandrich.github.io` 的 `Announcements` 分类，使用与站点背景一致的深色主题，保留中文、回应、底部输入框和评论 iframe 懒加载。仓库需保持公开、启用 Discussions，并给 giscus App 授权；仓库与分类 ID 是公开配置，不需要在构建环境提供 Token。
+
+评论按文章 `pathname` 严格匹配，例如 `/post/example/`。本地与线上相同路径会使用同一个公开讨论，在本地发表评论也会写入该讨论。修改标题不影响关联；修改文章 `slug` 会改变评论路径。首次有人留言或回应时由 giscus 创建讨论，无需提前为每篇文章建帖。
+
+构建只输出评论组件，不请求 giscus 或 GitHub，也不抓取评论快照。浏览器打开文章后从 giscus 加载评论，阅读和留言需要能访问相应服务；评论数据保存在 GitHub Discussions，重建网站不会清空它们。
+
 ## 更新线上网站
 
 日常编辑并预览后，将完整源码提交、推送到 `blog-source/main`。`.github/workflows/deploy.yml` 在 macOS 上安装固定工具与依赖，完成检查和正式构建后，把 `dist/` 的内容发布到 `Seirandrich.github.io` 的 `gh-pages` 分支，再由 GitHub Pages 上线。

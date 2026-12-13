@@ -16,4 +16,9 @@ slug: links
 - ![MiracBai](./thumbnails/mirac.jpg)
 
   **[MiracBai](https://miracbai.cn/)**  
-  他不需要性生活，因为苹果公司每天都操他
+  正在同生活自由搏击的cynic
+  
+- ![Sugarpie](./thumbnails/sugarpie.png)
+
+  **[树鸽派](https://sugarpie.top/)**  
+  源神，启动！
