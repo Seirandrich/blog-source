@@ -24,6 +24,8 @@
 
 文章标题的鸿蒙黑体使用 `media/fonts/HarmonyOS_Sans_SC_Medium.ttf` 完整原文件；来源与校验和在 `config/fonts.json`。原始许可在 `media/fonts/HarmonyOS-Sans-LICENSE.txt`，发布副本在 `site/public/fonts/`。重建不需要下载或重新转换字体，也不依赖 `.work/font-conversion/` 中已停止的 MGSV 字库试验。
 
+图片批量压缩是显式的本地写入操作：裸 `make image` 递归扫描 `content/posts/`，仅原位替换超过 3,000,000 字节的图片，保留文件名、格式与正文引用；失败时保留原图并报告，未超限图片不重写。`tools/compress-image.mjs` 和 `tools/lib/image-batch.mjs` 随源码保存，复用已锁定的 `sharp`，无需网络。带 `INPUT`、`OUTPUT` 的命令仍生成独立副本。普通检查与构建不会自动运行压缩；`make smoke` 包含批量替换、大小边界、动画、失败保留及单图兼容性验证，测试素材仅存在于自动清理的临时目录。
+
 文章正文、手写主题标签和作品关联独立于 Astro，沿用 `tags: [游戏, 随笔]`、`bgm: [12345, 67890]`。编译阶段只读取源内容。单张源码图片及发布图片上限为 3,000,000 字节，缺失图片或错误路径应阻止构建通过。
 
 友链作为独立 Markdown 页面无需发布日期；内容检查仍核对标题、唯一 slug、本地图片路径和大小。头像必须与 Markdown 一起保存，构建只使用本地图片，由 Astro 生成发布资源；重建不需要再次访问旧友链页或图片源站。

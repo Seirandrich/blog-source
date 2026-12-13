@@ -1,5 +1,3 @@
-.reviews-intro { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; color: var(--muted); font-size: 0.9rem; }
-.reviews-intro > span { margin-left: auto; }
 .review-controls { margin-top: 2rem; scroll-margin-top: 1.5rem; }
 .review-types { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; border-bottom: 1px solid var(--line); }
 .review-types button, .review-pagination button { font: inherit; color: var(--muted); background: none; border: 0; cursor: pointer; }

@@ -4,6 +4,7 @@ SHELL := /bin/bash
 .PHONY: help setup doctor shell deps preview check build serve smoke audit image clean deploy-test bangumi-check bangumi-test bangumi-sync bangumi-new bangumi-update bangumi-auth-test
 
 help:
+	@printf '%s\n' 'make image   递归扫描 content/posts，原位压缩替换超过 3 MB 的图片，保留文件名与格式'
 	@printf '%s\n' 'make deploy-test  离线验证跨仓库发布；实际发布由 main 分支的 GitHub Actions 执行'
 	@printf '%s\n' 'make bangumi-auth-test  在终端安全输入 Token，验证账号及两张真实缩略图；不修改正式收藏库'
 	@printf '%s\n' 'make bangumi-new    只抓取本地没有的 key；已有 JSON 与缩略图不变' 'make bangumi-update 核对当前已完成收藏并更新差异（含新增），保留本地旧收藏' 'make bangumi-sync   等同 bangumi-update；输入 Token，可重跑续传'
@@ -48,6 +49,7 @@ serve:
 smoke:
 	@bash tools/env.sh run node tools/check-svg.mjs
 	@bash tools/env.sh run node tools/test-content.mjs
+	@bash tools/env.sh run node --test tools/test-image-batch.mjs
 	@BLOG_PREVIEW_DRAFTS=1 BLOG_SMOKE_TEST=1 bash tools/env.sh run npm run build
 	@bash tools/env.sh run python tools/check-output.py .work/preview-dist --sample
 

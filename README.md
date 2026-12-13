@@ -73,6 +73,7 @@ make preview
 | `make deploy-test` | 用临时本地 Git 仓库验证发布、旧文件清理和并发保护，不联网、不更新网站 |
 | `make serve` | 预览已构建的正式网站 |
 | `make audit` | 保存带时间和锁文件摘要的审计报告；有漏洞或查询失败时返回非零状态 |
+| `make image` | 递归扫描 `content/posts/`，将超过 3 MB 的图片压缩后原位替换，保留文件名和格式 |
 | `make image INPUT="原图路径" OUTPUT="输出路径（不带扩展名）"` | 创建不超过 3 MB 的图片副本，保留原图，不覆盖已有输出 |
 | `make clean` | 停止预览后清除构建产物及缓存，保留源码、Git、运行环境和已安装依赖 |
 
@@ -310,7 +311,15 @@ npm run drafts:publish
 
 图片继续与 Markdown 放在一起，例如 `![说明](./photo.webp)`；中文或空格文件名可写 `![说明](<./配图 示例.png>)`。封面写为 `cover: ./cover.webp`。
 
-新增大图时，先生成压缩副本，再把 Markdown 的引用改为命令输出的文件名：
+已放进文章目录的图片可以直接批量压缩：
+
+```sh
+make image
+```
+
+不传 `INPUT`、`OUTPUT` 时，递归扫描 `content/posts/`（包含各文章的图片子目录），只处理严格大于 3,000,000 字节的图片。压缩完成并校验后原位替换，文件名、扩展名和 Markdown／`cover` 引用保持不变；达到上限或更小的文件不重写，重复执行不会再次压缩它们。先尝试保留分辨率，必要时降低质量或尺寸，支持 JPEG、PNG、WebP、AVIF 和 GIF，并保留 GIF／WebP 动画的帧数、时长和循环信息。无法处理的格式（如 SVG／ICO）、损坏图片或压缩失败会保留原图并报出路径，继续处理其他图片，最后返回非零状态。此命令只扫描文章目录，不处理 `media/`、Bangumi 缩略图或生成文件；普通构建不会自动改写源图片。
+
+需要保留原图并单独生成副本时，仍可指定输入、输出：
 
 ```sh
 make image INPUT="/path/to/photo.png" OUTPUT="content/posts/my-post/photo"
@@ -318,7 +327,7 @@ make image INPUT="/path/to/photo.png" OUTPUT="content/posts/my-post/photo"
 
 工具可能保留原格式，也可能输出 WebP，因此 `OUTPUT` 不带扩展名。它先保留原分辨率，必要时逐步降低质量或尺寸，最终确保不超过 3,000,000 字节。不会覆盖输入或同名已有输出。正文配图可继续使用 PNG/JPEG；构建时 Astro 会生成网页用图。
 
-超过上限的原图请存放在内容目录以外。压缩后如不再需要内容目录里的原图，可自行移走；只要它仍在受检查目录中，`make check` 就会报出超限。
+单图副本模式下，超过上限的原图请存放在内容目录以外，或随后用裸 `make image` 处理文章目录中的原图；只要超限图片仍在受检查目录中，`make check` 就会报错。只提供 `INPUT` 或 `OUTPUT` 会报用法错误，不会触发批量替换。
 
 迁移统计、旧文校验方法和待补的 4 张图片见[迁移记录](docs/migration-gridea.md)。正常预览和构建不需要旧 Gridea 目录，也不会联网取图。旧目录保持原样，保存原始素材。
 

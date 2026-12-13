@@ -4,13 +4,11 @@ import { getReviews, reviewTypes } from '../lib/reviews';
 import '../styles/reviews.css';
 
 const reviews = await getReviews();
-const commentCount = reviews.filter(review => review.comment.trim()).length;
 const types = Object.entries(reviewTypes).map(([type, label]) => ({ type, label, count: reviews.filter(review => review.type === type).length }))
   .filter(item => item.count > 0);
 ---
 <Base title="短评">
   <h1>短评</h1>
-  <p class="reviews-intro"><span>{reviews.length} 条收藏 · {commentCount} 条短评</span></p>
   <div class="review-controls" hidden>
     <nav class="review-types" aria-label="收藏分类">
       <button type="button" data-review-type="all" aria-pressed="true">全部 <span>{reviews.length}</span></button>
