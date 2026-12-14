@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 276601,
+  "subject": {
+    "name": "Call of Duty: Modern Warfare Remastered",
+    "name_cn": "使命召唤：现代战争 复刻版",
+    "type": "game",
+    "info": "2016年11月4日 / PS4、Xbox One、PC / FPS",
+    "url": "https://bangumi.tv/subject/276601",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/13/c3/276601_2i2D2.jpg",
+      "local_path": "thumbnails/276601.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "FPS",
+      "Activision",
+      "PC",
+      "2016"
+    ],
+    "comment": "seinfeld is not funny...高度线性的军事主题乐园，现在的眼光来看确实没什么特别出彩的地方了。而且steam移植版用高回报率手柄（小鸡g7p）会有游戏卡顿，换回精英2才能勉强正常玩。NG 普通难度7h左右吧，反正打完了就把游戏卸载了。",
+    "date": "2026-12-14",
+    "date_raw": "2026-12-14",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect#item_276601"
+  }
+}

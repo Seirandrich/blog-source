@@ -1,4 +1,4 @@
-from contextlib import redirect_stdout
+from contextlib import redirect_stderr, redirect_stdout
 from copy import deepcopy
 from io import BytesIO, StringIO
 import json
@@ -340,89 +340,62 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(len(calls), 4)
         self.assertTrue(all(request.get_method() == 'GET' for request in calls))
 
-    def annual_config(self):
-        (self.root / "config").mkdir(exist_ok=True)
-        shutil.copy2(bangumi.ROOT / "config/bangumi-annual-catalogs.json", self.root / "config/bangumi-annual-catalogs.json")
+    def test_cli_import_accepts_id_and_catalog_urls(self):
+        inputs = [
+            "86981", " https://bangumi.tv/index/86981 ",
+            "https://bgm.tv/index/86981/", "https://chii.in/index/86981",
+            "http://bangumi.tv/index/86981", "https://bgm.tv/index/86981?page=2#comments",
+        ]
+        for value in inputs:
+            with (self.subTest(value=value),
+                  patch("sys.argv", ["bangumi_catalog.py", "import", value]),
+                  patch.object(bangumi, "ROOT", self.root),
+                  patch.object(catalog, "prompt_token", return_value="test-token") as token,
+                  patch.object(catalog, "ApiClient", return_value=FakeApi()),
+                  redirect_stdout(StringIO())):
+                catalog.main()
+                token.assert_called_once_with()
+                article = (self.root / "content/posts/bangumi-index-86981/index.md").read_text()
+                self.assertIn('url: "https://bangumi.tv/index/86981"', article)
+                self.assertIn("目录独立评语", article)
+                self.assertIn('tags: ["杂谈"]', article)
 
-    def test_annual_batch_only_imports_selected_missing_articles_with_one_client(self):
-        self.annual_config()
+    def test_cli_rejects_invalid_catalog_before_authentication(self):
+        inputs = [
+            "0", "-1", "86981.0", str(2**53), "86981/", "", "not-an-id",
+            "https://bangumi.tv/subject/86981", "https://bangumi.tv/index/0",
+            f"https://bangumi.tv/index/{2**53}", "https://bangumi.tv/index/86981/1",
+            "https://example.com/index/86981", "https://bangumi.tv.evil.example/index/86981",
+            "https://user@bangumi.tv/index/86981", "https://bangumi.tv:443/index/86981",
+            "ftp://bangumi.tv/index/86981", "https://[invalid/index/86981",
+        ]
+        for value in inputs:
+            with (self.subTest(value=value),
+                  patch("sys.argv", ["bangumi_catalog.py", "import", value]),
+                  patch.object(catalog, "prompt_token") as token,
+                  patch.object(catalog, "ApiClient") as client,
+                  redirect_stderr(StringIO()), self.assertRaises(SystemExit) as error):
+                catalog.main()
+            self.assertEqual(error.exception.code, 2)
+            token.assert_not_called()
+            client.assert_not_called()
+        self.assertFalse((self.root / "content").exists())
+
+    def test_cli_url_reimport_preserves_manual_entries_and_returns_candidate(self):
         self.run_import()
-        existing = self.root / "content/posts/bangumi-index-86981/index.md"
-        existing.write_text(existing.read_text() + "\n本地修改\n")
-        before = existing.read_bytes()
-        api = object()
-        factory = Mock(return_value=api)
-        with patch.object(catalog, "import_index", return_value="created") as migrate, redirect_stdout(StringIO()):
-            result = catalog.import_annual(self.root, factory)
-        self.assertEqual(result, {"created": [42127, 51838, 66789], "kept": [86981]})
-        self.assertEqual([call.args for call in migrate.call_args_list], [(api, key, self.root, "seiran") for key in [42127, 51838, 66789]])
-        factory.assert_called_once_with()
-        self.assertEqual(existing.read_bytes(), before)
-
-    def test_completed_annual_batch_does_not_request_credentials(self):
-        self.annual_config()
-        for key in [42127, 51838, 66789, 86981]:
-            article = self.root / f"content/posts/bangumi-index-{key}/index.md"
-            article.parent.mkdir(parents=True)
-            article.write_text("本地文章")
-        factory = Mock()
-        with redirect_stdout(StringIO()):
-            result = catalog.import_annual(self.root, factory)
-        factory.assert_not_called()
-        self.assertEqual(result["created"], [])
-
-    def test_annual_failure_can_resume_without_overwriting_finished_articles(self):
-        self.annual_config()
-        finished = self.root / "content/posts/bangumi-index-42127/index.md"
-        def migrate(api, key, root, username):
-            if key == 51838:
-                raise RuntimeError("HTTP 502")
-            finished.parent.mkdir(parents=True)
-            finished.write_text("已完成的草稿")
-            return "created"
-        factory = Mock(return_value=object())
-        with patch.object(catalog, "import_index", side_effect=migrate), redirect_stdout(StringIO()), self.assertRaisesRegex(RuntimeError, "HTTP 502"):
-            catalog.import_annual(self.root, factory)
-        with patch.object(catalog, "import_index", return_value="created") as retry, redirect_stdout(StringIO()):
-            catalog.import_annual(self.root, factory)
-        self.assertEqual([call.args[1] for call in retry.call_args_list], [51838, 66789, 86981])
-        self.assertEqual(finished.read_text(), "已完成的草稿")
-
-    def test_invalid_annual_selection_fails_before_authentication(self):
-        self.annual_config()
-        config = self.root / "config/bangumi-annual-catalogs.json"
-        plan = json.loads(config.read_text())
-        plan["catalogs"].append(plan["catalogs"][0])
-        config.write_text(json.dumps(plan))
-        factory = Mock()
-        with self.assertRaisesRegex(ValueError, "重复"):
-            catalog.import_annual(self.root, factory)
-        factory.assert_not_called()
-
-    def test_partial_catalog_does_not_block_later_selected_years(self):
-        self.annual_config()
-        self.run_import()  # Existing 2025 draft remains unchanged.
-        existing = self.root / "content/posts/bangumi-index-86981/index.md"
-        before = existing.read_bytes()
-        def migrate(api, key, root, username):
-            if key == 51838:
-                # The real import path above saves a draft and reports missing extras.
-                text = "部分导入的草稿，人物待作者补入"
-            else:
-                text = "已完成的草稿"
-            article = root / f"content/posts/bangumi-index-{key}/index.md"
-            article.parent.mkdir(parents=True)
-            article.write_text(text)
-            return "created"
-        factory = Mock(return_value=object())
-        with patch.object(catalog, "import_index", side_effect=migrate) as run, redirect_stdout(StringIO()):
-            result = catalog.import_annual(self.root, factory)
-        self.assertEqual([call.args[1] for call in run.call_args_list], [42127, 51838, 66789])
-        self.assertTrue((self.root / "content/posts/bangumi-index-66789/index.md").is_file())
-        self.assertTrue((self.root / "content/posts/bangumi-index-51838/index.md").exists())
-        self.assertEqual(result["created"], [42127, 51838, 66789])
-        self.assertEqual(existing.read_bytes(), before)
-        factory.assert_called_once_with()
+        target = self.root / "content/posts/bangumi-index-86981/index.md"
+        target.write_text(target.read_text() + "\n[[bangumi:character:100656]]\n\n手写人物评语\n")
+        original = target.read_bytes()
+        with (patch("sys.argv", ["bangumi_catalog.py", "import", "https://bgm.tv/index/86981"]),
+              patch.object(bangumi, "ROOT", self.root),
+              patch.object(catalog, "prompt_token", return_value="test-token"),
+              patch.object(catalog, "ApiClient", return_value=FakeApi()),
+              redirect_stdout(StringIO()), redirect_stderr(StringIO()),
+              self.assertRaises(SystemExit) as error):
+            catalog.main()
+        self.assertEqual(error.exception.code, 2)
+        self.assertEqual(target.read_bytes(), original)
+        self.assertIn("手写人物评语", (self.root / ".work/bangumi-catalog/86981/changes.diff").read_text())
 
 
 if __name__ == '__main__':

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 import test from 'node:test';
 import {
-  EORA_DAYS_PER_YEAR, EORA_PERIODS, describeEoraDate, formatEoraDate, getEoraDate,
+  EORA_DAYS_PER_YEAR, EORA_PERIODS, EORA_WEEKDAYS, describeEoraDate, formatEoraDate, formatEoraWeekday, getEoraDate,
 } from '../site/lib/eora-calendar.ts';
 
 const at = value => getEoraDate(new Date(value));
@@ -66,14 +66,14 @@ test('逐个验证平年、闰年和世纪年的所有换日边界，无遗漏�
   }
 });
 
-test('月份、单日节日和三日节日使用各自的日期名称', () => {
-  assert.equal(formatEoraDate(at('2026-01-01T00:00:00+08:00')), 'New Year, 2026');
-  assert.equal(formatEoraDate(at('2026-07-02T12:00:00+08:00')), 'Mid Year, 2026');
+test('普通日期显示日月年，单日节日和三日节日只显示名称', () => {
+  assert.equal(formatEoraDate(at('2026-01-01T00:00:00+08:00')), 'New Year');
+  assert.equal(formatEoraDate(at('2026-07-02T12:00:00+08:00')), 'Mid Year');
   assert.equal(formatEoraDate(at('2026-12-12T12:00:00+08:00')), '3 Majivèrno, 2026');
-  assert.equal(formatEoraDate(at('2027-01-01T00:00:00+08:00')), 'New Year, 2027');
+  assert.equal(formatEoraDate(at('2027-01-01T00:00:00+08:00')), 'New Year');
   assert.match(describeEoraDate(at('2026-12-12T12:00:00+08:00')), /仲冬第 3 日/);
   const spring = at('2026-02-16T00:00:00+08:00');
-  assert.equal(formatEoraDate(spring), '2 Inprima, 2026');
+  assert.equal(formatEoraDate(spring), 'Inprima');
 });
 
 test('相同时刻不受运行电脑的时区影响', () => {
@@ -87,6 +87,28 @@ test('相同时刻不受运行电脑的时区影响', () => {
     return result.stdout;
   });
   assert.equal(new Set(results).size, 1);
+});
+
+test('每月按五日名称循环四周，节日只显示名称且不参与星期轮换', () => {
+  assert.deepEqual(EORA_WEEKDAYS, ['Godandag', 'Cönyngsdag', 'Mecwynsdag', 'Folcsdag', 'Rytlingsdag']);
+  for (const year of [2026, 2024, 2000, 2100]) {
+    let instant = Date.parse(`${year}-01-01T00:00:00+08:00`);
+    for (const period of EORA_PERIODS) {
+      const weekdays = [];
+      for (let day = 1; day <= period.days; day++) {
+        const current = at(instant);
+        weekdays.push(formatEoraWeekday(current));
+        if (period.kind === 'festival') assert.equal(formatEoraDate(current), period.name);
+        instant = current.nextChange;
+      }
+      assert.deepEqual(weekdays, period.kind === 'month'
+        ? [...EORA_WEEKDAYS, ...EORA_WEEKDAYS, ...EORA_WEEKDAYS, ...EORA_WEEKDAYS]
+        : Array(period.days).fill(''));
+    }
+    assert.equal(formatEoraWeekday(at(instant)), '');
+    assert.equal(formatEoraWeekday(at(at(instant).nextChange)), 'Godandag');
+  }
+  assert.equal(formatEoraWeekday(at('2026-12-14T15:00:00+08:00')), 'Rytlingsdag');
 });
 
 test('无效日期明确失败，早期年份不被误当作二十世纪', () => {

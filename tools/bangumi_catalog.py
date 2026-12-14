@@ -11,8 +11,8 @@ import difflib
 import hashlib
 import html
 import json
-from pathlib import Path
 import re
+from urllib.parse import urlsplit
 
 import bangumi
 from bangumi_auth import ApiClient, ApiError, prompt_token
@@ -38,6 +38,23 @@ class CatalogIncomplete(ValueError):
 def require(value, message):
     if not value:
         raise ValueError(message)
+
+
+def parse_index_id(value):
+    """Extract an index ID; only the fixed Bangumi API is used for requests."""
+    value = value.strip()
+    match = re.fullmatch(r"([1-9][0-9]*)", value)
+    if not match:
+        try:
+            parts = urlsplit(value)
+        except ValueError:
+            parts = None
+        if (parts and parts.scheme in {"http", "https"}
+                and parts.netloc in {"bangumi.tv", "bgm.tv", "chii.in"}):
+            match = re.fullmatch(r"/index/([1-9][0-9]*)/?", parts.path)
+    if not match or int(match[1]) >= 2**53:
+        raise argparse.ArgumentTypeError("请输入有效的目录编号或 Bangumi 目录 URL，例如 66789 或 https://bangumi.tv/index/66789")
+    return int(match[1])
 
 
 def timestamp(value):
@@ -252,46 +269,6 @@ def import_index(api, key, root, username="seiran", *, fetcher=None):
     return status
 
 
-def read_annual_plan(root):
-    plan = bangumi.read_json(root / "config/bangumi-annual-catalogs.json")
-    require(isinstance(plan, dict), "年度目录配置必须是 JSON 对象")
-    username = plan.get("username")
-    require(isinstance(username, str) and re.fullmatch(r"[A-Za-z0-9_-]+", username), "年度目录账号无效")
-    rows = plan.get("catalogs")
-    require(isinstance(rows, list) and rows, "年度目录清单不能为空")
-    years, keys = set(), set()
-    for row in rows:
-        require(isinstance(row, dict), "年度目录清单格式无效")
-        year, key = row.get("year"), row.get("index_id")
-        require(type(year) is int and 1900 <= year <= 9999 and year not in years, "年度目录年份无效或重复")
-        require(type(key) is int and 0 < key < 2**53 and key not in keys, "年度目录 ID 无效或重复")
-        years.add(year)
-        keys.add(key)
-    return plan
-
-
-def import_annual(root, api_factory, *, fetcher=None):
-    """Import only the explicit selection. Resume by keeping existing articles."""
-    plan = read_annual_plan(root)
-    api, created, kept = None, [], []
-    for row in plan["catalogs"]:
-        key, year = row["index_id"], row["year"]
-        target = root / f"content/posts/bangumi-index-{key}/index.md"
-        if target.is_file():
-            print(f"{year} 年度目录 {key}：已有 Markdown，保留。", flush=True)
-            kept.append(key)
-            continue
-        if api is None:
-            api = api_factory()  # One Token prompt for the whole batch, none when complete.
-        print(f"正在导入 {year} 年度目录 {key}…", flush=True)
-        status = import_index(api, key, root, plan["username"], **({"fetcher": fetcher} if fetcher else {}))
-        require(status != "candidate", f"目录 {key} 在导入期间已有本地文章；请检查候选差异")
-        created.append(key)
-    print(f"选定年度目录草稿处理完成：新增 {len(created)} 篇，保留已有 {len(kept)} 篇；没有遍历其他目录。")
-    print("如有未取得项，按导入提示手动补写；用 make preview 检查后，将需要发布文章的 draft 改为 false。")
-    return {"created": created, "kept": kept}
-
-
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     commands = cli.add_subparsers(dest="command", required=True)
@@ -299,9 +276,8 @@ def main():
     new.add_argument("title")
     new.add_argument("--slug")
     migrate = commands.add_parser("import", help="用个人 Token 将 Bangumi 目录导入为 Markdown")
-    migrate.add_argument("index_id", type=int)
+    migrate.add_argument("index_id", type=parse_index_id, metavar="ID_OR_URL", help="目录编号或 Bangumi 目录 URL")
     migrate.add_argument("--username", default="seiran")
-    commands.add_parser("annual", help="只补入配置中选定的年度目录；已有文章保留，一次输入 Token")
     args = cli.parse_args()
     try:
         if args.command == "new":
@@ -313,10 +289,8 @@ def main():
             content = header(args.title.strip(), slug, now()) + "\n这里写目录简介。\n\n<!-- 另起一行写 [[bangumi:作品ID]]；空一行后写这份目录的评语。 -->\n"
             save_markdown(content, target, bangumi.ROOT / ".work/bangumi-catalog")
             print(f"已创建草稿：{target}\n用 Typora 编辑；预览确认后将 draft 改为 false。")
-        elif args.command == "annual":
-            import_annual(bangumi.ROOT, lambda: ApiClient(prompt_token()), fetcher=Fetcher())
         else:
-            require(args.index_id > 0 and re.fullmatch(r"[A-Za-z0-9_-]+", args.username), "目录 ID 或账号无效")
+            require(re.fullmatch(r"[A-Za-z0-9_-]+", args.username), "账号无效")
             status = import_index(ApiClient(prompt_token()), args.index_id, bangumi.ROOT, args.username, fetcher=Fetcher())
             if status == "candidate":
                 cli.exit(2, "源目录与已有文章不同；请查看候选差异，原文章未覆盖。\n")

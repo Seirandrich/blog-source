@@ -88,6 +88,40 @@ make preview
 
 当前为修复 css-what 公告而设置了精确版本覆盖，并明确跳过 fsevents 的安装脚本，使用包内的 macOS 预编译模块。原因、兼容性检查与维护方式见[依赖维护](docs/dependencies.md)。
 
+## Markdown 音频播放器
+
+音频放在 `data/audio/`（可含子目录），在 Markdown 中独立一段写一行即可：
+
+```md
+[[audio:文件名.mp3]]
+
+[[audio:文件名.mp3|显示的歌名]]
+```
+
+路径以 `data/audio/` 为基准，也接受 `[[audio:/data/audio/文件名.mp3]]`；中文、空格和下划线直接写，无需 URL 编码。未指定歌名时使用去掉扩展名的文件名。支持 MP3、M4A、OGG、Opus、WAV、FLAC、AAC，实际能否解码取决于浏览器。代码块与行内代码中的示例保持原样。
+
+连续写多行、**中间不留空行**，就组成一个按书写顺序播放的列表：
+
+```md
+[[audio:Creedence_-_Fortunate_Son_ost_black_ops_(mp3.pm).mp3|Fortunate Son — Creedence Clearwater Revival]]
+[[audio:invisible-duranduran.mp3|INVISIBLE — Duran Duran]]
+```
+
+用空行隔开则仍是多个独立播放器；每行只写一个引用，列表与正文之间留空行。所有曲目都检查本地文件是否存在、路径与大小写，后面的歌曲缺失也会报告错误。整个列表不进入文章摘要、RSS 摘要或字数统计。
+
+About 和文章使用同一个 iDroid 磁带菜单播放器：顶部深色横条显示 `SELECTED CASSETTE TAPE`，下方透明背景单行显示当前 `曲名 — 艺术家`，再往下为进度条、时间和底部图标按键。标题过长时可在该行横向滚动。多曲目时点击深色横条展开列表，显示当前序号／总数；点选歌曲直接播放，列表随后收起。可用 Tab、回车／空格选择，列表内也支持上下方向键、Home／End 和 Esc。
+
+| 操作 | 单曲 | 多曲目列表 |
+| --- | --- | --- |
+| 左右双箭头 | 后退／前进 10 秒 | 上一首／下一首，保持当前播放或暂停状态 |
+| 一首结束 | 停止 | 自动接下一首，最后一首结束后停止 |
+| 循环按钮 | 单曲循环 | 列表循环，最后一首接回第一首 |
+| 停止按钮 | 当前曲目归零 | 当前曲目归零，保留选中的歌曲 |
+
+播放键只在按下时显示底色，松开恢复透明。静音在切歌后保留；同页播放另一个播放器会暂停前一个。点击播放或点选曲目后才加载音频，不自动预加载整个列表。某首播放失败时可重试或手动选择其他歌曲；禁用 JavaScript 时每首保留自己的原生控件。图标与样式保存在源码中，无需新依赖或音乐平台接口。
+
+`make preview` 直接提供本地音频，`make build` 将 `data/audio/` 中的音频原样复制到 `dist/audio/`，与网站一起发布；音频源文件须随源码提交。`make check` 检查引用是否存在、大小写和路径，正式构建也校验音频链接；播放器引用不进入首页／RSS 摘要或字数统计。
+
 ## 关于页字数统计
 
 关于页 `SOY YO` 图片下面自动汇总已发布文章正文与本地 Bangumi 短评：中文按汉字、英文按完整单词计数，英文缩写和连字符复合词各算一词。包括已发布的 `unlisted` 文章；草稿、测试样例、关于／友链正文、元信息、代码、公式、图片说明、网址、HTML 注释和 Bangumi 自动卡片资料不计入，目录中作者自己的评语照常计入。只统计本地 JSON 的短评正文，不计作品介绍、标签或评分；每条短评只计一次。
@@ -149,9 +183,8 @@ bash tools/env.sh run npm run drafts:publish -- --dry-run
 | `npm run preview` | 本地查看已构建的网站，默认读取 `dist/`；先构建，再启动，文件不会随源码修改自动重建 |
 | `npm run drafts:publish` | 将全部文稿的显式 `draft: true` 改为 `false`，列出修改文件 |
 | `npm run catalog:new -- "目录标题"` | 离线新建 Markdown 目录草稿，保存到 `content/posts/<slug>/index.md` |
-| `npm run catalog:sync -- 66789` | 从 Bangumi 同步指定目录；首次生成草稿，再次同步生成候选差异 |
+| `npm run catalog:sync -- 66789` | 按目录编号或 Bangumi 目录 URL 同步；首次生成草稿，再次同步生成候选差异 |
 | `npm run catalog:import -- 66789` | `catalog:sync` 的兼容名称，行为及参数完全相同 |
-| `npm run catalog:annual` | 按 `config/bangumi-annual-catalogs.json` 补入缺少的年度目录，跳过已有文章 |
 | `npm run bangumi:add -- 409344` | 按作品数字 ID 通过 API 下载资料 JSON 与本地封面，可一次给多个 ID |
 | `npm run bangumi:entity -- character:40182` | 下载指定作品、角色或人物的资料 JSON 和本地缩略图，打印 Markdown 引用 |
 | `npm run catalog:test` | 离线运行条目引用、目录导入、网页补齐和资料下载测试，使用测试数据，不请求个人 Token |
@@ -188,21 +221,17 @@ npm run drafts:publish
 npm run catalog:new -- "2026 年度作品记录" --slug annual-2026
 ```
 
-从 Bangumi 导入或重新核对单篇目录：
+从 Bangumi 导入或重新核对指定目录，传入编号或 URL：
 
 ```sh
 npm run catalog:sync -- 66789
+# 或使用目录链接：
+npm run catalog:sync -- https://bangumi.tv/index/66789
 ```
 
-`catalog:import` 是同一命令的兼容入口。两者可加 `--username seiran` 指定要验证的账号，默认就是 `seiran`，Token 与目录创建者需属于该账号。
+支持 `bangumi.tv`、`bgm.tv`、`chii.in` 的 HTTP／HTTPS 目录链接；链接中的查询参数和页内锚点不影响目录编号。只同步指定目录，不限定年份，也不自动遍历其他目录。
 
-按配置一次补入选定年度：
-
-```sh
-npm run catalog:annual
-```
-
-这三个联网入口在系统 Terminal 隐藏输入 Access Token，无需网页 Cookie；年度批量只在需要抓取时输入一次，所有文章已存在时不联网。配置当前选择 2022—2025 年，不会自动遍历其他目录。
+`catalog:import` 是同一命令的兼容入口。两者可加 `--username seiran` 指定要验证的账号，默认就是 `seiran`，Token 与目录创建者需属于该账号。命令在系统 Terminal 隐藏输入 Access Token，无需网页 Cookie。
 
 新导入的目录为 `draft: true`，默认 `tags: ["杂谈"]`。离线 `catalog:new` 的标签由作者填写。目录引用到本地收藏之外的作品时，会自动补下载独立资料与封面；未取得的人物或图片会提示待补，保存已经取得的内容。
 
@@ -263,7 +292,6 @@ npm run drafts:publish -- --help
 npm run catalog:new -- --help
 npm run catalog:sync -- --help
 npm run catalog:import -- --help
-npm run catalog:annual -- --help
 npm run bangumi:add -- --help
 npm run bangumi:entity -- --help
 npm run dev -- --help
@@ -300,7 +328,7 @@ npm run drafts:publish
 
 每页首篇的摘要自动取自正文，去掉图片、代码块和 HTML 标签，保留链接文字，最多 500 个可见字符。其他文章展示标题、日期、标签和已有头图；点击标题或首篇的“阅读全文”进入完整文章。
 
-全站抬头采用单行 DuckNest、栏目导航和右侧日历三区布局，日期下方展示最近一条 Bangumi 短评，点击可直达完整正文。日期直接显示 Eora 日、瓦利亚月名和公历年份（如 `3 Majivèrno, 2026`）：将现实的一年等比例映射到 334 天，自动处理闰年和月日、节日切换。全部计算在浏览器本地完成，无需日期服务或每日重新部署；日历数据和算法都随源码保存。规则与验证说明见 [Eora 日期](docs/eora-calendar.md)，整体风格见 [页面视觉约定](docs/visual-design.md)。
+全站抬头采用单行 DuckNest、栏目导航和右侧日历三区布局，日期下方展示最近一条 Bangumi 短评，点击可直达完整正文。普通日期显示 Eora 日、瓦利亚月名和公历年份，前面用较小、稍淡的字显示完整 Eld Aedyran 星期名，窄屏时星期另起一行，不显示悬停提示。将现实的一年等比例映射到 334 天，自动处理闰年和月日、节日切换；每月五日一周、循环四周，节日不参与星期轮换，节日期间只显示节日名称，不加星期、日数或年份。全部计算在浏览器本地完成，无需日期服务或每日重新部署；日历数据和算法都随源码保存。规则与验证说明见 [Eora 日期](docs/eora-calendar.md)，整体风格见 [页面视觉约定](docs/visual-design.md)。
 
 内容规则支持 `slug`、固定 `date`、可选 `title`、`tags`、`bgm`、`draft`、`cover`、`toc`、`unlisted` 和 `pinned`。省略 `title` 时，页面使用正文第一个一级标题。文章目录名与 URL 分离，URL 使用 `slug`。`unlisted: true` 保留直达页面，但不出现在首页或归档列表；它并不提供访问控制。`toc: true` 自动生成目录。新建文章工具和标签/作品索引页面尚待加入。
 
@@ -367,25 +395,50 @@ make clean
 
 ### Bangumi 本地数据
 
-Bangumi 手动抓取入口为 `make bangumi-sync`；在终端无回显输入个人 Token，普通构建不需要认证。
+短评随 Bangumi 已完成收藏一起同步。在系统 Terminal 的项目根目录运行下列命令，按提示输入个人 Access Token；输入不会显示，Token 不保存。普通预览和构建不需要认证。
 
 Bangumi 收藏库已有 781 条真实公开已完成收藏及 781 张本地缩略图，按作品 ID 保存为 `data/bangumi/<subject_id>.json`，可直接用文本编辑器查看。图片放在同一数据库的 `thumbnails/` 子目录，由 JSON 相对路径引用。本地仅保留这份文本库与图片，不常驻 SQL／SQLite 文件。运行 `make bangumi-check` 校验，`make bangumi-test` 验证同步与离线还原能力；测试用临时数据库自动清理。这两个命令不需要新依赖或联网。完整性与独立重建结果见 [首次导入验收](docs/bangumi-import-audit.md)，字段与早期样本见 [收藏库样本](docs/bangumi-sample.md)。
 
-运行 `make bangumi-new` 只新增本地缺少的 key；运行 `make bangumi-update` 对比当前已完成收藏并更新变化字段，也补入新增 key。`make bangumi-sync` 等同更新模式。两种模式都需要个人 Token，仅修改本地 JSON／缩略图并保存差异报告，不删除本地收藏或生成 SQL。短评列表及分类筛选直接读取文本库；长文章直接维护 `content/posts/` 中的 Markdown 和配图，通过 `bgm` 与正文引用关联作品。数据归属见 [架构说明](docs/architecture.md)，目录操作见 [目录说明](docs/bangumi-catalogs.md)。
+| 模式 | 命令 | 行为 |
+| --- | --- | --- |
+| 增量新增 | `make bangumi-new` | 只拉取本地没有的已完成收藏，已有条目的 JSON 与缩略图不变 |
+| 全量核对更新 | `make bangumi-update` | 核对全部当前已完成收藏，更新短评、评分、标签等变化，同时补入新增条目；未变化的记录不重写 |
+| 兼容入口 | `make bangumi-sync` | 等同 `make bangumi-update` |
 
-## 条目引用与年度目录
+**修改了旧短评，或给已有收藏补写短评时，使用 `make bangumi-update`。** 两种模式都以 Bangumi 来源为准，只同步当前已完成收藏；不会删除此次源站未出现的本地记录，不处理取消收藏或退出已完成状态。同步保存本地 JSON、缩略图和差异报告，不修改 Markdown 或美术素材，也不生成 SQL／SQLite。
 
-Markdown 中单独一段写 `[[bangumi:56706]]`，网页会显示本地封面与作品资料；在句子里使用则显示作品名称链接。下面直接写这份目录自己的评语即可，与收藏短评分开维护。
+中断后重新运行原命令可继续使用断点。若需要放弃分页缓存、重新抓取，添加 `FRESH=1`（增量命令同样支持）：
 
-角色使用 `[[bangumi:character:100656]]`，现实人物使用 `[[bangumi:person:ID]]`。目录导入可保存已发现人物的 JSON 与本地图片；也可以按 key 单独下载后自己写入目录。它们与作品使用独立编号空间，年度评语仍写在 Markdown。爱露纱蕾的真实资料与缩略图已经保存，人物数据不会混入作品评分统计。
+```sh
+make bangumi-update FRESH=1
+```
+
+`FRESH=1` 重新获取分页数据，已有且来源相同的有效封面仍会复用；不会清空本地收藏库。
+
+同步完成后运行 `make preview` 查看结果：启动时会从本地 JSON 全量重建收藏与短评；已运行的预览也会监听数据变化并刷新。运行 `make build` 生成正式 `dist/`。预览和构建只读取本地数据，不抓取 Bangumi；同步命令本身不会自动提交、推送或发布网站。
+
+短评列表及分类筛选直接读取文本库；长文章直接维护 `content/posts/` 中的 Markdown 和配图，通过 `bgm` 与正文引用关联作品。数据归属见 [架构说明](docs/architecture.md)，目录操作见 [目录说明](docs/bangumi-catalogs.md)。
+
+## 条目引用与目录同步
+
+Markdown 中单独一段写 `[[bangumi:56706]]`，网页会显示本地封面与作品资料；在句子里使用则显示作品名称链接。下面另起一段写这份目录自己的评语即可，与收藏短评分开维护。
+
+**连续放多张 Bangumi 卡片时，每个引用之间必须留至少一行空行**，让每个引用独占一段；只换行、不空行时，会渲染成同一段中的名称链接，不会生成独立卡片。引用与前后正文、评语之间也要留空行。例如：
+
+```md
+[[bangumi:56706]]
+
+[[bangumi:129094]]
+```
+
+这条空行规则同样适用于角色和现实人物卡片。多歌曲播放列表则由**不留空行**的连续 `[[audio:…]]` 组成；音频引用之间留空行会分成独立播放器，完整写法见 [Markdown 音频播放器](#markdown-音频播放器)。
+
+角色使用 `[[bangumi:character:100656]]`，现实人物使用 `[[bangumi:person:ID]]`。目录导入可保存已发现人物的 JSON 与本地图片；也可以按 key 单独下载后自己写入目录。它们与作品使用独立编号空间，目录评语仍写在 Markdown，人物数据不会混入作品评分统计。
 
 目录中的作品若没有本地已完成收藏记录，导入会自动取得作品资料与本地封面，保存到 `data/bangumi/subjects/<id>.json`，同样生成 `[[bangumi:作品ID]]` 卡片；不会为它编造收藏状态、评分或短评。之后有真实收藏记录时，卡片优先使用收藏资料。独立下载使用 `npm run bangumi:add -- 作品编号`，也兼容 `npm run bangumi:entity -- subject:作品编号`。
 
 ```sh
-# 在系统 Terminal、项目根目录执行；只补齐选定的 2022—2025 年度目录
-bash tools/env.sh run npm run catalog:annual
-
-# 单篇同步；目录抓不到的人物可稍后手动补入
+# 在系统 Terminal、项目根目录执行；编号也可换成 https://bangumi.tv/index/66789
 bash tools/env.sh run npm run catalog:sync -- 66789
 
 # 单独下载角色；现实人物将 key 写成 person:编号，也可直接使用 Bangumi 链接
@@ -395,9 +448,9 @@ bash tools/env.sh run npm run bangumi:entity -- character:100656
 bash tools/env.sh run npm run catalog:new -- "2026 年度作品记录"
 ```
 
-联网命令在 Terminal 隐藏输入个人 Access Token，不需要网页 Cookie；`catalog:new` 离线新建不需要凭证。目录数量差额或人物不可见只作提示，不再中断批量操作；草稿和清单明确记录待补情况。人物命令只写 JSON／缩略图与本次清单，成功后打印可复制的 Markdown 引用；单项失败保留旧数据并继续。
+联网命令在 Terminal 隐藏输入个人 Access Token，不需要网页 Cookie；`catalog:new` 离线新建不需要凭证。目录数量差额或人物不可见只作提示，仍保存已取得的作品和评语；终端、Markdown 注释和清单明确记录待补情况，人物可随后单独处理。人物命令只写 JSON／缩略图与本次清单，成功后打印可复制的 Markdown 引用；单项失败保留旧数据并继续。Token 无效、账号不符或作品 API 分页损坏仍停止。
 
-年度选择保存在 `config/bangumi-annual-catalogs.json`，不自动导入其他 Bangumi 目录。2022 年 10 项、2023 年 9 项（含爱露纱蕾）和 2025 年 6 项已导入为草稿。2024 已保存 6 个作品项目，另有 1 项待作者补入；本地缺少收藏的作品可通过重新同步自动取得资料和封面。批量命令保留已有文章，一次输入 Token 补入其余年份；需要刷新已有文章时使用 `catalog:sync` 并审阅候选差异。首次导入都写为 `draft: true`，用 `make preview` 检查后将需要发布的文章改为 `draft: false`。进度、单篇导入和重复导入差异处理见 [条目引用与 Markdown 目录](docs/bangumi-catalogs.md)。
+每次只同步给出的目录。本地缺少收藏的作品会自动取得独立资料和封面；已有文章保持原样，重新同步有差异时生成候选供审阅合并，保留作者手写的人物与评语。首次导入都写为 `draft: true`，默认标签为 `杂谈`，用 `make preview` 检查后将需要发布的文章改为 `draft: false`。详细规则见 [条目引用与 Markdown 目录](docs/bangumi-catalogs.md)。
 
 ## 下载遇到问题
 

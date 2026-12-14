@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "kind": "collection_sync",
+  "mode": "new",
+  "method": "api_with_collection_html_date",
+  "started_at": "2026-12-14T14:59:02+08:00",
+  "username": "seiran",
+  "scope": {
+    "subject_types": [
+      "book",
+      "anime",
+      "music",
+      "game",
+      "real"
+    ],
+    "status": "done",
+    "visibility": "public",
+    "logs": false,
+    "indices": false
+  },
+  "metadata_complete": true,
+  "media_complete": true,
+  "authenticated": true,
+  "api_pages": [
+    {
+      "path": "/v0/users/seiran/collections?subject_type=1&type=2&limit=50&offset=0",
+      "captured_at": "2026-12-14T14:59:04+08:00",
+      "count": 50
+    },
+    {
+      "path": "/v0/users/seiran/collections?subject_type=1&type=2&limit=50&offset=50",
+      "captured_at": "2026-12-14T14:59:06+08:00",
+      "count": 50
+    },
+    {
+      "path": "/v0/users/seiran/collections?subject_type=1&type=2&limit=50&offset=100",
+      "captured_at": "2026-12-14T14:59:07+08:00",
+      "count": 50
+    },
+    {
+      "path": "/v0/users/seiran/collections?subject_type=1&type=2&limit=50&offset=150",
+      "captured_at": "2026-12-14T14:59:09+08:00",
+      "count": 50
+    },
+    {
+      "path": "/v0/users/seiran/collections?subject_type=1&type=2&limit=50&offset=200",
+      "captured_at": "2026-12-14T14:59:10+08:00",
+      "count": 50
+    },
+    {
+      "path": "/v0/users/seiran/collections?subject_type=1&type=2&limit=50&offset=250",
+      "captured_at": "2026-12-14T14:59:10+08:00",
+      "count": 50
+    },
+    {
+      "path": "/v0/users/seiran/collections?subject_type=1&type=2&limit=50&offset=300",
+      "captured_at": "2026-12-14T14:59:12+08:00",
+      "count": 50
+    },
+    {
+      "path": "/v0/users/seiran/collections?subject_type=1&type=2&limit=50&offset=350",
+      "captured_at": "2026-12-14T14:59:13+08:00",
+      "count": 35
+    },
+    {
+      "path": "/v0/users/seiran/collections?subject_type=2&type=2&limit=50&offset=0",
+      "captured_at": "2026-12-14T14:59:21+08:00",
+      "count": 50
+    },
+    {
+      "path": "/v0/users/seiran/collections?subject_type=2&type=2&limit=50&offset=50",
+      "captured_at": "2026-12-14T14:59:22+08:00",
+      "count": 50
+    },
+    {
+      "path": "/v0/users/seiran/collections?subject_type=2&type=2&limit=50&offset=100",
+      "captured_at": "2026-12-14T14:59:23+08:00",
+      "count": 50
+    },
+    {
+      "path": "/v0/users/seiran/collections?subject_type=2&type=2&limit=50&offset=150",
+      "captured_at": "2026-12-14T14:59:24+08:00",
+      "count": 50
+    },
+    {
+      "path": "/v0/users/seiran/collections?subject_type=2&type=2&limit=50&offset=200",
+      "captured_at": "2026-12-14T14:59:25+08:00",
+      "count": 50
+    },
+    {
+      "path": "/v0/users/seiran/collections?subject_type=2&type=2&limit=50&offset=250",
+      "captured_at": "2026-12-14T14:59:27+08:00",
+      "count": 33
+    },
+    {
+      "path": "/v0/users/seiran/collections?subject_type=3&type=2&limit=50&offset=0",
+      "captured_at": "2026-12-14T14:59:31+08:00",
+      "count": 29
+    },
+    {
+      "path": "/v0/users/seiran/collections?subject_type=4&type=2&limit=50&offset=0",
+      "captured_at": "2026-12-14T14:59:32+08:00",
+      "count": 50
+    },
+    {
+      "path": "/v0/users/seiran/collections?subject_type=4&type=2&limit=50&offset=50",
+      "captured_at": "2026-12-14T14:59:34+08:00",
+      "count": 35
+    },
+    {
+      "path": "/v0/users/seiran/collections?subject_type=6&type=2&limit=50&offset=0",
+      "captured_at": "2026-12-14T14:59:35+08:00",
+      "count": 0
+    }
+  ],
+  "private_records_excluded": 0,
+  "api_web_field_differences": {
+    "rating": 0,
+    "tags": 0,
+    "comment": 0
+  },
+  "private_backup_complete": true,
+  "remote_record_count": 782,
+  "skipped_existing_records": 781,
+  "counts": {
+    "game": {
+      "expected": 85,
+      "collected": 85,
+      "api_total_including_private": 85
+    },
+    "book": {
+      "expected": 385,
+      "collected": 0,
+      "web_skipped": "no_new_subjects",
+      "api_total_including_private": 385
+    },
+    "anime": {
+      "expected": 283,
+      "collected": 0,
+      "web_skipped": "no_new_subjects",
+      "api_total_including_private": 283
+    },
+    "music": {
+      "expected": 29,
+      "collected": 0,
+      "web_skipped": "no_new_subjects",
+      "api_total_including_private": 29
+    },
+    "real": {
+      "expected": 0,
+      "collected": 0,
+      "web_skipped": "api_empty_collection",
+      "api_total_including_private": 0
+    }
+  },
+  "pages": [
+    {
+      "url": "https://bangumi.tv/game/list/seiran/collect",
+      "captured_at": "2026-12-14T14:59:38+08:00",
+      "count": 24
+    },
+    {
+      "url": "https://bangumi.tv/game/list/seiran/collect?page=2",
+      "captured_at": "2026-12-14T14:59:41+08:00",
+      "count": 24
+    },
+    {
+      "url": "https://bangumi.tv/game/list/seiran/collect?page=3",
+      "captured_at": "2026-12-14T14:59:43+08:00",
+      "count": 24
+    },
+    {
+      "url": "https://bangumi.tv/game/list/seiran/collect?page=4",
+      "captured_at": "2026-12-14T14:59:45+08:00",
+      "count": 13
+    }
+  ],
+  "record_count": 1,
+  "added_records": 1,
+  "changed_records": 0,
+  "unchanged_records": 0,
+  "updated_records": 1,
+  "changes": [
+    {
+      "subject_id": 276601,
+      "kind": "added"
+    }
+  ],
+  "downloaded_thumbnails": 1,
+  "reused_thumbnails": 0,
+  "pending_thumbnails": 0,
+  "pending_thumbnails_total": 0,
+  "pending_file": "pending-thumbnails.json",
+  "finished_at": "2026-12-14T14:59:49+08:00",
+  "artifacts": [
+    {
+      "subject_id": 276601,
+      "json_sha256": "ce0c979b8252bbee18ab7e97ab5fb0cf1762d82dfd4ec9e49ad493000ac0895d",
+      "thumbnail": {
+        "path": "thumbnails/276601.jpg",
+        "bytes": 34581,
+        "sha256": "8971920e39691d92c5e4d6a92cfdaceb06ff0dda277cb6e789f2aabfceb0b936"
+      }
+    }
+  ]
+}

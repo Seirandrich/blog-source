@@ -9,14 +9,13 @@
   },
   "scripts": {
     "dev": "BLOG_PREVIEW_SYNC=1 astro sync --force && astro dev --host 127.0.0.1",
-    "check": "node tools/check-content.mjs && node --test tools/test-calendar.mjs tools/test-bangumi-references.mjs tools/test-bangumi-reviews.mjs tools/test-publish-drafts.mjs tools/test-post-pagination.mjs tools/test-writing-stats.mjs && astro check",
+    "check": "node tools/check-content.mjs && node --test tools/test-calendar.mjs tools/test-bangumi-references.mjs tools/test-bangumi-reviews.mjs tools/test-publish-drafts.mjs tools/test-post-pagination.mjs tools/test-writing-stats.mjs tools/test-audio.mjs && astro check",
     "build": "npm run check && astro build",
     "preview": "node tools/warn-images.mjs && astro preview --host 127.0.0.1",
     "drafts:publish": "node tools/publish-drafts.mjs",
     "catalog:new": "bash tools/env.sh run python -B tools/bangumi_catalog.py new",
     "catalog:import": "bash tools/env.sh run python -B tools/bangumi_catalog.py import",
     "catalog:sync": "bash tools/env.sh run python -B tools/bangumi_catalog.py import",
-    "catalog:annual": "bash tools/env.sh run python -B tools/bangumi_catalog.py annual",
     "bangumi:add": "bash tools/env.sh run python -B tools/bangumi_add.py",
     "bangumi:entity": "bash tools/env.sh run python -B tools/bangumi_entities.py",
     "catalog:test": "node --test tools/test-bangumi-references.mjs && bash tools/env.sh run python -B tools/test-bangumi-catalog.py && bash tools/env.sh run python -B tools/test-bangumi-catalog-web.py && bash tools/env.sh run python -B tools/test-bangumi-entities.py"

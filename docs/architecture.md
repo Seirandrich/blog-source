@@ -47,7 +47,7 @@
 
 目录中的角色和人物使用 `[[bangumi:character:ID]]`、`[[bangumi:person:ID]]`；`bgm` 对应保存 `"character:ID"`、`"person:ID"`。这些资料分别存入 `data/bangumi/characters/`、`persons/`，缩略图用类型前缀集中存放。类型与 ID 联合标识一项资料，不伪造作品收藏、评分或完成状态。目录同步可自动获取已发现人物的资料和图片，也可通过 `npm run bangumi:entity -- character:ID`／`person:ID` 单独下载，再手动写入目录。独立下载不伪造来源目录，`catalog_ids` 可为空数组；角色评语留在目录 Markdown。
 
-Bangumi 目录也直接保存成 `content/posts/bangumi-index-<id>/index.md`，保留已取得项目的原始日期、顺序、逐项评语和来源。本批只选 2022—2025 年终总结，ID 清单在 `config/bangumi-annual-catalogs.json`；`npm run catalog:annual` 一次输入 Token 补入缺少的文章，已有文章保留。按作者最新要求，人物清单不可读时仍保存作品草稿，终端、Markdown 注释与清单明确记录未取得数量，作者可随后按 key 下载并补写。已知人物资料不可用时保留名称、链接和目录评语。人物缺项不再作为任务错误，但账号、认证及作品 API 分页错误仍停止。新导入是草稿，不自动发布；不会遍历其他目录。`npm run catalog:sync -- ID`（兼容 `catalog:import`）再次同步时只生成候选差异，不覆盖本地手写人物和评语。无需网页登录 Cookie。详情见 [条目引用与 Markdown 目录](bangumi-catalogs.md)。
+Bangumi 目录也直接保存成 `content/posts/bangumi-index-<id>/index.md`，保留已取得项目的原始日期、顺序、逐项评语和来源。`npm run catalog:sync -- URL或编号`（兼容 `catalog:import`）只同步作者指定的目录，不限定年份，不遍历其他目录。人物清单不可读时仍保存作品草稿，终端、Markdown 注释与清单明确记录未取得数量，作者可随后按 key 下载并补写。已知人物资料不可用时保留名称、链接和目录评语。人物缺项不作为任务错误，但账号、认证及作品 API 分页错误仍停止。新导入是草稿，默认标签为 `杂谈`，不自动发布；再次同步有差异时只生成候选，不覆盖本地手写人物和评语。无需网页登录 Cookie。详情见 [条目引用与 Markdown 目录](bangumi-catalogs.md)。
 
 ## Bangumi 数据归属
 
@@ -62,9 +62,11 @@ Bangumi 目录也直接保存成 `content/posts/bangumi-index-<id>/index.md`，�
 - 长文正文和配图由作者直接维护，不放入收藏库，也不另建长期日志正文库。收藏同步与目录导入不更新这些文章。
 - `make bangumi-new` 只处理运行开始时本地没有的 key，保护已有 JSON 与图片；`make bangumi-update` 逐字段比较当前已完成收藏，更新已有记录并补入新增项，不重写相同内容。`make bangumi-sync` 兼容更新模式，字段差异保存在导入清单中。本轮不处理取消收藏、退出已完成状态或历史状态追踪，不删除此次源站未出现的本地记录。分页核对失败不写正式库；图片下载失败则保存文本及待补清单，替换失败保留有效旧图。
 
-收藏 JSON、本地缩略图、schema、校验器和按需 SQL／SQLite 导出工具均随源码保存。日常同步与校验命令见 [README](../README.md#bangumi-本地数据)，年度目录及待补项目见 [目录说明](bangumi-catalogs.md)。
+收藏 JSON、本地缩略图、schema、校验器和按需 SQL／SQLite 导出工具均随源码保存。日常同步与校验命令见 [README](../README.md#bangumi-本地数据)，目录同步及待补项目见 [目录说明](bangumi-catalogs.md)。
 
 ## 页面目标
+
+音频源文件集中保存在 `data/audio/`，Markdown 独立一段使用 `[[audio:文件名.mp3]]` 或 `[[audio:文件名.mp3|歌名]]`。`site/lib/audio-references.mjs` 在编译时解析并校验本地路径，`site/components/AudioPlayers.astro` 提供全站共用的原生 audio 交互与样式。播放须点击触发，同页只播放一首；引用不参与摘要及字数统计。`site/lib/audio-integration.mjs` 在开发时支持音频分段请求，构建时将音频复制到 `dist/audio/`，不访问远端或转码。源音频、渲染器、脚本与样式一起随 Git 保存。
 
 友链 `/links/` 直接渲染 `content/friends/index.md`。名称、网址、简介和顺序均在 Markdown 列表中维护，头像放在同目录的 `thumbnails/`，以相对路径引用；一项先写头像段落，再写名称链接与换行后的简介。页面显示左侧头像、右侧名称链接与一行简介。友链是独立页面，不要求文章发布日期，不进入文章、归档或批量转正式命令。构建不访问友链站点或远端头像。
 

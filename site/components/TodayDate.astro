@@ -1,13 +1,18 @@
-<div class="today-date" aria-label="今日日期">
-  <time id="site-today" class="visually-hidden" title="北京时间"></time>
-  <span id="site-eora" class="eora-date" hidden></span>
-</div>
+<a class="today-date" href="https://pillarsofeternity.fandom.com/wiki/Anni_Iroccio" target="_blank" rel="noopener noreferrer">
+  <time id="site-today" class="visually-hidden"></time>
+  <div class="eora-line">
+    <span id="site-eora-weekday" class="eora-weekday" hidden></span>
+    <span id="site-eora" class="eora-date" hidden></span>
+  </div>
+  <span class="visually-hidden">（在新标签页查看 Anni Iroccio 日历）</span>
+</a>
 
 <script>
-  import { describeEoraDate, formatEoraDate, getEoraDate } from '../lib/eora-calendar';
+  import { formatEoraDate, formatEoraWeekday, getEoraDate } from '../lib/eora-calendar';
 
   const today = document.querySelector<HTMLTimeElement>('#site-today');
   const eora = document.querySelector<HTMLElement>('#site-eora');
+  const weekday = document.querySelector<HTMLElement>('#site-eora-weekday');
   const formatter = new Intl.DateTimeFormat('zh-CN', {
     timeZone: 'Asia/Shanghai',
     year: 'numeric',
@@ -18,7 +23,7 @@
 
   function updateDate() {
     window.clearTimeout(timer);
-    if (!today || !eora) return;
+    if (!today || !eora || !weekday) return;
     const now = new Date();
     const parts = formatter.formatToParts(now);
     const part = (type: Intl.DateTimeFormatPartTypes) => parts.find(item => item.type === type)!.value;
@@ -30,8 +35,9 @@
 
     // Eora may change dates while the Gregorian date stays the same.
     const eoraDate = getEoraDate(now);
+    weekday.textContent = formatEoraWeekday(eoraDate);
+    weekday.hidden = !weekday.textContent;
     eora.textContent = formatEoraDate(eoraDate);
-    eora.title = `${describeEoraDate(eoraDate)} · 北京时间 ${formatter.format(now)}`;
     eora.hidden = false;
 
     const nextMidnight = Date.parse(`${date}T00:00:00+08:00`) + 86_400_000;
@@ -57,12 +63,35 @@
     line-height: 1.3;
     letter-spacing: 0.025em;
     text-align: right;
+    color: inherit;
+    text-decoration: none;
     font-variant-numeric: lining-nums proportional-nums;
+  }
+  .today-date:hover .eora-date, .today-date:focus-visible .eora-date {
+    text-decoration: underline;
+    text-decoration-color: var(--line);
+  }
+  .eora-line {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: flex-end;
+    gap: 0.15rem 0.55em;
+    min-width: 0;
+  }
+  .eora-weekday {
+    color: var(--muted);
+    font-size: 0.6em;
+    line-height: 1.3;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
   }
   .eora-date {
     color: var(--ivory);
+    min-width: 0;
   }
   @media (max-width: 760px) {
     .today-date { font-size: clamp(1.15rem, 4.3vw, 1.65rem); min-height: 4.25rem; }
+    .eora-line { flex-direction: column; align-items: flex-end; }
   }
 </style>

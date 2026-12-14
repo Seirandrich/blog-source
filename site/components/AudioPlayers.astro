@@ -1,0 +1,167 @@
+<script>
+  import { createAudioPlayback } from '../lib/audio-playback';
+
+  const players = document.querySelectorAll<HTMLElement>('[data-audio-player]');
+  const allAudio = document.querySelectorAll<HTMLAudioElement>('[data-audio-player] audio');
+  const time = (seconds: number) => `${String(Math.floor(seconds / 60)).padStart(2, '0')}:${String(Math.floor(seconds % 60)).padStart(2, '0')}`;
+  for (const player of players) {
+    const audios = [...player.querySelectorAll('audio')];
+    const sources = player.querySelector<HTMLElement>('.audio-sources');
+    const button = player.querySelector<HTMLButtonElement>('.audio-toggle');
+    const stop = player.querySelector<HTMLButtonElement>('.audio-stop');
+    const rewind = player.querySelector<HTMLButtonElement>('.audio-rewind');
+    const forward = player.querySelector<HTMLButtonElement>('.audio-forward');
+    const repeat = player.querySelector<HTMLButtonElement>('.audio-repeat');
+    const mute = player.querySelector<HTMLButtonElement>('.audio-mute');
+    const progress = player.querySelector<HTMLInputElement>('.audio-progress');
+    const clock = player.querySelector<HTMLElement>('.audio-time');
+    const titleLine = player.querySelector<HTMLElement>('.audio-title');
+    const error = player.querySelector<HTMLElement>('.audio-error');
+    const controls = player.querySelector<HTMLElement>('.audio-controls');
+    const transport = player.querySelector<HTMLElement>('.audio-transport');
+    const playlist = player.querySelector<HTMLDetailsElement>('.audio-playlist');
+    const summary = playlist?.querySelector('summary');
+    const counter = playlist?.querySelector('.audio-track-count');
+    const trackButtons = [...player.querySelectorAll<HTMLButtonElement>('.audio-track')];
+    const multiple = audios.length > 1;
+    // An older cached article must not break every player on the page.
+    if (!audios.length || !sources || !button || !stop || !rewind || !forward || !repeat || !mute || !progress || !clock || !titleLine || !error || !controls) continue;
+    if (multiple && (!playlist || !summary || !counter || trackButtons.length !== audios.length)) continue;
+    let playback: ReturnType<typeof createAudioPlayback>;
+    const update = () => {
+      const audio = audios[playback.index];
+      const title = audio.getAttribute('aria-label') ?? '';
+      const playing = !audio.paused && !audio.ended;
+      player.dataset.state = playback.failed ? 'error' : audio.ended ? 'end' : playing ? (audio.readyState < 3 ? 'loading' : 'playing') : audio.currentTime > 0 ? 'paused' : 'ready';
+      player.dataset.trackIndex = String(playback.index);
+      button.dataset.playing = String(playing);
+      button.setAttribute('aria-label', `${playing ? '暂停' : '播放'} ${title}`);
+      stop.setAttribute('aria-label', `停止 ${title}`);
+      progress.setAttribute('aria-label', `${title} 播放进度`);
+      transport?.setAttribute('aria-label', `${title} 播放控制`);
+      if (titleLine.textContent !== title) {
+        titleLine.textContent = title;
+        titleLine.scrollLeft = 0;
+      }
+      repeat.setAttribute('aria-pressed', String(playback.repeat));
+      mute.setAttribute('aria-pressed', String(audio.muted));
+      mute.setAttribute('aria-label', audio.muted ? '取消静音' : '静音');
+      player.dataset.muted = String(audio.muted);
+      const duration = Number.isFinite(audio.duration) ? audio.duration : 0;
+      progress.disabled = !duration;
+      rewind.disabled = multiple ? playback.index === 0 && !playback.repeat : !duration;
+      forward.disabled = multiple ? playback.index === audios.length - 1 && !playback.repeat : !duration;
+      progress.max = String(duration || 100);
+      progress.value = String(audio.currentTime);
+      progress.style.setProperty('--played', `${duration ? audio.currentTime / duration * 100 : 0}%`);
+      progress.setAttribute('aria-valuetext', `${time(audio.currentTime)} / ${duration ? time(duration) : '时长待加载'}`);
+      clock.textContent = `${time(audio.currentTime)}/${duration ? time(duration) : '--:--'}`;
+      error.hidden = !playback.failed;
+      if (counter) counter.textContent = `${String(playback.index + 1).padStart(2, '0')} / ${String(audios.length).padStart(2, '0')}`;
+      summary?.setAttribute('aria-label', `选择曲目，当前第 ${playback.index + 1} 首，共 ${audios.length} 首：${title}`);
+      trackButtons.forEach((track, index) => track.setAttribute('aria-current', String(index === playback.index)));
+    };
+    playback = createAudioPlayback(audios, {
+      onChange: update,
+      onPlay(source) { for (const other of allAudio) if (other !== source) other.pause(); },
+    });
+    error.textContent = multiple ? '这首音频暂时无法播放，请重试或选择其他曲目。' : '音频暂时无法播放，请重试。';
+    button.addEventListener('click', () => { void playback.toggle(); });
+    stop.addEventListener('click', playback.stop);
+    rewind.addEventListener('click', () => { void playback.skip(-1); });
+    forward.addEventListener('click', () => { void playback.skip(1); });
+    repeat.addEventListener('click', playback.toggleRepeat);
+    mute.addEventListener('click', playback.toggleMute);
+    progress.addEventListener('input', () => playback.seek(Number(progress.value)));
+    trackButtons.forEach((track, index) => {
+      track.addEventListener('click', () => {
+        void playback.select(index);
+        if (playlist) playlist.open = false;
+        summary?.focus();
+      });
+    });
+    playlist?.addEventListener('keydown', event => {
+      if (event.key === 'Escape') {
+        playlist.open = false;
+        summary?.focus();
+        return;
+      }
+      const index = trackButtons.indexOf(event.target as HTMLButtonElement);
+      if (index < 0 || !['ArrowDown', 'ArrowUp', 'Home', 'End'].includes(event.key)) return;
+      event.preventDefault();
+      const next = event.key === 'Home' ? 0 : event.key === 'End' ? trackButtons.length - 1 : (index + (event.key === 'ArrowDown' ? 1 : -1) + trackButtons.length) % trackButtons.length;
+      trackButtons[next].focus();
+    });
+    if (multiple && playlist) {
+      player.querySelector<HTMLElement>('.audio-single-selection')!.hidden = true;
+      playlist.hidden = false;
+    }
+    controls.hidden = false;
+    sources.hidden = true;
+    for (const audio of audios) { audio.controls = false; audio.hidden = true; }
+    update();
+  }
+</script>
+
+<style is:global>
+  .audio-player {
+    --tape-ink: #c0f3f5;
+    --tape-muted: #9fc6cf;
+    --tape-track: rgb(120 190 206 / 0.18);
+    width: 100%; max-width: 32rem; margin: 1.5rem 0; padding: 0.85rem 1rem 0.35rem;
+    background: radial-gradient(circle, rgb(153 221 230 / 0.09) 0.6px, transparent 0.9px) 0 0 / 12px 12px, linear-gradient(115deg, rgb(13 55 69 / 0.5), rgb(13 55 69 / 0.18));
+    color: var(--tape-ink); font-size: 0.875rem; line-height: 1.35;
+  }
+  .audio-title { display: block; margin: 0.35rem 0 0; padding: 0.12rem 0.55rem; background: transparent; color: var(--tape-ink); font-size: 1rem; font-weight: 500; line-height: 1.4; white-space: nowrap; overflow-x: auto; scrollbar-width: thin; }
+  .audio-selection { padding: 0.35rem 0.55rem; background: rgb(13 36 46 / 0.55); color: var(--tape-muted); font-size: 0.8rem; line-height: 1.4; }
+  .audio-playlist { margin: 0; padding: 0; }
+  .audio-playlist summary { display: flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; list-style: none; cursor: pointer; }
+  .audio-playlist summary::-webkit-details-marker { display: none; }
+  .audio-playlist summary:hover { color: var(--tape-ink); }
+  .audio-playlist summary:focus-visible { outline-offset: -3px; }
+  .audio-track-count { margin-left: auto; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .audio-playlist .audio-icon-expand { width: 1rem; height: 1rem; }
+  .audio-playlist[open] .audio-icon-expand { transform: rotate(180deg); }
+  .audio-player .audio-track-list { max-height: 15rem; overflow-y: auto; margin: 0; padding: 0.2rem 0; list-style: none; background: rgb(13 36 46 / 0.35); scrollbar-width: thin; }
+  .audio-player .audio-track-list li { margin: 0; }
+  .audio-track { display: flex; align-items: baseline; gap: 0.75rem; width: 100%; min-height: 2.75rem; padding: 0.65rem 0.55rem; border: 0; border-radius: 0; background: transparent; color: var(--tape-muted); font: inherit; text-align: left; overflow-wrap: anywhere; cursor: pointer; }
+  .audio-track[aria-current='true'] { background: var(--tape-ink); color: #183d49; }
+  .audio-track:hover:not([aria-current='true']) { background: var(--tape-track); color: var(--tape-ink); }
+  .audio-track:focus-visible { outline-offset: -3px; }
+  .audio-track-number { flex-shrink: 0; font-variant-numeric: tabular-nums; }
+  .audio-native-title { display: block; padding: 0.12rem 0.55rem; }
+  .audio-player audio { display: block; width: 100%; margin: 0.75rem 0 0.5rem; }
+  .audio-player [hidden] { display: none; }
+  .audio-timeline { display: flex; align-items: center; gap: 0.65rem; margin-top: 0.45rem; }
+  .audio-icon { display: block; width: 1.5rem; height: 1.5rem; flex-shrink: 0; }
+  .audio-speaker { flex-shrink: 0; padding-left: 0.25rem; }
+  .audio-progress { --played: 0%; appearance: none; flex: 1; min-width: 0; height: 2.75rem; margin: 0; border: 0; border-radius: 0; padding: 0; background: transparent; color: var(--tape-ink); cursor: pointer; }
+  .audio-progress::-webkit-slider-runnable-track { height: 0.45rem; background: linear-gradient(to right, var(--tape-ink) var(--played), var(--tape-track) var(--played)); }
+  .audio-progress::-moz-range-track { height: 0.45rem; background: var(--tape-track); }
+  .audio-progress::-moz-range-progress { height: 0.45rem; background: var(--tape-ink); }
+  .audio-progress::-webkit-slider-thumb { appearance: none; width: 3px; height: 0.45rem; border: 0; border-radius: 0; background: transparent; }
+  .audio-progress::-moz-range-thumb { width: 3px; height: 0.45rem; border: 0; border-radius: 0; background: transparent; }
+  .audio-progress:enabled:hover::-webkit-slider-thumb, .audio-progress:focus-visible::-webkit-slider-thumb { background: #fff; }
+  .audio-progress:enabled:hover::-moz-range-thumb, .audio-progress:focus-visible::-moz-range-thumb { background: #fff; }
+  .audio-progress:disabled { cursor: default; }
+  .audio-time { color: var(--tape-muted); font-family: ui-monospace, 'SFMono-Regular', Consolas, monospace; font-size: 0.875rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .audio-transport { display: flex; justify-content: flex-end; align-items: center; gap: 0.3rem; }
+  .audio-transport button { display: inline-flex; justify-content: center; align-items: center; flex: 0 1 2.75rem; min-width: 0; min-height: 2.75rem; padding: 0; border: 0; border-radius: 0; background: transparent; color: var(--tape-ink); }
+  .audio-transport button { cursor: pointer; }
+  .audio-transport button:enabled:hover { color: #ddffff; }
+  .audio-transport button:enabled:active { background: rgb(13 36 46 / 0.55); color: #ddffff; }
+  .audio-repeat[aria-pressed='true'], .audio-mute[aria-pressed='true'] { background: rgb(170 229 237 / 0.16); color: #ddffff; }
+  .audio-transport button:focus-visible { outline-offset: -3px; }
+  .audio-transport button:disabled { opacity: 0.35; cursor: default; }
+  .audio-repeat[aria-pressed='false'] { opacity: 0.45; }
+  .audio-player .audio-icon-pause, .audio-player .audio-icon-muted { display: none; }
+  .audio-toggle[data-playing='true'] .audio-icon-play, .audio-player[data-muted='true'] .audio-icon-volume { display: none; }
+  .audio-toggle[data-playing='true'] .audio-icon-pause, .audio-player[data-muted='true'] .audio-icon-muted { display: block; }
+  .audio-error { display: block; padding: 0.4rem 0.5rem; color: var(--tape-muted); font-size: 0.8rem; }
+  @media (max-width: 420px) {
+    .audio-player { padding: 0.75rem 0.65rem 0.25rem; }
+    .audio-timeline { gap: 0.5rem; }
+    .audio-time { font-size: 0.75rem; }
+    .audio-transport { gap: 0.15rem; }
+  }
+</style>

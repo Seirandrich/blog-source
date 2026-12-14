@@ -15,7 +15,7 @@
 - 收藏同步分为 `make bangumi-new`（仅新增本地没有的 key）与 `make bangumi-update`（比较并更新当前已完成收藏，含新增）。后者以 Bangumi 来源字段覆盖本地收藏 JSON，记录字段差异；未变化文件不重写，不删除源站此次未出现的本地记录。`make bangumi-sync` 是更新模式的兼容入口。两种模式都不修改 Markdown 或美术素材。
 - 正文和目录以 `[[bangumi:作品ID]]` 引用本地收藏。独立一段生成带本地封面的作品卡片，行内生成名称链接；普通 Markdown 链接不自动转卡片。目录正文、顺序和逐项评语保存在 Markdown，通过 `npm run catalog:new`／`catalog:import` 管理；再次导入有差异时仅生成候选，不覆盖改文。构建须把被引用 JSON 纳入内容缓存摘要，规则见 `docs/bangumi-catalogs.md`。
 - 角色引用使用 `[[bangumi:character:ID]]`，现实人物使用 `[[bangumi:person:ID]]`；`bgm` 可混合数字作品 ID 与 `"character:ID"`／`"person:ID"`。按作者最新要求，目录 API 未返回人物或网页不可读时，保存已取得的作品与评语为草稿，在终端、Markdown 注释和导入清单明确记录未取得数量，正常继续，不猜测缺项身份，也不声称完整迁移。已知人物资料抓取失败时保留有效旧卡片或名称链接与目录评语。人物单独下载失败同样提示、记录并跳过；Token 无效、账号不符或作品 API 分页损坏仍停止。作者随后按 key 下载人物并手动写入目录；再次同步不覆盖这些手写内容。无需网页 Cookie。
-- 本轮 Bangumi 目录只迁移 2022—2025 年终总结，年份与 ID 在 `config/bangumi-annual-catalogs.json`。`npm run catalog:annual` 只补入这份清单中尚未存在的文章，不自动遍历其他目录；首次导入为草稿。`catalog:sync`／`catalog:import`／`catalog:annual` 新生成的 Bangumi 目录草稿或候选默认带主题标签 `杂谈`；已有文章与手写标签仍按不覆盖规则保留。
+- Bangumi 目录只按作者提供的 URL 或目录编号，通过 `npm run catalog:sync -- URL或编号` 同步，兼容入口为 `catalog:import`；不限定年份，不自动遍历其他目录。尽可能保存已取得的作品、顺序和评语，未取得的人物由作者随后单独下载并手动补入。首次导入为草稿，新生成的草稿或候选默认带主题标签 `杂谈`；已有文章与手写标签仍按不覆盖规则保留。
 - 新增、修改和删除的源码及素材应作为完整变更纳入版本管理；未提交的工作区只能在本机重建，不能声称远端已保存。
 - Bangumi 长文章直接维护 `content/posts/` 中的 Markdown 与同目录图片，不设计日志抓取或同步流程。保留文章中的来源元信息、发布日期及作品关联；关联作品在文末 `## 关联条目` 下按原顺序以独立段落 `[[bangumi:作品ID]]` 展示。本地缺少的作品先补资料与封面，不伪造收藏状态，不另建日志正文库。
 - 重建步骤、平台支持范围、验收标准及提交／推送／发布的区别见 `docs/rebuild.md`；修改构建链路时同步维护该文档。

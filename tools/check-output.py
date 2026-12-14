@@ -78,7 +78,7 @@ class Assets(HTMLParser):
                 self.pagination_links.append(data)
             if data.get("aria-current") == "page":
                 self.pagination_current.append(data.get("aria-label"))
-        if tag in ("img", "script", "source") and data.get("src"):
+        if tag in ("img", "script", "source", "audio") and data.get("src"):
             self.urls.append(data["src"])
         if tag == "img":
             self.image_attributes.append(data)

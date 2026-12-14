@@ -2,6 +2,10 @@
 export const EORA_DAYS_PER_YEAR = 334;
 export const BEIJING_OFFSET_MS = 8 * 60 * 60 * 1000;
 
+export const EORA_WEEKDAYS = [
+  'Godandag', 'Cönyngsdag', 'Mecwynsdag', 'Folcsdag', 'Rytlingsdag',
+] as const;
+
 export const EORA_PERIODS = [
   { name: 'New Year', label: '新年', days: 1, kind: 'festival' },
   { name: 'Fonivèrno', label: '深冬', days: 20, kind: 'month' },
@@ -73,10 +77,14 @@ export function getEoraDate(date: Date): EoraDate {
 }
 
 export function formatEoraDate(date: EoraDate): string {
-  const label = date.period.days === 1
-    ? date.period.name
-    : `${date.dayOfPeriod} ${date.period.name}`;
-  return `${label}, ${date.gregorianYear}`;
+  if (date.period.kind === 'festival') return date.period.name;
+  return `${date.dayOfPeriod} ${date.period.name}, ${date.gregorianYear}`;
+}
+
+/** Each 20-day month has four weeks; festivals sit outside the weekday cycle. */
+export function formatEoraWeekday(date: EoraDate): string {
+  if (date.period.kind !== 'month') return '';
+  return EORA_WEEKDAYS[(date.dayOfPeriod - 1) % EORA_WEEKDAYS.length];
 }
 
 export function describeEoraDate(date: EoraDate): string {

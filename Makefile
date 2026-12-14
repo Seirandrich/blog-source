@@ -10,9 +10,8 @@ help:
 	@printf '%s\n' 'make bangumi-new    只抓取本地没有的 key；已有 JSON 与缩略图不变' 'make bangumi-update 核对当前已完成收藏并更新差异（含新增），保留本地旧收藏' 'make bangumi-sync   等同 bangumi-update；输入 Token，可重跑续传'
 	@printf '%s\n' 'make bangumi-check  离线校验 Bangumi JSON 收藏库' 'make bangumi-test   离线验证同步与还原能力；临时数据库自动清理'
 	@printf '%s\n' 'npm run catalog:new -- "目录标题"  新建 Markdown 目录草稿（先 make shell）' 'npm run catalog:import -- 86981  输入 Token 导入 Bangumi 目录；已有文章保留'
-	@printf '%s\n' 'npm run catalog:annual  只补齐选定的 2022—2025 年度目录；一次输入 Token'
 	@printf '%s\n' 'npm run drafts:publish  将全部文稿的 draft: true 改为 false；加 -- --dry-run 只列出清单'
-	@printf '%s\n' 'npm run catalog:sync -- 66789  同步单篇目录；缺少人物时提示并保存草稿，不覆盖已有文章' 'npm run bangumi:entity -- character:100656  下载角色／人物 JSON 和缩略图，再手动写入 Markdown'
+	@printf '%s\n' 'npm run catalog:sync -- 66789  按编号或 Bangumi 目录 URL 同步；缺少人物时提示并保存草稿，不覆盖已有文章' 'npm run bangumi:entity -- character:100656  下载角色／人物 JSON 和缩略图，再手动写入 Markdown'
 	@printf '%s\n' 'make clean   一键清理临时文件和缓存，保留源码、依赖及运行中的预览' 'make clean DRY_RUN=1  只列出清理清单，不删除文件'
 	@printf '%s\n' 'make setup   下载并安装项目内的 Node.js、uv、Python' 'make doctor  检查版本和运行能力（不联网）' 'make shell   进入项目终端；exit 退出' 'make deps    安装网站依赖；首次生成锁文件，之后按锁文件安装' 'make preview 启动本地开发预览' 'make check   检查内容、图片上限、Astro 和 TypeScript' 'make build   检查并构建静态网站到 dist/' 'make serve   预览已经构建好的 dist/' 'make smoke   构建草稿样例并检查 Markdown 和图片' 'make audit   获取 npm 审计明细，不修改依赖' 'make image INPUT=原图 OUTPUT=输出路径  压缩到 3 MB 以内（输出不带扩展名）'
 

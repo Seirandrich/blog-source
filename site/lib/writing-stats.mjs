@@ -1,4 +1,5 @@
 import { markdownToHtml, htmlToHast } from 'satteri';
+import { stripAudioReferences } from './audio-references.mjs';
 
 // Brandon Adler, 2015-02-18: the first game's localization exceeded 700k
 // words before release. This is a rounded comparison, not an exact script count.
@@ -37,7 +38,7 @@ export function countChineseAndEnglish(text) {
 export function countMarkdownWriting(markdown) {
   // Parse the complete HTML fragment so inline raw HTML also respects hidden
   // elements. Do not run site plugins that add Bangumi cards or image fallbacks.
-  const { html } = markdownToHtml(markdown, { features: { math: true, smartPunctuation: false } });
+  const { html } = markdownToHtml(stripAudioReferences(markdown), { features: { math: true, smartPunctuation: false } });
   return countChineseAndEnglish(plainText(htmlToHast(html, { fragment: true })));
 }
 

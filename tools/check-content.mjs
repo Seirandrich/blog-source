@@ -5,6 +5,7 @@ import { walk, parseMarkdown } from './lib/content.mjs';
 import { imagePattern, MAX_IMAGE_BYTES } from './lib/images.mjs';
 import { collectBangumiReferences, parseBangumiKey, readBangumiItem } from '../site/lib/bangumi-references.mjs';
 import { markdownImages, resolveContentImage } from '../site/lib/image-fallback.mjs';
+import { collectAudioReferences, resolveAudio } from '../site/lib/audio-references.mjs';
 
 const project = process.cwd();
 const roots = ['content', 'media', 'data/bangumi', 'site/public', 'tools/fixtures/posts'];
@@ -49,6 +50,9 @@ for (const file of files.filter(file => (file.startsWith('content/') || file.sta
     errors.push(`${file}: date 必须是含时区的固定日期。`);
   }
   const ast = markdownToMdast(body, { features: { math: true } });
+  try {
+    for (const { address } of collectAudioReferences(ast, body)) resolveAudio(address);
+  } catch (error) { errors.push(`${file}: ${error.message}`); }
   try {
     if (data.bgm !== undefined && !Array.isArray(data.bgm)) throw new Error(`${file}: bgm 必须是 key 数组。`);
     for (const key of new Set([...(data.bgm ?? []), ...collectBangumiReferences(ast, file)])) {

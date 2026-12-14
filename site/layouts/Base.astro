@@ -5,6 +5,7 @@ import SiteLogo from '../components/SiteLogo.astro';
 import TodayDate from '../components/TodayDate.astro';
 import LatestReview from '../components/LatestReview.astro';
 import SiteSearch from '../components/SiteSearch.astro';
+import AudioPlayers from '../components/AudioPlayers.astro';
 import calendarFont from '../../media/fonts/eb-garamond.ttf?url';
 import wordmarkFont from '../../media/fonts/TrajanPro-Regular.ttf?url';
 import fallbackImage from '../../media/shared/cute-carlotta-placeholder.jpg?url';
@@ -56,6 +57,7 @@ const navigation = [
     </header>
     <SiteSearch />
     <main id="main" class:list={['site-main', { 'site-main-wide': wide }]}><slot /></main>
+    <AudioPlayers />
     <footer class="site-footer" lang="en">
       <div class="footer-credit"><span>DuckNest</span><span>Built with Astro</span></div>
       <p class="footer-motto">THAT AGONY IS YOUR TRIUMPH</p>

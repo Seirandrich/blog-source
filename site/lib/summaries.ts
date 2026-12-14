@@ -1,6 +1,7 @@
 import type { CollectionEntry } from 'astro:content';
 import { markdownToMdast, htmlToHast, type MdastNode, type HastNode } from 'satteri';
 import { bangumiReferenceText } from './bangumi-references.mjs';
+import { stripAudioReferences } from './audio-references.mjs';
 
 const omitted = new Set(['image', 'imageReference', 'code', 'definition', 'footnoteDefinition', 'footnoteReference', 'yaml', 'toml']);
 const blocks = new Set(['root', 'blockquote', 'list', 'listItem', 'table', 'tableRow']);
@@ -34,7 +35,7 @@ export function postTitle(entry: CollectionEntry<'posts'>): string {
 }
 
 export function postExcerpt(markdown: string, title: string, limit = 500): string {
-  const tree = markdownToMdast(markdown, { features: { math: true } });
+  const tree = markdownToMdast(stripAudioReferences(markdown), { features: { math: true } });
   // A repeated article title should not take up space in the body excerpt.
   const body = tree.children.filter(node => !(node.type === 'heading' && node.depth === 1 && normalized(plainText(node)) === title));
   const text = normalized(body.map(plainText).join(' '));

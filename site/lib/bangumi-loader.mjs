@@ -19,6 +19,7 @@ export function bangumiGlob(options) {
       const directory = path.join(root, 'data/bangumi');
       const renderer = fs.readFileSync(path.join(root, 'site/lib/bangumi-references.mjs'), 'utf8');
       const imageRenderer = fs.readFileSync(path.join(root, 'site/lib/image-fallback.mjs'), 'utf8');
+      const audioRenderer = fs.readFileSync(path.join(root, 'site/lib/audio-references.mjs'), 'utf8');
       let images = imageInventory(root);
       await loader.load({
         ...context,
@@ -32,7 +33,7 @@ export function bangumiGlob(options) {
         generateDigest(input) {
           const keys = typeof input === 'string' && input.includes('[[bangumi:')
             ? collectBangumiReferences(markdownToMdast(input, { features: { math: true } })) : [];
-          return context.generateDigest({ markdown: input, renderer, imageRenderer, images,
+          return context.generateDigest({ markdown: input, renderer, imageRenderer, audioRenderer, images,
             bangumi: keys.map(key => [key, fs.readFileSync(bangumiRecordPath(key, directory), 'utf8')]),
           });
         },

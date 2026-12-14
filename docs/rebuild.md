@@ -12,6 +12,7 @@
 | 文章配图 | 与 Markdown 放在同一目录或其子目录，引用相对于 Markdown 所在位置解析 |
 | 友链与头像 | `content/friends/index.md` 与同目录 `thumbnails/`；`/links/` 直接渲染 Markdown |
 | 共用素材 | `media/`，包括占位图和 logo；需要发布的静态附件放在 `site/public/` |
+| 本地音频 | `data/audio/`；构建原样复制到 `dist/audio/`，Markdown 通过 `[[audio:文件名.mp3]]` 引用 |
 | 页面与交互 | `site/` 内的模板、样式、脚本、日期表及换算代码 |
 | 数据和配置 | `data/`、`config/`；包括本地数据快照、同步配置和显示配置 |
 | 收藏库格式 | `schemas/bangumi/`；JSON 格式与 SQLite 导出表结构，配合 `tools/bangumi.py` 离线校验和重建 |
@@ -44,6 +45,10 @@ Bangumi 手动同步先将收藏、短评和封面保存进源码目录，前端
 
 ## 环境与网络边界
 
+本地音频引用由 `site/lib/audio-references.mjs` 解析，渲染器源码纳入内容缓存摘要。音频集成通过 Astro 的 `addWatchFile` 监听渲染器及集成本身，`astro.config.mjs` 按源码摘要加载这两个模块，避开开发服务器原生 ESM 导入缓存；修改后重新加载 Markdown 处理器并重新编译内容缓存，避免新版播放器脚本配上旧版 HTML 而退回原生控件。客户端遇到不完整的旧控件时保留原生播放，不影响其他播放器。`site/lib/audio-integration.mjs` 为开发预览提供音频及分段请求，构建末尾从 `data/audio/` 复制原文件到 `dist/audio/`；生成网站无需源目录或音乐平台服务即可播放。音频源文件、插件、组件和 About 引用均须随源码保存。`make check` 覆盖文件名解析、路径与缺失文件、代码示例不转换、渲染器监听及分段读取，`make build` 检查 audio 的本地资源链接；音频不适用图片的 3 MB 限制，不进行转码。
+
+连续多行 `[[audio:…]]` 属于同一段落时生成一个播放列表，空行继续分隔独立播放器；解析和校验共用 `audio-references.mjs`，逐首检查本地资源，所有引用继续从摘要与字数统计中排除。播放状态由 `site/lib/audio-playback.ts` 管理，`site/components/AudioPlayers.astro` 负责点选列表与控件，不增加依赖或外部服务。关闭 JavaScript 时每首音频保留独立原生控件。`tools/test-audio.mjs` 覆盖顺序、路径、转义、连续播放、首尾及循环、暂停与停止、静音保留、过期加载错误和多个播放器互斥；`tools/fixtures/posts/audio-playlist/` 仅在 `make smoke` 中加载，用现有音频核对静态资源，正式构建不发布样例。
+
 Markdown 的 `[[bangumi:ID]]` 由 `site/lib/bangumi-references.mjs` 在编译时读取本地收藏与图片，样式在 `site/styles/bangumi.css`；不请求远端封面。`site/lib/bangumi-loader.mjs` 将所引用 JSON 和卡片渲染器源码纳入内容缓存摘要，开发预览同时监听 JSON 的变化。修改资料或卡片输出后，即使 Markdown 未改动也会重新编译；无需手动清缓存。引用、渲染器、加载器和收藏库必须作为完整源码保存，避免沿用旧卡片。卡片保留名称链接，不在正文显示 Bangumi 编号，`make smoke` 同时检查这一输出规则。
 
 角色 `[[bangumi:character:ID]]` 和人物 `[[bangumi:person:ID]]` 也遵循相同规则；其 JSON 分别位于 `data/bangumi/characters/` 和 `persons/`，本地图片位于同一文本库的 `thumbnails/`，以类型前缀避免同号覆盖。格式由 `schemas/bangumi/entity.schema.json` 定义，`tools/bangumi_entities.py` 负责校验和目录导入时的资料／图片同步，也提供 `npm run bangumi:entity -- character:ID`／`person:ID` 独立下载入口。独立 key 不要求来源目录，`catalog_ids` 可为空；命令只修改文本库、图片与导入清单，不修改 Markdown。显式 SQL 导出保留角色／人物全字段，日常只保存 JSON 和图片。
@@ -52,7 +57,7 @@ Markdown 的 `[[bangumi:ID]]` 由 `site/lib/bangumi-references.mjs` 在编译时
 
 目录评语由作者维护在该文章 Markdown；API 未返回人物时允许先保存作品草稿，再独立下载人物并补写引用和评语，缺项记录不会触发构建联网补抓。导入时用过的 `.work/bangumi-catalog/<id>/page.html` 或一次性截图补录不属于重建输入；不能遗漏正式文章、角色 JSON 或缩略图而只保留临时补录。Token 只在显式同步时隐藏输入，不保存网页 Cookie；换机重建不需要认证。
 
-年度目录按 `config/bangumi-annual-catalogs.json` 显式选择，通过 `tools/bangumi_catalog.py` 联网导入成普通 Markdown 草稿；`npm run catalog:sync -- ID` 单篇重新导入先保存候选差异，保护作者手动补入的人物。构建、换机重建均不需要重新运行导入。`npm run catalog:test` 校验引用解析、作品分页、人物缺项时生成草稿、独立 key 下载、不覆盖手写内容及批量范围；`make smoke` 从 `tools/fixtures/posts/bangumi-catalog/` 加载目录样例，正式构建排除测试样例。使用方式见 [条目引用与 Markdown 目录](bangumi-catalogs.md)。
+目录通过 `npm run catalog:sync -- URL或编号` 显式指定，由 `tools/bangumi_catalog.py` 联网导入成普通 Markdown 草稿；重新导入有差异时先保存候选，保护作者手动补入的人物。构建、换机重建均不需要重新运行导入。`npm run catalog:test` 校验目录编号与 URL 输入、引用解析、作品分页、人物缺项时生成草稿、独立 key 下载及不覆盖手写内容；`make smoke` 从 `tools/fixtures/posts/bangumi-catalog/` 加载目录样例，正式构建排除测试样例。使用方式见 [条目引用与 Markdown 目录](bangumi-catalogs.md)。
 
 长文章的 Markdown、同目录图片、固定日期及作品关联随源码保存，作者直接编辑这些文件。已有 `source.kind: bangumi-blog` 来源元信息仍由 `site/content.config.ts` 校验；构建使用本地内容，不抓取原站正文或图片。
 
