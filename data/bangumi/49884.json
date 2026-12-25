@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 49884,
+  "subject": {
+    "name": "Halo: Combat Evolved Anniversary",
+    "name_cn": "光环：战斗进化 周年纪念版",
+    "type": "game",
+    "info": "2011年11月15日 / Xbox Series X/S、Xbox One、Xbox 360等 / FPS / 343 Industries、Saber Interactive",
+    "url": "https://bangumi.tv/subject/49884",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/bf/6a/49884_zoMnN.jpg",
+      "local_path": "thumbnails/49884.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 7,
+    "tags": [
+      "FPS",
+      "PC",
+      "2011",
+      "Bungie",
+      "2001"
+    ],
+    "comment": "虽然你任务导引一坨，场景素材复用，载具手感稀烂，重制版贴图一泡污，而且用高回报率手柄（g7p）还会卡只能换回我117壳子的elite2（upd：2khz的灵狐星闪没问题，应该单纯是渲染管线偶发卡顿），但我都不敢想01年能在CRT电视上玩到这个该他妈的有多震撼。我觉得halo mcc才是手柄战役fps的goat...//哦，伟大的三秒-三分钟枪雷肘循环...感觉2026年的库洛在让游戏变得好玩的意义上不如01年的bungie...一开始我也受不了原版材质包，但五分钟之后我就忘记这一切了。尽管关卡设计在今天的眼光下堪称失败，还有狗屎跳跳乐，但是我他妈都不敢想01年的小朋友在大屁股电视前面该有多他妈的震撼...小时候没有家用机，只能在市图书馆薅一套官方小说复印，今天也算是圆梦了...No. I think we just get started...",
+    "date": "2026-12-24",
+    "date_raw": "2026-12-24",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect#item_49884"
+  }
+}

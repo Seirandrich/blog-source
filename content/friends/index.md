@@ -30,7 +30,7 @@ slug: links
   
 - ![maisi](./thumbnails/dymay.jpg)
 
-  **[dymay](https://www.google.com/)**  
+  **[dymay](https://dymay.link/)**  
   一般沪联网冲浪池面
   
 - ![hh](./thumbnails/hh.jpg)
