@@ -8,6 +8,7 @@ import argparse
 import getpass
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
 import time
@@ -22,6 +23,7 @@ from bangumi_sync import (Fetcher, MAX_IMAGE_BYTES, REQUEST_ATTEMPTS, RETRYABLE_
 
 
 API_ORIGIN = "https://api.bgm.tv"
+TOKEN_HELP = "优先读取环境变量 BGM_API_KEY（兼容 BGM_API_key），两者都为空时提示隐藏输入 Token。"
 SAMPLES = ((56706, "普通条目"), (491453, "此前网页未提供封面的条目"))
 
 
@@ -43,7 +45,13 @@ def validate_token(token):
     return token
 
 
-def prompt_token():
+def read_token():
+    """Resolve credentials only when an authenticated command runs."""
+    for name in ("BGM_API_KEY", "BGM_API_key"):
+        token = os.environ.get(name, "").strip()
+        if token:
+            return validate_token(token)
+
     try:
         with warnings.catch_warnings():
             warnings.simplefilter("error", getpass.GetPassWarning)
@@ -167,14 +175,14 @@ def probe(api, image_fetcher, output, username="seiran"):
 
 
 def main():
-    cli = argparse.ArgumentParser(description=__doc__)
+    cli = argparse.ArgumentParser(description=__doc__, epilog=TOKEN_HELP)
     cli.add_argument("--username", default="seiran")
     cli.add_argument("--output", type=Path, default=bangumi.ROOT / ".work/bangumi-auth")
     args = cli.parse_args()
     if not re.fullmatch(r"[A-Za-z0-9_-]+", args.username):
         cli.error("用户名不合法")
     try:
-        report = probe(ApiClient(prompt_token()), Fetcher(), args.output, args.username)
+        report = probe(ApiClient(read_token()), Fetcher(), args.output, args.username)
     except KeyboardInterrupt:
         cli.exit(130, "已停止验证。\n")
     except (RuntimeError, ValueError, OSError) as error:

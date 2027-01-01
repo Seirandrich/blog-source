@@ -53,6 +53,9 @@ jobs:
           # Share only transformed images; keep the content stores separate.
           ln -s ../astro/assets .cache/astro-preview/assets
 
+      - name: Compress oversized post images before draft checks
+        run: make image
+
       - name: Build and check draft examples
         run: make smoke
 

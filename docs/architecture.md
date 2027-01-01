@@ -47,7 +47,7 @@
 
 目录中的角色和人物使用 `[[bangumi:character:ID]]`、`[[bangumi:person:ID]]`；`bgm` 对应保存 `"character:ID"`、`"person:ID"`。这些资料分别存入 `data/bangumi/characters/`、`persons/`，缩略图用类型前缀集中存放。类型与 ID 联合标识一项资料，不伪造作品收藏、评分或完成状态。目录同步可自动获取已发现人物的资料和图片，也可通过 `npm run bangumi:entity -- character:ID`／`person:ID` 单独下载，再手动写入目录。独立下载不伪造来源目录，`catalog_ids` 可为空数组；角色评语留在目录 Markdown。
 
-Bangumi 目录也直接保存成 `content/posts/bangumi-index-<id>/index.md`，保留已取得项目的原始日期、顺序、逐项评语和来源。`npm run catalog:sync -- URL或编号`（兼容 `catalog:import`）只同步作者指定的目录，不限定年份，不遍历其他目录。人物清单不可读时仍保存作品草稿，终端、Markdown 注释与清单明确记录未取得数量，作者可随后按 key 下载并补写。已知人物资料不可用时保留名称、链接和目录评语。人物缺项不作为任务错误，但账号、认证及作品 API 分页错误仍停止。新导入是草稿，默认标签为 `杂谈`，不自动发布；再次同步有差异时只生成候选，不覆盖本地手写人物和评语。无需网页登录 Cookie。详情见 [条目引用与 Markdown 目录](bangumi-catalogs.md)。
+Bangumi 目录也直接保存成 `content/posts/bangumi-index-<id>/index.md`，保留已取得项目的原始日期、顺序、逐项评语和来源。`npm run catalog:sync -- URL或编号` 只同步作者指定的目录，不限定年份，不遍历其他目录。人物清单不可读时仍保存作品草稿，终端、Markdown 注释与清单明确记录未取得数量，作者可随后按 key 下载并补写。已知人物资料不可用时保留名称、链接和目录评语。人物缺项不作为任务错误，但账号、认证及作品 API 分页错误仍停止。新导入是草稿，默认标签为 `杂谈`，不自动发布；再次同步有差异时只生成候选，不覆盖本地手写人物和评语。无需网页登录 Cookie。详情见 [条目引用与 Markdown 目录](bangumi-catalogs.md)。
 
 ## Bangumi 数据归属
 
@@ -60,7 +60,7 @@ Bangumi 目录也直接保存成 `content/posts/bangumi-index-<id>/index.md`，�
 - 博客补充独立保存在 Markdown，通过 `bgm` 关联作品，同步不覆盖。
 - Bangumi 长文章保存在 `content/posts/<slug>/index.md`，正文只在 Markdown 中维护，通过 `bgm: [作品ID]` 关联收藏库。文末以 `## 关联条目` 为标题，逐项独立一段写 `[[bangumi:作品ID]]`，生成本地封面卡片。本地没有已完成收藏记录的关联作品可补入独立资料，不创建收藏状态。文章中的原日志 ID 和网址保留为来源信息。一个作品可关联多篇文章，一篇文章也可关联多个作品。
 - 长文正文和配图由作者直接维护，不放入收藏库，也不另建长期日志正文库。收藏同步与目录导入不更新这些文章。
-- `make bangumi-new` 只处理运行开始时本地没有的 key，保护已有 JSON 与图片；`make bangumi-update` 逐字段比较当前已完成收藏，更新已有记录并补入新增项，不重写相同内容。`make bangumi-sync` 兼容更新模式，字段差异保存在导入清单中。本轮不处理取消收藏、退出已完成状态或历史状态追踪，不删除此次源站未出现的本地记录。分页核对失败不写正式库；图片下载失败则保存文本及待补清单，替换失败保留有效旧图。
+- `make bangumi-new` 只处理运行开始时本地没有的 key，保护已有 JSON 与图片；`make bangumi-update` 逐字段比较当前已完成收藏，更新已有记录并补入新增项，不重写相同内容。更新时的字段差异保存在导入清单中。本轮不处理取消收藏、退出已完成状态或历史状态追踪，不删除此次源站未出现的本地记录。分页核对失败不写正式库；图片下载失败则保存文本及待补清单，替换失败保留有效旧图。
 
 收藏 JSON、本地缩略图、schema、校验器和按需 SQL／SQLite 导出工具均随源码保存。日常同步与校验命令见 [README](../README.md#bangumi-本地数据)，目录同步及待补项目见 [目录说明](bangumi-catalogs.md)。
 

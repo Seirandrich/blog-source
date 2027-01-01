@@ -1,6 +1,6 @@
 """Create local Markdown catalogs or import a Bangumi index as an editable draft.
 
-Only this explicit import command accesses Bangumi. Catalog prose lives in
+Only the sync command accesses Bangumi. Catalog prose lives in
 Markdown. Referenced characters/persons and their thumbnails are synced;
 existing subject collections and their thumbnails are not modified.
 """
@@ -15,7 +15,7 @@ import re
 from urllib.parse import urlsplit
 
 import bangumi
-from bangumi_auth import ApiClient, ApiError, prompt_token
+from bangumi_auth import ApiClient, ApiError, TOKEN_HELP, read_token
 from bangumi_sync import Fetcher, now, write_json
 from bangumi_catalog_web import complete_catalog
 from bangumi_entities import entity_path, sync_entity, validate_entity
@@ -275,9 +275,9 @@ def main():
     new = commands.add_parser("new", help="离线新建可编辑的 Markdown 目录草稿")
     new.add_argument("title")
     new.add_argument("--slug")
-    migrate = commands.add_parser("import", help="用个人 Token 将 Bangumi 目录导入为 Markdown")
-    migrate.add_argument("index_id", type=parse_index_id, metavar="ID_OR_URL", help="目录编号或 Bangumi 目录 URL")
-    migrate.add_argument("--username", default="seiran")
+    sync = commands.add_parser("sync", help="用个人 Token 将 Bangumi 目录同步为 Markdown", epilog=TOKEN_HELP)
+    sync.add_argument("index_id", type=parse_index_id, metavar="ID_OR_URL", help="目录编号或 Bangumi 目录 URL")
+    sync.add_argument("--username", default="seiran")
     args = cli.parse_args()
     try:
         if args.command == "new":
@@ -291,7 +291,7 @@ def main():
             print(f"已创建草稿：{target}\n用 Typora 编辑；预览确认后将 draft 改为 false。")
         else:
             require(re.fullmatch(r"[A-Za-z0-9_-]+", args.username), "账号无效")
-            status = import_index(ApiClient(prompt_token()), args.index_id, bangumi.ROOT, args.username, fetcher=Fetcher())
+            status = import_index(ApiClient(read_token()), args.index_id, bangumi.ROOT, args.username, fetcher=Fetcher())
             if status == "candidate":
                 cli.exit(2, "源目录与已有文章不同；请查看候选差异，原文章未覆盖。\n")
     except KeyboardInterrupt:

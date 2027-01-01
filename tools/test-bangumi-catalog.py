@@ -340,7 +340,7 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(len(calls), 4)
         self.assertTrue(all(request.get_method() == 'GET' for request in calls))
 
-    def test_cli_import_accepts_id_and_catalog_urls(self):
+    def test_cli_sync_accepts_id_and_catalog_urls(self):
         inputs = [
             "86981", " https://bangumi.tv/index/86981 ",
             "https://bgm.tv/index/86981/", "https://chii.in/index/86981",
@@ -348,17 +348,26 @@ class CatalogTests(unittest.TestCase):
         ]
         for value in inputs:
             with (self.subTest(value=value),
-                  patch("sys.argv", ["bangumi_catalog.py", "import", value]),
+                  patch("sys.argv", ["bangumi_catalog.py", "sync", value]),
                   patch.object(bangumi, "ROOT", self.root),
-                  patch.object(catalog, "prompt_token", return_value="test-token") as token,
-                  patch.object(catalog, "ApiClient", return_value=FakeApi()),
+                  patch.dict("os.environ", {"BGM_API_KEY": "catalog-token"}, clear=True),
+                  patch("getpass.getpass") as prompt,
+                  patch.object(catalog, "ApiClient", return_value=FakeApi()) as client,
                   redirect_stdout(StringIO())):
                 catalog.main()
-                token.assert_called_once_with()
+                prompt.assert_not_called()
+                client.assert_called_once_with("catalog-token")
                 article = (self.root / "content/posts/bangumi-index-86981/index.md").read_text()
                 self.assertIn('url: "https://bangumi.tv/index/86981"', article)
                 self.assertIn("目录独立评语", article)
                 self.assertIn('tags: ["杂谈"]', article)
+
+    def test_cli_new_does_not_read_a_token(self):
+        with (patch("sys.argv", ["bangumi_catalog.py", "new", "测试目录"]),
+              patch.object(bangumi, "ROOT", self.root),
+              patch.object(catalog, "read_token") as token, redirect_stdout(StringIO())):
+            catalog.main()
+        token.assert_not_called()
 
     def test_cli_rejects_invalid_catalog_before_authentication(self):
         inputs = [
@@ -371,8 +380,8 @@ class CatalogTests(unittest.TestCase):
         ]
         for value in inputs:
             with (self.subTest(value=value),
-                  patch("sys.argv", ["bangumi_catalog.py", "import", value]),
-                  patch.object(catalog, "prompt_token") as token,
+                  patch("sys.argv", ["bangumi_catalog.py", "sync", value]),
+                  patch.object(catalog, "read_token") as token,
                   patch.object(catalog, "ApiClient") as client,
                   redirect_stderr(StringIO()), self.assertRaises(SystemExit) as error):
                 catalog.main()
@@ -386,9 +395,9 @@ class CatalogTests(unittest.TestCase):
         target = self.root / "content/posts/bangumi-index-86981/index.md"
         target.write_text(target.read_text() + "\n[[bangumi:character:100656]]\n\n手写人物评语\n")
         original = target.read_bytes()
-        with (patch("sys.argv", ["bangumi_catalog.py", "import", "https://bgm.tv/index/86981"]),
+        with (patch("sys.argv", ["bangumi_catalog.py", "sync", "https://bgm.tv/index/86981"]),
               patch.object(bangumi, "ROOT", self.root),
-              patch.object(catalog, "prompt_token", return_value="test-token"),
+              patch.object(catalog, "read_token", return_value="test-token"),
               patch.object(catalog, "ApiClient", return_value=FakeApi()),
               redirect_stdout(StringIO()), redirect_stderr(StringIO()),
               self.assertRaises(SystemExit) as error):

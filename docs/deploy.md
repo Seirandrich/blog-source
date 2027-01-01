@@ -36,10 +36,9 @@ GitHub CLI 不可用时，也可以在上述两个设置页面完成同样的配
 先在源码目录运行本地检查：
 
 ```sh
-make check
+make build
 make deploy-test
 make smoke
-make build
 make serve
 ```
 
@@ -78,7 +77,7 @@ git push origin main
 
 1. 在 `macos-15` 上执行 `make setup`、`make deps`。
 2. 执行 `make bangumi-check`、`make deploy-test`，恢复图片缓存并供草稿与正式构建共用。
-3. 执行 `make smoke`、`make build`，完成内容、类型、图片与资源检查，再保存新增的图片缓存。Pull Request 只读取缓存并检查构建。
+3. 先在临时工作区执行 `make image`，让超限的文章配图在 `make smoke` 检查前完成压缩。随后运行 `make smoke` 和 `make build`，已达标的图片不会再次压缩。工作流只保存新增的图片缓存，不会把压缩结果提交回源码仓库。Pull Request 只读取缓存并检查构建。
 4. 只在主仓库的 `main` 推送或手动运行时使用发布密钥，更新 `gh-pages`。
 
 手动重试时，在源码仓库 Actions 中选择 **Build and deploy blog → Run workflow → main**。也可使用终端：

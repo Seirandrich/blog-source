@@ -25,11 +25,11 @@
 
 文章标题的鸿蒙黑体使用 `media/fonts/HarmonyOS_Sans_SC_Medium.ttf` 完整原文件；来源与校验和在 `config/fonts.json`。原始许可在 `media/fonts/HarmonyOS-Sans-LICENSE.txt`，发布副本在 `site/public/fonts/`。重建不需要下载或重新转换字体，也不依赖 `.work/font-conversion/` 中已停止的 MGSV 字库试验。
 
-图片批量压缩是显式的本地写入操作：裸 `make image` 递归扫描 `content/posts/`，仅原位替换超过 3,000,000 字节的图片，保留文件名、格式与正文引用；失败时保留原图并报告，未超限图片不重写。`tools/compress-image.mjs` 和 `tools/lib/image-batch.mjs` 随源码保存，复用已锁定的 `sharp`，无需网络。带 `INPUT`、`OUTPUT` 的命令仍生成独立副本。普通检查与构建不会自动运行压缩；`make smoke` 包含批量替换、大小边界、动画、失败保留及单图兼容性验证，测试素材仅存在于自动清理的临时目录。
+`make build` 在内容检查前先运行批量模式的 `make image`。它递归扫描 `content/posts/`（含草稿），只原位替换超过 3,000,000 字节的图片，保留文件名、格式与正文引用。合规图片不会重写。压缩失败会保留失败文件并报告路径，构建停止。`tools/compress-image.mjs` 和 `tools/lib/image-batch.mjs` 随源码保存，复用已锁定的 `sharp`，无需网络。单独运行 `make image INPUT=... OUTPUT=...` 仍生成独立副本。`make check`、`make smoke` 与直接调用 `npm run build` 保留只读检查。`make smoke` 验证构建顺序，并在临时目录中测试批量替换、大小边界、动画、失败保留及单图模式。
 
 文章正文、手写主题标签和作品关联独立于 Astro，沿用 `tags: [游戏, 随笔]`、`bgm: [12345, 67890]`。编译阶段只读取源内容。单张源码图片及发布图片上限为 3,000,000 字节。引用的本地图片缺失或大小写不匹配时，终端输出 `[图片提示]` 并用仓库中的 `media/shared/cute-carlotta-placeholder.jpg` 替代，不中断构建；越界路径、超限或损坏图片以及其他数据错误仍按原规则处理。
 
-缺图逻辑由 `site/lib/image-fallback.mjs` 和 `site/lib/image-fallback-integration.mjs` 保存，覆盖 Markdown 正文／引用式图片、HTML 图片、封面、友链及 Bangumi 缩略图。`build`、开发预览和静态预览启动均离线扫描源码并报告原始引用；不改写 Markdown、JSON 或源图片，不尝试联网补图。占位素材随源码保存，构建会生成 HTML 图片使用的 `dist/_images/cutecarlotta.jpg`；开发服务器提供同一路径，静态站点不依赖本机服务。浏览器加载失败的图片也有统一回退。未提供可选封面或缩略图路径时保持原有空值含义。
+缺图逻辑由 `site/lib/image-fallback.mjs` 和 `site/lib/image-fallback-integration.mjs` 保存，覆盖 Markdown 正文／引用式图片、HTML 图片、封面、友链及 Bangumi 缩略图。`build`、开发预览和静态预览启动均离线扫描源码并报告原始引用。缺图回退本身不会改写 Markdown、JSON 或源图片，也不会联网补图。占位素材随源码保存，构建会生成 HTML 图片使用的 `dist/_images/cutecarlotta.jpg`；开发服务器提供同一路径，静态站点不依赖本机服务。浏览器加载失败的图片也有统一回退。未提供可选封面或缩略图路径时保持原有空值含义。
 
 图片文件清单、大小、修改时间与回退代码纳入文章内容缓存摘要，预览监听图片新增、移除和修改；补回原图或删除旧图后无需手动清缓存。`make serve` 只预览已有产物，源码变化需先重新构建；`tools/warn-images.mjs` 在 Astro 启动或复用服务器之前打印提示，避免提示只落在后台日志里。`make smoke` 验证缺失封面、正文、引用式、根路径和 HTML/srcset 图片的输出，并测试图片恢复、大小写、Bangumi 各类缩略图以及保留原引用。独立重建仍只使用可纳入 Git 的源码和锁文件安装的依赖。
 
@@ -41,7 +41,7 @@ Bangumi 手动同步先将收藏、短评和封面保存进源码目录，前端
 
 收藏库已有 781 条正式记录及 781 张缩略图。日常只保存 JSON 与图片，不保留 SQL／SQLite 数据库文件，也不自动生成它们。`make bangumi-check` 校验 JSON；`make bangumi-test` 检查两种同步模式、空值、原始换行、文本及关联还原，临时数据库在测试结束后清理。这些命令仅依赖 Python 标准库，不依赖 Astro、Node.js 包或 Bangumi 网络。首次验收时曾在独立目录中仅复制文本库、缩略图、schema 和工具后运行 46 项测试及导出，SQL 与当时工作区逐字节一致；随后按作者要求删除工作区导出物。该历史结果与范围见 [首次导入验收](bangumi-import-audit.md)。按需导出能力仍保留，但必须明确提供 `tools/bangumi.py export --output-dir <目录>`，没有默认输出目录。
 
-手动补入新 key 使用 `make bangumi-new`，比较并更新全部当前已完成收藏使用 `make bangumi-update`（兼容旧入口 `make bangumi-sync`），需要联网和个人 Token，与离线重建分开。认证、API／网页合并、分页及图片下载代码都在 `tools/bangumi_*.py`，只使用 Python 标准库。断点分别在 `.work/bangumi-new/` 和 `.work/bangumi-update/`；若发现私密记录，临时保管到 `.local/bangumi/`，不纳入 Git 或前端，`make clean` 保留它，长期私有备份另行处理。详见 [抓取与认证验证](bangumi-sync.md)。
+手动补入新 key 使用 `make bangumi-new`，比较并更新全部当前已完成收藏使用 `make bangumi-update`，需要联网和个人 Token，与离线重建分开。认证、API／网页合并、分页及图片下载代码都在 `tools/bangumi_*.py`，只使用 Python 标准库。断点分别在 `.work/bangumi-new/` 和 `.work/bangumi-update/`；若发现私密记录，临时保管到 `.local/bangumi/`，不纳入 Git 或前端，`make clean` 保留它，长期私有备份另行处理。详见 [Bangumi 本地数据](../README.md#bangumi-本地数据)。
 
 ## 环境与网络边界
 
@@ -55,7 +55,7 @@ Markdown 的 `[[bangumi:ID]]` 由 `site/lib/bangumi-references.mjs` 在编译时
 
 目录引用的库外作品同样保存可重建资料，位于 `data/bangumi/subjects/<id>.json`；封面为 `thumbnails/subject-<id>.*`。这些记录复用引用资料 schema，类型为 `subject`，另有必须的 `subject_type`，没有收藏字段。`[[bangumi:ID]]` 优先读取真实收藏、其次读取独立资料；缓存摘要和预览监听都包含两种路径。校验与显式 SQL 导出包含此类 JSON，收藏统计及日常收藏 key 扫描不包含它们。自动同步与单独的 `bangumi:entity -- subject:ID` 都在联网阶段下载图片，构建不访问源站。
 
-目录评语由作者维护在该文章 Markdown；API 未返回人物时允许先保存作品草稿，再独立下载人物并补写引用和评语，缺项记录不会触发构建联网补抓。导入时用过的 `.work/bangumi-catalog/<id>/page.html` 或一次性截图补录不属于重建输入；不能遗漏正式文章、角色 JSON 或缩略图而只保留临时补录。Token 只在显式同步时隐藏输入，不保存网页 Cookie；换机重建不需要认证。
+目录评语由作者维护在该文章 Markdown；API 未返回人物时允许先保存作品草稿，再独立下载人物并补写引用和评语，缺项记录不会触发构建联网补抓。导入时用过的 `.work/bangumi-catalog/<id>/page.html` 或一次性截图补录不属于重建输入；不能遗漏正式文章、角色 JSON 或缩略图而只保留临时补录。Bangumi 认证命令自动读取 `BGM_API_KEY`，详见 [Bangumi 认证](../README.md#bangumi-认证)。换机重建不需要认证。
 
 目录通过 `npm run catalog:sync -- URL或编号` 显式指定，由 `tools/bangumi_catalog.py` 联网导入成普通 Markdown 草稿；重新导入有差异时先保存候选，保护作者手动补入的人物。构建、换机重建均不需要重新运行导入。`npm run catalog:test` 校验目录编号与 URL 输入、引用解析、作品分页、人物缺项时生成草稿、独立 key 下载及不覆盖手写内容；`make smoke` 从 `tools/fixtures/posts/bangumi-catalog/` 加载目录样例，正式构建排除测试样例。使用方式见 [条目引用与 Markdown 目录](bangumi-catalogs.md)。
 
@@ -94,7 +94,7 @@ make build
 make serve
 ```
 
-`make deps` 在存在锁文件时使用 `npm ci`；`make build` 执行内容与类型检查，生成 `dist/` 并检查资源完整性及发布目录。`site/public/.nojekyll` 随源码保存并进入正式产物。`make serve` 用于查看这次正式构建，浏览器地址以终端输出为准，按 Ctrl-C 停止。
+`make deps` 在存在锁文件时使用 `npm ci`；`make build` 先压缩超限的文章配图，再执行内容与类型检查，生成 `dist/` 并检查资源完整性及发布目录。`site/public/.nojekyll` 随源码保存并进入正式产物。`make serve` 用于查看这次正式构建，浏览器地址以终端输出为准，按 Ctrl-C 停止。
 
 批量转正式的入口为 `npm run drafts:publish`，脚本是 `tools/publish-drafts.mjs`，复用已锁定的 `yaml` 依赖。它只修改源码中的 `draft` 布尔值，普通构建不会替作者执行此步骤；`-- --dry-run` 可查看清单。范围是文章和关于页，测试样例与 `.work/` 候选保持草稿。`make check` 包含批量操作的字段保留、预览不写入、重复执行及错误元信息检查。
 
@@ -138,7 +138,7 @@ make serve
 
 源码和发布仓库均公开。日常维护 `blog-source` 的 `main`；`Seirandrich.github.io` 的 `gh-pages` 接收编译产物。工作流 `.github/workflows/deploy.yml` 与 `tools/deploy.py` 已保存；远端首次启用还需配置密钥、推送完整源码并切换 Pages 来源，步骤见 [发布说明](deploy.md)。本地验证不能替代云端首次构建和线上验收。
 
-源码推送触发 macOS 上的 `make setup`、`make deps`、`make bangumi-check`、`make deploy-test`、`make smoke`、`make build`，成功后才将 `dist/` 连同 `.nojekyll` 发布到目标分支；Pull Request 只构建检查。构建失败保留现有线上版本。发布提交记录源码提交编号，发布前再次核对远端 `main`，拒绝旧源码覆盖新发布；并发冲突使用普通 Git 推送报错，不强制覆盖。现有 `master` 保留。
+源码推送触发 macOS 上的 `make setup`、`make deps`、`make bangumi-check`、`make deploy-test`、`make image`、`make smoke`、`make build`，成功后才将 `dist/` 连同 `.nojekyll` 发布到目标分支；Pull Request 只构建检查。构建失败保留现有线上版本。发布提交记录源码提交编号，发布前再次核对远端 `main`，拒绝旧源码覆盖新发布；并发冲突使用普通 Git 推送报错，不强制覆盖。现有 `master` 保留。
 
 跨仓库使用仅授权发布仓库的可写 Deploy Key，私钥存放在源码仓库的 Actions Secret `PAGES_DEPLOY_KEY`。部署凭证只参与发布，不参与本地构建；SSH 主机公钥在 `config/github-known-hosts` 中固定。发布仓库中的生成文件由源码重建；修复和回退从源码版本开始，用 `git revert` 形成新的源码提交，再构建发布。
 

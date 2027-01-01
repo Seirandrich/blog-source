@@ -40,8 +40,13 @@ class SyncTests(unittest.TestCase):
         self.addCleanup(self.temporary.cleanup)
 
     def run_sync(self, fetcher, fresh=False):
+        def fixture_snapshot(*args):
+            return (*sync.read_collection_pages(*args), {})
+
         with redirect_stdout(StringIO()):
-            return sync.synchronize("seiran", ["book"], self.root / "work", self.root / "data", self.root / "reports", fetcher, fresh)
+            return sync.synchronize("seiran", ["book"], self.root / "work", self.root / "data",
+                                    self.root / "reports", fetcher, fresh,
+                                    snapshot_loader=fixture_snapshot, method="public_collection_html")
 
     def test_parse_fields_and_no_thumbnail_placeholder(self):
         page = sync.parse_page(HTML, URL, "seiran", "book")

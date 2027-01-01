@@ -96,14 +96,14 @@ class EntityTests(unittest.TestCase):
         record, _ = self.sync(index=None)
         self.assertEqual(record["source"]["catalog_ids"], [51838])
 
-    def test_key_parser_rejects_ambiguous_ids_and_untrusted_urls(self):
+    def test_key_parser_accepts_subject_ids_and_rejects_invalid_keys_and_urls(self):
         for value, expected in [("character:100656", ("character", 100656)), ("person:56706", ("person", 56706)),
-                                ("subject:409702", ("subject", 409702)),
+                                ("409702", ("subject", 409702)), ("subject:409702", ("subject", 409702)),
                                 ("https://bangumi.tv/subject/409702", ("subject", 409702)),
                                 ("https://bangumi.tv/character/100656", ("character", 100656)),
                                 ("https://bgm.tv/person/56706/", ("person", 56706))]:
             self.assertEqual(entities.parse_key(value), expected)
-        for value in ["100656", "unknown:56706", "subject:0", "character:0", "person:01", "person:9007199254740992",
+        for value in ["0", "01", "-1", "9007199254740992", "unknown:56706", "subject:0", "character:0", "person:01", "person:9007199254740992",
                       "https://evil.example/person/1", "https://user@bangumi.tv/person/1", "https://bangumi.tv/person/1?token=secret"]:
             with self.subTest(value=value), self.assertRaises(ValueError):
                 entities.parse_key(value)
@@ -135,6 +135,26 @@ class EntityTests(unittest.TestCase):
         self.assertEqual(json.loads((root / "data/imports/bangumi/entities-latest.json").read_text()), report)
         self.assertFalse(list(root.rglob("*.sqlite")))
 
+    def test_cli_mixes_numeric_subjects_and_typed_keys_and_deduplicates_by_kind(self):
+        api = API()
+        api.raw.update(type=3, images=None)
+        with (patch.object(entities.bangumi, "ROOT", self.directory.parent.parent),
+              patch.dict("os.environ", {"BGM_API_KEY": "entity-token"}, clear=True),
+              patch("getpass.getpass") as prompt,
+              patch.object(entities, "ApiClient", return_value=api) as client,
+              patch.object(entities, "Fetcher", return_value=Images()), redirect_stdout(StringIO()) as output):
+            entities.main(["56706", "subject:56706", "https://bgm.tv/subject/56706",
+                           "character:56706", "person:56706", "--catalog", "66789"])
+        prompt.assert_not_called()
+        client.assert_called_once_with("entity-token")
+        self.assertNotIn("entity-token", output.getvalue())
+        self.assertEqual(api.calls, ["/v0/me", "/v0/subjects/56706", "/v0/characters/56706", "/v0/persons/56706"])
+        self.assertFalse((self.directory / "56706.json").exists())
+        for folder, key in [("subjects", "56706"), ("characters", "character:56706"), ("persons", "person:56706")]:
+            record = bangumi.read_json(self.directory / folder / "56706.json")
+            self.assertEqual(record["source"]["catalog_ids"], [66789])
+            self.assertIn(f"[[bangumi:{key}]]", output.getvalue())
+
     def test_cli_unavailable_key_returns_normally_without_creating_fake_json(self):
         class MissingAPI(API):
             def get(self, path):
@@ -142,14 +162,14 @@ class EntityTests(unittest.TestCase):
                     raise ApiError(404, "不可用")
                 return super().get(path)
         root = self.directory.parent.parent
-        with patch.object(entities.bangumi, "ROOT", root), patch.object(entities, "prompt_token", return_value="test-token"), \
+        with patch.object(entities.bangumi, "ROOT", root), patch.object(entities, "read_token", return_value="test-token"), \
              patch.object(entities, "ApiClient", return_value=MissingAPI()), patch.object(entities, "Fetcher", return_value=Images()), redirect_stdout(StringIO()):
             self.assertIsNone(entities.main(["character:56706"]))
         self.assertFalse((self.directory / "characters/56706.json").exists())
 
     def test_bad_key_is_rejected_before_token_prompt_and_bad_account_stops(self):
-        with patch.object(entities, "prompt_token") as prompt, patch("sys.stderr", StringIO()), self.assertRaises(SystemExit):
-            entities.main(["56706"])
+        with patch.object(entities, "read_token") as prompt, patch("sys.stderr", StringIO()), self.assertRaises(SystemExit):
+            entities.main(["56706", "01"])
         prompt.assert_not_called()
         class WrongAccount(API):
             def get(self, path):

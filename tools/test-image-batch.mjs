@@ -23,6 +23,17 @@ async function fixture(t) {
   return { root, posts, images: path.join(posts, '中文文章/images'), run };
 }
 
+test('make build runs batch compression before the build checks regardless of single-image options', () => {
+  const result = spawnSync('make', ['-n', 'build', 'INPUT=single.png', 'OUTPUT=copy'], {
+    cwd: fileURLToPath(new URL('../', import.meta.url)), encoding: 'utf8',
+  });
+  assert.equal(result.status, 0, result.stderr);
+  const steps = result.stdout.split('\n');
+  const batch = steps.findIndex(line => line.includes('node tools/compress-image.mjs "" ""'));
+  const build = steps.findIndex(line => line.includes('npm run build'));
+  assert.ok(batch >= 0 && batch < build, result.stdout);
+});
+
 test('bare command replaces only oversized nested images, preserves paths and skips a second run', async t => {
   const { root, posts, images, run } = await fixture(t);
   const pixels = randomBytes(1100 * 1000 * 4);

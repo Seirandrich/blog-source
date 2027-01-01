@@ -44,7 +44,7 @@
 
 真实收藏记录与引用资料分开保存；卡片优先读根目录的真实收藏，缺少时读 `subjects/`。`make bangumi-new`／`bangumi-update` 仍检查根目录收藏 key，因此不会因提前下载了作品资料而跳过后来新增的已完成收藏。普通构建不补抓源站。
 
-也可单独执行 `npm run bangumi:add -- 409702`，按数字 ID 通过 API 下载作品资料与本地封面，支持一次提供多个 ID；`npm run bangumi:entity -- subject:409702` 或传入作品链接仍可使用。目录自动同步会记录来源目录 ID；独立下载可选 `--catalog`。资料无法取得时保留名称链接与目录评语，记录在 `pending_entities`；封面暂缺时保留资料和 `null` 图片路径。两者均可重试，不伪造收藏。标题曾是普通链接的已有文章，在重新同步后会得到包含卡片引用的候选 Markdown，原文和手工补写内容保留。
+单独执行 `npm run bangumi:entity -- 409702` 可下载作品资料和封面。可一次提供多个作品编号，也可使用 `subject:409702` 或作品链接。目录自动同步会记录来源目录 ID；独立下载可选 `--catalog`。资料无法取得时保留名称链接与目录评语，记录在 `pending_entities`；封面暂缺时保留资料和 `null` 图片路径。两者均可重试，不伪造收藏。标题曾是普通链接的已有文章，在重新同步后会得到包含卡片引用的候选 Markdown，原文和手工补写内容保留。
 
 ## 角色与现实人物
 
@@ -68,7 +68,7 @@ Markdown 缓存包含引用 JSON 的摘要，资料更新后重新构建会更�
 
 ## 手动添加人物 key
 
-输入个人 **Access Token** 即可，不需要网页 Cookie。该 Token 可以读取单个人物的资料；目录作品接口不提供完整人物清单，所以也支持由作者给出 key、自己编辑 Markdown。
+资料下载和目录同步优先读取 `BGM_API_KEY`，若为空则读取 `BGM_API_key`。两者都为空时，终端会提示隐藏输入个人 Access Token。详见 [Bangumi 认证](../README.md#bangumi-认证)。目录作品接口不提供完整人物清单，可单独下载人物资料后自行编辑 Markdown。
 
 ```sh
 # 在项目根目录执行；虚构角色
@@ -78,7 +78,7 @@ bash tools/env.sh run npm run bangumi:entity -- character:100656
 bash tools/env.sh run npm run bangumi:entity -- https://bangumi.tv/character/100656
 ```
 
-现实人物写成 `person:编号`，独立作品资料写成 `subject:编号`。可在一条命令后给出多个 key，一次输入 Token；重复 key 自动去重。`bangumi:entity` 必须带类型或使用原站链接，避免同号作品、角色和人物混淆；专用于作品的 `bangumi:add` 则接受纯数字 ID，作品在 Markdown 中仍用数字 key。可选 `--catalog 66789` 只把来源目录 ID 记录在 JSON 中，不会替你修改该目录文章。
+`bangumi:entity` 将纯数字 ID 和 `subject:编号` 视为作品，角色使用 `character:编号`，现实人物使用 `person:编号`。可在一条命令中混用多种编号和原站链接，只需验证一次账号。程序按类型和编号去重，保留同号的不同类型。作品在 Markdown 中仍用数字 key。可选 `--catalog 66789` 只把来源目录 ID 记录在 JSON 中，不会替你修改该目录文章。
 
 成功后自动保存 JSON 与不超过 3 MB 的本地缩略图，并输出引用写法。之后在 Typora 中自己写：
 
@@ -116,7 +116,7 @@ npm run catalog:sync -- https://bangumi.tv/index/66789
 
 支持 `bangumi.tv`、`bgm.tv`、`chii.in` 的 HTTP／HTTPS 目录链接，末尾 `/`、查询参数和页内锚点不影响目录编号；始终同步该目录的全部可取得项目。
 
-旧命令 `npm run catalog:import -- 66789` 与 `catalog:sync` 等价。在 Terminal 隐藏输入 `seiran` 的有效 Token，不需要 Cookie。仅向认证 API 发 GET 请求，核对账号与目录创建者；令牌只在进程内存中使用，不保存或打印。角色／人物资料从 `/v0/characters/<id>` 或 `/v0/persons/<id>` 获取；图片使用不带令牌的独立下载器。不修改已有作品收藏或 Bangumi 上的目录。
+命令自动读取 `BGM_API_KEY`，默认验证账号 `seiran`，无需网页 Cookie。仅向认证 API 发 GET 请求，核对账号与目录创建者；令牌只在进程内存中使用，不保存或打印。角色／人物资料从 `/v0/characters/<id>` 或 `/v0/persons/<id>` 获取；图片使用不带令牌的独立下载器。不修改已有作品收藏或 Bangumi 上的目录。
 
 目录总数大于作品接口数量时，先保存 `.work/bangumi-catalog/<id>/diagnostic.json`，再尝试从可读取的网页补齐角色／人物。网页补齐不可用时，**仍保存已经取得的作品和目录评语为草稿**，首次创建正常返回成功退出码；已有文章有差异时按下文生成候选。终端、Markdown 开头的 HTML 注释及正式导入清单都明确记录未取得数量；注释不显示在前端。作者可随后下载人物 key、手动补入目录，再删除已处理的待补注释。数量差额不一定全是人物，不猜测身份或宣称完整迁移。API 作品分页不全、总数小于作品数、账号或认证错误仍停止任务。
 
@@ -126,7 +126,7 @@ npm run catalog:sync -- https://bangumi.tv/index/66789
 
 需要一次转正式时运行 `npm run drafts:publish`；加 `-- --dry-run` 只查看清单。该命令处理所有文章及关于页的草稿，包括这些目录，只修改发布标记；之后再执行构建与 Git 发布流程。
 
-从 Bangumi 导入的目录默认写入 `tags: ["杂谈"]`，适用于 `catalog:sync`、`catalog:import` 新生成的草稿或候选。已有文章仍受不覆盖规则保护，手写标签保留；离线 `catalog:new` 的标签继续由作者填写。
+`catalog:sync` 为新生成的目录草稿或候选写入默认标签 `tags: ["杂谈"]`。已有文章仍受不覆盖规则保护，手写标签保留；离线 `catalog:new` 的标签继续由作者填写。
 
 再次导入：相同内容不重写；有差异时保留原文，将候选正文和差异写入 `.work/bangumi-catalog/<id>/index.md` 与 `changes.diff`，退出码为 2，供手动审阅合并。你手动插入的人物卡片和评语不会被覆盖。
 

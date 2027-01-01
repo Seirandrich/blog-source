@@ -1,7 +1,7 @@
 """Import completed collections through authenticated API + public webpage dates.
 
-Run from a terminal. The token is prompted once per run and never saved. Logs
-and indices are outside this import. Private records stay in ignored local work.
+The token is never saved. Logs and indices are outside this import.
+Private records stay in ignored local work.
 """
 
 import argparse
@@ -13,7 +13,7 @@ import re
 import shutil
 
 import bangumi
-from bangumi_auth import ApiClient, ApiError, prompt_token, thumbnail_url
+from bangumi_auth import ApiClient, ApiError, TOKEN_HELP, read_token, thumbnail_url
 import bangumi_sync as sync
 
 
@@ -242,7 +242,7 @@ def synchronize(api, username, types, work, data, reports, fetcher, fresh=False,
 
 
 def main():
-    cli = argparse.ArgumentParser(description=__doc__)
+    cli = argparse.ArgumentParser(description=__doc__, epilog=TOKEN_HELP)
     cli.add_argument("--username", default="seiran")
     cli.add_argument("--types", nargs="+", choices=sync.TYPES, default=list(sync.TYPES))
     cli.add_argument("--mode", choices=["new", "update"], default="update",
@@ -252,7 +252,7 @@ def main():
     if not re.fullmatch(r"[A-Za-z0-9_-]+", args.username) or len(set(args.types)) != len(args.types):
         cli.error("用户名或条目类型不合法")
     try:
-        report = synchronize(ApiClient(prompt_token()), args.username, args.types,
+        report = synchronize(ApiClient(read_token()), args.username, args.types,
                              bangumi.ROOT / f".work/bangumi-{args.mode}",
                              bangumi.ROOT / "data/bangumi", bangumi.ROOT / "data/imports/bangumi",
                              sync.Fetcher(), args.fresh, private_dir=bangumi.ROOT / ".local/bangumi", mode=args.mode)

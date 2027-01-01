@@ -1,10 +1,5 @@
-"""Read current public completed collections and local thumbnails; no login required.
+"""Shared webpage parsing, downloads and storage for authenticated Bangumi imports."""
 
-Run explicitly; ordinary site builds never call this module. Collection dates,
-ratings, tags and comments all come from the same public collection rows.
-"""
-
-import argparse
 from copy import deepcopy
 from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -12,7 +7,6 @@ import hashlib
 from html.parser import HTMLParser
 import json
 import math
-from pathlib import Path
 import re
 import time
 from urllib.error import HTTPError, URLError
@@ -321,7 +315,7 @@ def summarize_changes(before, records):
             "unchanged_records": len(records) - len(changes), "updated_records": len(changes), "changes": changes}
 
 
-def synchronize(username, types, work, data, reports, fetcher, fresh=False, *, snapshot_loader=None, method="public_collection_html", mode="update"):
+def synchronize(username, types, work, data, reports, fetcher, fresh=False, *, snapshot_loader, method, mode="update"):
     work.mkdir(parents=True, exist_ok=True)
     options = {"username": username, "types": list(types), "method": method, "mode": mode}
     options_path = work / "options.json"
@@ -334,11 +328,8 @@ def synchronize(username, types, work, data, reports, fetcher, fresh=False, *, s
               "scope": {"subject_types": list(types), "status": "done", "visibility": "public", "logs": False, "indices": False},
               "metadata_complete": False, "media_complete": False}
     try:
-        if snapshot_loader is None:
-            records, missing, counts, pages = read_collection_pages(username, types, work, fetcher, fresh)
-        else:
-            records, missing, counts, pages, extra = snapshot_loader(username, types, work, fetcher, fresh)
-            report.update(extra)
+        records, missing, counts, pages, extra = snapshot_loader(username, types, work, fetcher, fresh)
+        report.update(extra)
         schema = bangumi.read_json(bangumi.SCHEMA_FILE)
         bangumi.check_schema_definition(schema)
         # Validate every row before publishing this full collection snapshot.
@@ -467,26 +458,3 @@ def synchronize(username, types, work, data, reports, fetcher, fresh=False, *, s
         report.update(stopped_at=now(), error="用户中断，可重新运行继续" if isinstance(error, KeyboardInterrupt) else str(error))
         write_json(report_path, report)
         raise
-
-
-def main():
-    cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--username", default="seiran")
-    cli.add_argument("--types", nargs="+", choices=TYPES, default=list(TYPES))
-    cli.add_argument("--data", type=Path, default=bangumi.ROOT / "data/bangumi")
-    cli.add_argument("--work-dir", type=Path, default=bangumi.ROOT / ".work/bangumi-sync")
-    cli.add_argument("--reports", type=Path, default=bangumi.ROOT / "data/imports/bangumi")
-    cli.add_argument("--fresh", action="store_true", help="重新读取所有收藏分页；已有缩略图仍可复用")
-    args = cli.parse_args()
-    if not re.fullmatch(r"[A-Za-z0-9_-]+", args.username) or len(set(args.types)) != len(args.types):
-        cli.error("用户名或条目类型不合法")
-    try:
-        synchronize(args.username, args.types, args.work_dir, args.data, args.reports, Fetcher(), args.fresh)
-    except KeyboardInterrupt:
-        cli.exit(130, "已停止；重新运行同一命令可继续。\n")
-    except (RuntimeError, ValueError, OSError) as error:
-        cli.exit(1, f"导入未完成：{error}\n已保存断点；请检查错误后重新运行。\n")
-
-
-if __name__ == "__main__":
-    main()

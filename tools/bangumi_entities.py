@@ -6,7 +6,7 @@ import re
 from urllib.parse import urlsplit, urlunsplit
 
 import bangumi
-from bangumi_auth import ApiClient, ApiError, prompt_token, thumbnail_url
+from bangumi_auth import ApiClient, ApiError, TOKEN_HELP, read_token, thumbnail_url
 from bangumi_sync import Fetcher, MAX_IMAGE_BYTES, image_extension, now, write_json
 
 
@@ -16,8 +16,8 @@ SUBJECT_TYPES = {1: "book", 2: "anime", 3: "music", 4: "game", 6: "real"}
 
 
 def parse_key(value):
-    """Typed keys avoid collisions with subjects and the other entity namespace."""
-    match = re.fullmatch(r"(subject|character|person):([1-9][0-9]*)", value)
+    """Bare IDs are subjects, as in Markdown. Other kinds require a prefix or URL."""
+    match = re.fullmatch(r"(?:(subject|character|person):)?([1-9][0-9]*)", value)
     if not match:
         try:
             parts = urlsplit(value)
@@ -27,8 +27,8 @@ def parse_key(value):
                 and not parts.query and not parts.fragment):
             match = re.fullmatch(r"/(subject|character|person)/([1-9][0-9]*)/?", parts.path)
     if not match or int(match[2]) >= 2**53:
-        raise ValueError("资料 key 请写 subject:编号、character:编号、person:编号，或对应的 Bangumi HTTPS 链接")
-    return match[1], int(match[2])
+        raise ValueError("请提供作品数字 ID、subject:编号、character:编号、person:编号或对应的 Bangumi HTTPS 链接")
+    return match[1] or "subject", int(match[2])
 
 
 def entity_path(directory, kind, key):
@@ -179,22 +179,19 @@ def add_entities(api, fetcher, root, keys, *, username="seiran", index_id=None):
     return report
 
 
-def main(argv=None, *, subjects_only=False):
-    description = "按数字 ID 通过 API 下载 Bangumi 作品资料及缩略图" if subjects_only else "按 key 下载 Bangumi 作品／角色／人物资料及缩略图"
-    cli = argparse.ArgumentParser(description=description + "，不创建收藏；使用个人 Token，不需要网页 Cookie")
-    cli.add_argument("keys", nargs="+", metavar="ID" if subjects_only else "KEY",
-                     help="作品数字 ID，例如 409344；可一次给多个" if subjects_only else "subject:作品编号、character:100656、person:编号或 Bangumi 链接；可一次给多个")
+def main(argv=None):
+    cli = argparse.ArgumentParser(description="下载 Bangumi 作品、角色和人物资料及缩略图，不创建收藏。无需网页 Cookie。",
+                                  epilog=TOKEN_HELP)
+    cli.add_argument("keys", nargs="+", metavar="KEY",
+                     help="可混用作品数字 ID、subject:编号、character:编号、person:编号或 Bangumi HTTPS 链接")
     cli.add_argument("--catalog", type=int, help="可选：记下来源目录 ID，不修改目录 Markdown")
     cli.add_argument("--username", default="seiran")
     args = cli.parse_args(argv)
     try:
-        if subjects_only:
-            bangumi.require(all(re.fullmatch(r"[1-9][0-9]*", value) for value in args.keys),
-                            "作品同步", "请提供大于 0 的纯数字作品 ID，例如 npm run bangumi:add -- 409344")
-        keys = [parse_key(f"subject:{value}" if subjects_only else value) for value in args.keys]
+        keys = [parse_key(value) for value in args.keys]
         bangumi.require(re.fullmatch(r"[A-Za-z0-9_-]+", args.username), "资料同步", "账号格式无效")
         bangumi.require(args.catalog is None or 0 < args.catalog < 2**53, "资料同步", "目录 ID 无效")
-        add_entities(ApiClient(prompt_token()), Fetcher(), bangumi.ROOT, keys, username=args.username, index_id=args.catalog)
+        add_entities(ApiClient(read_token()), Fetcher(), bangumi.ROOT, keys, username=args.username, index_id=args.catalog)
     except KeyboardInterrupt:
         cli.exit(130, "资料抓取已停止。\n")
     except (ValueError, RuntimeError, OSError) as error:

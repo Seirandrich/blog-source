@@ -1,10 +1,11 @@
 """Offline end-to-end checks for authenticated collection import and resumption."""
 
-from contextlib import redirect_stdout
+from contextlib import redirect_stderr, redirect_stdout
 from base64 import b64decode
 from copy import deepcopy
 from io import StringIO
 import json
+import os
 from pathlib import Path
 import shutil
 import stat
@@ -12,6 +13,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 from urllib.parse import parse_qs, urlsplit
 
 import bangumi
@@ -88,6 +90,34 @@ class ImportTests(unittest.TestCase):
     def data_snapshot(self):
         return {str(path.relative_to(self.data)): (path.read_bytes(), path.stat().st_mtime_ns)
                 for path in self.data.rglob("*") if path.is_file()}
+
+    def test_cli_uses_environment_token_without_prompting_or_saving_it(self):
+        cases = [
+            ("new", {"BGM_API_KEY": " primary-token ", "BGM_API_key": "other-token"}, "primary-token"),
+            ("update", {"BGM_API_KEY": " ", "BGM_API_key": "alternate-token"}, "alternate-token"),
+        ]
+        for mode, env, expected in cases:
+            with (self.subTest(mode=mode), patch.dict(os.environ, env, clear=True),
+                  patch("sys.argv", ["bangumi_import.py", "--mode", mode]),
+                  patch.object(bangumi, "ROOT", self.root),
+                  patch("getpass.getpass") as prompt,
+                  patch.object(importer, "ApiClient", return_value=FakeApi([])) as client,
+                  redirect_stdout(StringIO()) as output):
+                importer.main()
+                prompt.assert_not_called()
+                client.assert_called_once_with(expected)
+                self.assertNotIn(expected, output.getvalue())
+                for path in self.root.rglob("*.json"):
+                    self.assertNotIn(expected, path.read_text())
+
+    def test_invalid_environment_token_is_rejected_without_echo(self):
+        with (patch.dict(os.environ, {"BGM_API_KEY": "Bearer invalid-secret"}, clear=True),
+              patch("sys.argv", ["bangumi_import.py"]), patch.object(importer.ApiClient, "get") as get,
+              redirect_stderr(StringIO()) as errors, self.assertRaises(SystemExit) as stopped):
+            importer.main()
+        self.assertEqual(stopped.exception.code, 1)
+        get.assert_not_called()
+        self.assertNotIn("invalid-secret", errors.getvalue())
 
     def test_new_mode_skips_all_existing_json_images_and_web_requests(self):
         self.run_import()

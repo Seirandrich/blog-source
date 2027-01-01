@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "subject_id": 629,
+  "subject": {
+    "name": "Halo 3",
+    "name_cn": "光环3",
+    "type": "game",
+    "info": "2007年9月25日（北美） / Xbox 360 / FPS / Bungie",
+    "url": "https://bangumi.tv/subject/629",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/05/1e/629_1ld01.jpg",
+      "local_path": "thumbnails/629.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "FPS",
+      "PC",
+      "Bungie",
+      "2007"
+    ],
+    "comment": "当我操纵士官长拿起一挺班用机枪，前推左摇杆，他缓慢而没有分毫迟疑地走向星盟的阵地。在那一刻，我感到他无匹的神力被无限地加诸于己身，从屏幕彼端传递到我的左手大拇指上，我的右扳机上。区别于传统角色扮演的“我就是他”，这是身体化的*他*就是*我*的体验。士官长不再是一个凡人（mortal），他是半神、容器与符号。而与此同时，我同样短暂地将自己的欲望与自我填入了这一载体中。//作为老三部曲的收尾，几乎没有什么可指摘的地方，非要说的话，Arbiter的戏份因为当时玩家对二代的反弹变得太少，比如第七关打真相先知之前Arbiter的部分直接被跳过了，这是令人遗憾的。以及我真的很讨厌这个老台译，首先Arbiter和神风烈士在词义上没有丝毫关系，而且神风和烈士连在一起读也让人难受。",
+    "date": "2027-01-01",
+    "date_raw": "2027-1-1",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect#item_629"
+  }
+}

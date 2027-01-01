@@ -49,6 +49,26 @@ class AuthTests(unittest.TestCase):
         with redirect_stdout(StringIO()):
             return auth.probe(api or FakeApi(), images or FakeImages(), self.root)
 
+    def test_probe_cli_uses_environment_token_without_prompting_or_saving_it(self):
+        with (patch.dict("os.environ", {"BGM_API_KEY": "probe-token"}, clear=True),
+              patch("sys.argv", ["bangumi_auth.py", "--output", str(self.root)]),
+              patch.object(auth.getpass, "getpass") as prompt,
+              patch.object(auth, "ApiClient", return_value=FakeApi()) as client,
+              patch.object(auth, "Fetcher", return_value=FakeImages()),
+              redirect_stdout(StringIO()) as output):
+            auth.main()
+        prompt.assert_not_called()
+        client.assert_called_once_with("probe-token")
+        self.assertNotIn("probe-token", output.getvalue())
+        self.assertNotIn("probe-token", (self.root / "report.json").read_text())
+
+    def test_missing_or_blank_environment_tokens_use_hidden_prompt(self):
+        for env in [{}, {"BGM_API_KEY": "", "BGM_API_key": "  "}]:
+            with (self.subTest(env=env), patch.dict("os.environ", env, clear=True),
+                  patch.object(auth.getpass, "getpass", return_value=" manual-token ") as prompt):
+                self.assertEqual(auth.read_token(), "manual-token")
+                prompt.assert_called_once()
+
     def test_complete_probe_saves_only_minimal_report_and_images(self):
         report = self.run_probe()
         self.assertTrue(report["complete"])
@@ -139,9 +159,10 @@ class AuthTests(unittest.TestCase):
         for token in ["", "a\nb", "Bearer secret", "中文"]:
             with self.subTest(token=token), self.assertRaises(ValueError):
                 auth.validate_token(token)
-        with patch.object(auth.getpass, "getpass", side_effect=auth.getpass.GetPassWarning):
+        with (patch.dict("os.environ", {}, clear=True),
+              patch.object(auth.getpass, "getpass", side_effect=auth.getpass.GetPassWarning)):
             with self.assertRaisesRegex(RuntimeError, "系统 Terminal"):
-                auth.prompt_token()
+                auth.read_token()
 
 
 if __name__ == "__main__":

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "subject_id": 419747,
+  "subject": {
+    "name": "Escape the Backrooms",
+    "name_cn": "逃离后室",
+    "type": "game",
+    "info": "2025年10月23日 / PS5、Xbox Series X/S、Nintendo Switch 2等 / 恐怖探索 / Fancy Games",
+    "url": "https://bangumi.tv/subject/419747",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/d7/c6/419747_L2GOs.jpg",
+      "local_path": "thumbnails/419747.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": null,
+    "tags": [
+      "2023",
+      "PC",
+      "恐怖"
+    ],
+    "comment": "我是没有什么恐怖游戏抗性的，这游戏也是跟群友一起勉强在简单难度下通关真结局。说实话，在一个以 vibe 取胜的 dreamcore 设定中，也许加入大量恐怖实体并不是一个很好的点子，而我是完全不能享受恐怖游戏的那一类。去掉它的恐怖要素之后，剩下的内容里不管是追逐战还是解谜，都堪称关卡设计的灾难。说实话，整个游戏唯一让我感受到well designed的关卡只有 Level 6，其余部分实在是差强人意，乏善可陈。不过也好，至少我确信了自己不会再去碰不给我发火器和冷兵器的带恐怖要素的游戏了。说实话，就连 BioShock 第一作和鸣潮 3.3 版本下半的恐怖要素我都有一点受不了，也许我早该认清这一点的。以及我充分理解了为什么在 COC 团中调查员会获得特质“豁达”。",
+    "date": "2026-12-28",
+    "date_raw": "2026-12-28",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect#item_419747"
+  }
+}

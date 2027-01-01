@@ -54,8 +54,8 @@ bash tools/env.sh run python --version
 
 ```sh
 make deps
-make smoke
 make build
+make smoke
 make preview
 ```
 
@@ -73,7 +73,7 @@ make preview
 | `make preview` | 启动时全量重建本地短评，显示草稿并监听内容修改 |
 | `make check` | 检查源图片的 3 MB 上限、路径、唯一网址、Eora 日期边界，以及 Astro 和 TypeScript |
 | `make smoke` | 验证 SVG 依赖兼容性，并把含草稿的网站构建到 `.work/preview-dist/`，检查 Markdown、图片和资源 |
-| `make build` | 把正式网站构建到 `dist/`，过滤草稿并检查本地资源 |
+| `make build` | 先原位压缩 `content/posts/` 中超过 3 MB 的图片，再检查内容、过滤草稿并构建到 `dist/` |
 | `make deploy-test` | 用临时本地 Git 仓库验证发布、旧文件清理和并发保护，不联网、不更新网站 |
 | `make serve` | 预览已构建的正式网站 |
 | `make audit` | 保存带时间和锁文件摘要的审计报告；有漏洞或查询失败时返回非零状态 |
@@ -184,9 +184,7 @@ bash tools/env.sh run npm run drafts:publish -- --dry-run
 | `npm run drafts:publish` | 将全部文稿的显式 `draft: true` 改为 `false`，列出修改文件 |
 | `npm run catalog:new -- "目录标题"` | 离线新建 Markdown 目录草稿，保存到 `content/posts/<slug>/index.md` |
 | `npm run catalog:sync -- 66789` | 按目录编号或 Bangumi 目录 URL 同步；首次生成草稿，再次同步生成候选差异 |
-| `npm run catalog:import -- 66789` | `catalog:sync` 的兼容名称，行为及参数完全相同 |
-| `npm run bangumi:add -- 409344` | 按作品数字 ID 通过 API 下载资料 JSON 与本地封面，可一次给多个 ID |
-| `npm run bangumi:entity -- character:40182` | 下载指定作品、角色或人物的资料 JSON 和本地缩略图，打印 Markdown 引用 |
+| `npm run bangumi:entity -- 409344 character:40182` | 下载作品、角色或人物资料及缩略图，打印 Markdown 引用。纯数字表示作品 |
 | `npm run catalog:test` | 离线运行条目引用、目录导入、网页补齐和资料下载测试，使用测试数据，不请求个人 Token |
 
 `npm run dev` 是日常写作预览，`npm run preview` 是构建成品预览；`make preview` 对应前者，`make serve` 对应后者。两种服务器默认监听 `127.0.0.1:4321`，以终端显示的地址为准，按 Ctrl-C 停止。可通过参数换端口：
@@ -195,7 +193,7 @@ bash tools/env.sh run npm run drafts:publish -- --dry-run
 npm run dev -- --port 4322
 ```
 
-正式交付时使用 `make build`：它会固定正式构建模式，并在 `npm run build` 之后额外检查生成页面及资源。构建不拉取 Bangumi，也不自动提交 Git 或部署网站。
+正式交付时使用 `make build`。它会先调用 `make image`，再以正式模式运行 `npm run build`，最后检查生成页面及资源。构建不拉取 Bangumi，也不自动提交 Git 或部署网站。
 
 ### 草稿批量转正式
 
@@ -212,6 +210,14 @@ npm run drafts:publish
 ```
 
 范围为 `content/posts/**/index.md` 和 `content/about/index.md`。只改顶层 `draft` 布尔值，保留正文、注释、日期、标签和 `unlisted`；已正式文稿不重写。测试样例与 `.work/` 同步候选不参与，重复执行没有额外修改。随后用 `make build` 生成正式网页，再走 Git 提交、推送和部署流程。
+
+### Bangumi 认证
+
+收藏同步（`make bangumi-new`、`make bangumi-update`）、账号验证（`make bangumi-auth-test`）、目录同步（`npm run catalog:sync`）和资料下载（`npm run bangumi:entity`）共用个人 Access Token。
+
+命令优先读取环境变量 `BGM_API_KEY`，若为空则读取 `BGM_API_key`。两者都未设置或只有空白时，终端会提示输入并隐藏内容。请只提供 Token 本身，省略 `Bearer` 前缀。命令不会打印或保存 Token，也无需网页 Cookie。
+
+可用 `make bangumi-auth-test` 验证账号并下载两张测试缩略图，正式收藏库保持不变。离线新建目录、预览和构建均不需要 Token。
 
 ### 新建与同步目录
 
@@ -231,7 +237,7 @@ npm run catalog:sync -- https://bangumi.tv/index/66789
 
 支持 `bangumi.tv`、`bgm.tv`、`chii.in` 的 HTTP／HTTPS 目录链接；链接中的查询参数和页内锚点不影响目录编号。只同步指定目录，不限定年份，也不自动遍历其他目录。
 
-`catalog:import` 是同一命令的兼容入口。两者可加 `--username seiran` 指定要验证的账号，默认就是 `seiran`，Token 与目录创建者需属于该账号。命令在系统 Terminal 隐藏输入 Access Token，无需网页 Cookie。
+`catalog:sync` 默认验证账号 `seiran`，可用 `--username` 指定其他账号。Token 与目录创建者需属于该账号。凭证读取方式见 [Bangumi 认证](#bangumi-认证)。
 
 新导入的目录为 `draft: true`，默认 `tags: ["杂谈"]`。离线 `catalog:new` 的标签由作者填写。目录引用到本地收藏之外的作品时，会自动补下载独立资料与封面；未取得的人物或图片会提示待补，保存已经取得的内容。
 
@@ -239,19 +245,19 @@ npm run catalog:sync -- https://bangumi.tv/index/66789
 
 ### 下载作品、角色和人物
 
-只给作品 ID，直接拉入本地库：
+用作品数字 ID 下载独立资料和封面。
 
 ```sh
-npm run bangumi:add -- 409344
+npm run bangumi:entity -- 409344
 ```
 
-也支持一次下载多个作品，重复 ID 自动去重：
+一次可以下载多个作品，重复 ID 自动去重。
 
 ```sh
-npm run bangumi:add -- 409344 1529 14271
+npm run bangumi:entity -- 409344 1529 14271
 ```
 
-命令在 Terminal 隐藏输入一次 Bangumi Access Token，默认验证账号 `seiran`；可用 `--username` 指定账号，无需网页 Cookie。作品资料通过 `GET https://api.bgm.tv/v0/subjects/<ID>` 获取，并下载 API 返回的封面图片，不解析作品网页。
+命令使用[共用的 Bangumi 认证设置](#bangumi-认证)，默认验证账号 `seiran`，可用 `--username` 指定其他账号。作品资料通过 `GET https://api.bgm.tv/v0/subjects/<ID>` 获取，并下载 API 返回的封面图片，不解析作品网页。
 
 | 保存内容 | 路径 |
 | --- | --- |
@@ -261,9 +267,7 @@ npm run bangumi:add -- 409344 1529 14271
 
 下载完成后会打印 `[[bangumi:ID]]`，可直接复制进 Markdown。再次运行会更新该作品的独立资料，内容未变化不重写 JSON，同源有效封面复用；获取失败保留已有数据并记录待补。它不创建或更改个人收藏、评分、短评，不修改文章。已存在的真实收藏仍优先用于网页展示。可选 `--catalog 66789` 记录来源目录；未指定时新资料的 `catalog_ids` 为空数组。
 
-角色、现实人物或带类型的作品 key 继续使用 `bangumi:entity`：
-
-命令行 key 使用 `subject:作品编号`、`character:角色编号` 或 `person:现实人物编号`，也可以传对应的 Bangumi HTTPS 链接。一条命令可给多个 key，一次输入 Token：
+作品也可以写成 `subject:作品编号`。角色用 `character:角色编号`，现实人物用 `person:人物编号`。一条命令可混用数字、带类型的编号和 Bangumi HTTPS 链接，只需验证一次账号。
 
 ```sh
 npm run bangumi:entity -- subject:409344 character:100656
@@ -283,7 +287,7 @@ npm run bangumi:entity -- https://bangumi.tv/character/40182
 
 `--username` 默认 `seiran`。`--catalog` 只记录来源关系，不修改该目录文章。资料与缩略图保存到 `data/bangumi/` 对应子目录，记录同号的不同类型时互不覆盖；不创建评分或收藏状态。命令完成后，将它打印的 `[[bangumi:作品ID]]`、`[[bangumi:character:ID]]` 或 `[[bangumi:person:ID]]` 写入 Markdown。单项资料或图片暂不可用时保留已有数据、记录待补，之后可以重试。
 
-收藏清单的新增／更新使用 `make bangumi-new`、`make bangumi-update`，与独立资料下载的用途不同，详见 [Bangumi 抓取与认证验证](docs/bangumi-sync.md)。
+收藏清单的新增／更新使用 `make bangumi-new`、`make bangumi-update`，与独立资料下载的用途不同，详见 [Bangumi 本地数据](#bangumi-本地数据)。
 
 ### 查看参数帮助
 
@@ -291,8 +295,6 @@ npm run bangumi:entity -- https://bangumi.tv/character/40182
 npm run drafts:publish -- --help
 npm run catalog:new -- --help
 npm run catalog:sync -- --help
-npm run catalog:import -- --help
-npm run bangumi:add -- --help
 npm run bangumi:entity -- --help
 npm run dev -- --help
 npm run preview -- --help
@@ -338,15 +340,17 @@ npm run drafts:publish
 
 图片继续与 Markdown 放在一起，例如 `![说明](./photo.webp)`；中文或空格文件名可写 `![说明](<./配图 示例.png>)`。封面写为 `cover: ./cover.webp`。
 
-引用的本地图片不存在或路径大小写不匹配时，统一显示 `media/shared/cute-carlotta-placeholder.jpg`（cutecarlotta），不再因缺图终止构建。正文、引用式图片、HTML 图片、封面、友链头像与 Bangumi 缩略图均适用。`make build`、`make preview`、`make serve`（含对应 npm 命令）会在终端输出 `[图片提示]`，列出引用文件和原图片路径。Markdown 和 JSON 不会被改写，补回原路径图片后预览自动恢复，正式网站重新构建即可恢复；`make serve` 仍预览已有 `dist/`。未设置封面的文章保持无封面。超出 3 MB、损坏文件、非法路径与其他内容错误仍按原规则检查。
+引用的本地图片不存在或路径大小写不匹配时，统一显示 `media/shared/cute-carlotta-placeholder.jpg`（cutecarlotta），不再因缺图终止构建。正文、引用式图片、HTML 图片、封面、友链头像与 Bangumi 缩略图均适用。`make build`、`make preview`、`make serve`（含对应 npm 命令）会在终端输出 `[图片提示]`，列出引用文件和原图片路径。Markdown 和 JSON 不会被改写，补回原路径图片后预览自动恢复，正式网站重新构建即可恢复；`make serve` 仍预览已有 `dist/`。未设置封面的文章保持无封面。损坏文件和非法路径仍会报错。
 
-已放进文章目录的图片可以直接批量压缩：
+**`make build` 会在内容检查之前自动压缩超限的文章配图，并原位替换源文件。** 范围包括 `content/posts/` 下的草稿。如果要保留高清原图，请先在文章目录外另存一份。只想压缩图片时，单独运行以下命令。
 
 ```sh
 make image
 ```
 
-不传 `INPUT`、`OUTPUT` 时，递归扫描 `content/posts/`（包含各文章的图片子目录），只处理严格大于 3,000,000 字节的图片。压缩完成并校验后原位替换，文件名、扩展名和 Markdown／`cover` 引用保持不变；达到上限或更小的文件不重写，重复执行不会再次压缩它们。先尝试保留分辨率，必要时降低质量或尺寸，支持 JPEG、PNG、WebP、AVIF 和 GIF，并保留 GIF／WebP 动画的帧数、时长和循环信息。无法处理的格式（如 SVG／ICO）、损坏图片或压缩失败会保留原图并报出路径，继续处理其他图片，最后返回非零状态。此命令只扫描文章目录，不处理 `media/`、Bangumi 缩略图或生成文件；普通构建不会自动改写源图片。
+不传 `INPUT`、`OUTPUT` 时，递归扫描 `content/posts/`（包含各文章的图片子目录），只处理严格大于 3,000,000 字节的图片。压缩完成并校验后原位替换，文件名、扩展名和 Markdown／`cover` 引用保持不变；达到上限或更小的文件不重写，重复执行不会再次压缩它们。先尝试保留分辨率，必要时降低质量或尺寸，支持 JPEG、PNG、WebP、AVIF 和 GIF，并保留 GIF／WebP 动画的帧数、时长和循环信息。无法处理的格式（如 SVG／ICO）、损坏图片或压缩失败会保留原图并报出路径，继续处理其他图片，最后返回非零状态。
+
+自动压缩仅限 `content/posts/`。其他目录和构建产物仍须符合 3 MB 上限。单独运行 `make check`、`make smoke` 或 `npm run build` 时只检查大小，不会改写源图片。
 
 需要保留原图并单独生成副本时，仍可指定输入、输出：
 
@@ -395,7 +399,7 @@ make clean
 
 ### Bangumi 本地数据
 
-短评随 Bangumi 已完成收藏一起同步。在系统 Terminal 的项目根目录运行下列命令，按提示输入个人 Access Token；输入不会显示，Token 不保存。普通预览和构建不需要认证。
+短评随 Bangumi 已完成收藏一起同步。在项目根目录运行下列命令即可。同步时自动读取 `BGM_API_KEY`，详见 [Bangumi 认证](#bangumi-认证)。普通预览和构建不需要认证。
 
 Bangumi 收藏库已有 781 条真实公开已完成收藏及 781 张本地缩略图，按作品 ID 保存为 `data/bangumi/<subject_id>.json`，可直接用文本编辑器查看。图片放在同一数据库的 `thumbnails/` 子目录，由 JSON 相对路径引用。本地仅保留这份文本库与图片，不常驻 SQL／SQLite 文件。运行 `make bangumi-check` 校验，`make bangumi-test` 验证同步与离线还原能力；测试用临时数据库自动清理。这两个命令不需要新依赖或联网。完整性与独立重建结果见 [首次导入验收](docs/bangumi-import-audit.md)，字段与早期样本见 [收藏库样本](docs/bangumi-sample.md)。
 
@@ -403,7 +407,6 @@ Bangumi 收藏库已有 781 条真实公开已完成收藏及 781 张本地缩�
 | --- | --- | --- |
 | 增量新增 | `make bangumi-new` | 只拉取本地没有的已完成收藏，已有条目的 JSON 与缩略图不变 |
 | 全量核对更新 | `make bangumi-update` | 核对全部当前已完成收藏，更新短评、评分、标签等变化，同时补入新增条目；未变化的记录不重写 |
-| 兼容入口 | `make bangumi-sync` | 等同 `make bangumi-update` |
 
 **修改了旧短评，或给已有收藏补写短评时，使用 `make bangumi-update`。** 两种模式都以 Bangumi 来源为准，只同步当前已完成收藏；不会删除此次源站未出现的本地记录，不处理取消收藏或退出已完成状态。同步保存本地 JSON、缩略图和差异报告，不修改 Markdown 或美术素材，也不生成 SQL／SQLite。
 
@@ -435,7 +438,7 @@ Markdown 中单独一段写 `[[bangumi:56706]]`，网页会显示本地封面与
 
 角色使用 `[[bangumi:character:100656]]`，现实人物使用 `[[bangumi:person:ID]]`。目录导入可保存已发现人物的 JSON 与本地图片；也可以按 key 单独下载后自己写入目录。它们与作品使用独立编号空间，目录评语仍写在 Markdown，人物数据不会混入作品评分统计。
 
-目录中的作品若没有本地已完成收藏记录，导入会自动取得作品资料与本地封面，保存到 `data/bangumi/subjects/<id>.json`，同样生成 `[[bangumi:作品ID]]` 卡片；不会为它编造收藏状态、评分或短评。之后有真实收藏记录时，卡片优先使用收藏资料。独立下载使用 `npm run bangumi:add -- 作品编号`，也兼容 `npm run bangumi:entity -- subject:作品编号`。
+目录中的作品若没有本地已完成收藏记录，导入会自动取得作品资料与本地封面，保存到 `data/bangumi/subjects/<id>.json`，同样生成 `[[bangumi:作品ID]]` 卡片；不会为它编造收藏状态、评分或短评。之后有真实收藏记录时，卡片优先使用收藏资料。独立下载使用 `npm run bangumi:entity -- 作品编号`。
 
 ```sh
 # 在系统 Terminal、项目根目录执行；编号也可换成 https://bangumi.tv/index/66789
@@ -448,7 +451,7 @@ bash tools/env.sh run npm run bangumi:entity -- character:100656
 bash tools/env.sh run npm run catalog:new -- "2026 年度作品记录"
 ```
 
-联网命令在 Terminal 隐藏输入个人 Access Token，不需要网页 Cookie；`catalog:new` 离线新建不需要凭证。目录数量差额或人物不可见只作提示，仍保存已取得的作品和评语；终端、Markdown 注释和清单明确记录待补情况，人物可随后单独处理。人物命令只写 JSON／缩略图与本次清单，成功后打印可复制的 Markdown 引用；单项失败保留旧数据并继续。Token 无效、账号不符或作品 API 分页损坏仍停止。
+目录同步和资料下载都使用[共用的 Bangumi 认证设置](#bangumi-认证)。`catalog:new` 离线新建不需要凭证。目录数量差额或人物不可见只作提示，仍保存已取得的作品和评语；终端、Markdown 注释和清单明确记录待补情况，人物可随后单独处理。人物命令只写 JSON／缩略图与本次清单，成功后打印可复制的 Markdown 引用；单项失败保留旧数据并继续。Token 无效、账号不符或作品 API 分页损坏仍停止。
 
 每次只同步给出的目录。本地缺少收藏的作品会自动取得独立资料和封面；已有文章保持原样，重新同步有差异时生成候选供审阅合并，保留作者手写的人物与评语。首次导入都写为 `draft: true`，默认标签为 `杂谈`，用 `make preview` 检查后将需要发布的文章改为 `draft: false`。详细规则见 [条目引用与 Markdown 目录](docs/bangumi-catalogs.md)。
 

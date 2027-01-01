@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "subject_id": 128296,
+  "subject": {
+    "name": "Halo 2: Anniversary",
+    "name_cn": "光环2：周年版",
+    "type": "game",
+    "info": "2014年11月14日 / Xbox Series X/S、Xbox One、PC / FPS / 343 Industries、Saber Interactive、Certain Affinity",
+    "url": "https://bangumi.tv/subject/128296",
+    "cover": {
+      "source_url": "https://lain.bgm.tv/r/400/pic/cover/l/b8/7b/128296_gkXk8.jpg",
+      "local_path": "thumbnails/128296.jpg"
+    }
+  },
+  "collection": {
+    "username": "seiran",
+    "status": "done",
+    "rating": 8,
+    "tags": [
+      "FPS",
+      "PC",
+      "2011",
+      "Bungie",
+      "2004"
+    ],
+    "comment": "也许是历史上最好的双主角双视角游戏，No, that's not Master Chief！我都不敢想在 2004 年隔壁 bioware 还在捏多边形的时候，Bungie 的大制作到底该多震撼那个年代的玩家。重制版不管是叙事、音乐还是画面，都很难挑出什么问题，战斗 sandbox 也是从前作一脉相承。载具手感尤其是banshee相比初代而言是很好地被优化了，但和瑞曲相比还是有比较大的差距。题外话是今天我重打了一下瑞曲第六关的英雄难度，再次感叹于 Bungie battle dance 这一设计能够在不同难度下为玩家带来不同种类的快乐的同时，不禁让我反思：同样是右摇杆控制载具头部方向和解耦的准星，为什么军刀战机的手感是相当可接受的，而潮4.0的机甲手感却如此糟糕呢？",
+    "date": "2026-12-28",
+    "date_raw": "2026-12-28",
+    "date_precision": "day",
+    "private": false
+  },
+  "source": {
+    "method": "api_with_collection_html_date",
+    "url": "https://bangumi.tv/game/list/seiran/collect#item_128296"
+  }
+}
